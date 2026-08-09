@@ -1,0 +1,61 @@
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+body.bg--grey,
+body.bg--black,
+#__nuxt,
+.app {
+  background: #030303 !important;
+  color: #e8e8e8;
+}
+
+body .cursor,
+body .scrollCursor,
+body .hero__cta,
+body .mediaBlock__image.text .text__mobileLink,
+body .mediaBlock__image.text .title,
+body .projectsBttn,
+body .underlinedButton,
+body .footer,
+body .footer__projectsCta,
+body .footer__networks a,
+body .basicButton,
+body .projectListItem .name,
+body .ctaButton,
+body .backstageBttn,
+body input,
+body textarea {
+  color: #e8e8e8 !important;
+}
+
+body .scrollCursor .dots .dot,
+body .underlinedButton__line,
+body .footer__newsletterLine {
+  background: #e8e8e8 !important;
+}
+
+body .introLoader__logo text,
+body svg text[fill="#030303"],
+body svg [fill="#030303"] {
+  fill: #e8e8e8 !important;
+}
+
+body svg [stroke="#030303"] {
+  stroke: #e8e8e8 !important;
+}
+
+body input::placeholder,
+body textarea::placeholder {
+  color: #e8e8e8 !important;
+  opacity: 0.55;
+}
+
+body input:-webkit-autofill,
+body input:-webkit-autofill:active,
+body input:-webkit-autofill:focus,
+body input:-webkit-autofill:hover {
+  -webkit-text-fill-color: #e8e8e8 !important;
+}

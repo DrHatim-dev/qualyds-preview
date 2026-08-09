@@ -1,0 +1,1980 @@
+{
+  "version": 1,
+  "topology": {
+    "sourceImages": 22,
+    "videos": 19,
+    "staticImageSurfaces": 2,
+    "glbs": 1,
+    "ktx2": 21,
+    "responsiveVariantsPerPoster": 5
+  },
+  "slots": [
+    {
+      "index": 0,
+      "id": "showreel",
+      "kind": "showreel",
+      "output": "/qualyds-preview/media/agency/showreel/showreel.mp4",
+      "original": {
+        "blockIndex": 1,
+        "mediaIndex": 0,
+        "gridWidth": 8,
+        "displayWidth": 933,
+        "displayHeight": 525
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 569,
+        "duration": 9.483333333333333,
+        "fps": 60
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/showreel/poster.jpg",
+        "width": 1400,
+        "height": 788,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/showreel/poster-large.jpg",
+            "width": 1900,
+            "height": 1069
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/showreel/poster-medium.jpg",
+            "width": 1400,
+            "height": 788
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/showreel/poster-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/showreel/poster-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/showreel/poster-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/showreel/ktx2/poster.ktx2"
+      }
+    },
+    {
+      "index": 1,
+      "id": "aster-atelier-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/aster-atelier/scene-01.mp4",
+      "original": {
+        "blockIndex": 3,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 331,
+        "duration": 5.516666666666667,
+        "fps": 60,
+        "motionStyle": "page-scroll"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/aster-atelier/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/aster-atelier/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 2,
+      "id": "aster-atelier-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/aster-atelier/scene-02.mp4",
+      "original": {
+        "blockIndex": 3,
+        "mediaIndex": 1,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      },
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 412,
+        "duration": 6.866666666666666,
+        "fps": 60,
+        "motionStyle": "masked-reveal"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/aster-atelier/scene-02.jpg",
+        "width": 720,
+        "height": 960,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-02-large.jpg",
+            "width": 1425,
+            "height": 1900
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-02-medium.jpg",
+            "width": 1050,
+            "height": 1400
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-02-small.jpg",
+            "width": 675,
+            "height": 900
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-02-xsmall.jpg",
+            "width": 300,
+            "height": 400
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/aster-atelier/scene-02-thumbnail.jpg",
+            "width": 184,
+            "height": 245
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/aster-atelier/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 3,
+      "id": "northline-homes-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/northline-homes/scene-01.mp4",
+      "original": {
+        "blockIndex": 4,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 360,
+        "duration": 6,
+        "fps": 60,
+        "motionStyle": "carousel-change"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/northline-homes/scene-01.jpg",
+        "width": 1280,
+        "height": 720,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1069
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 788
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-01-small.jpg",
+            "width": 900,
+            "height": 506
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/northline-homes/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 4,
+      "id": "northline-homes-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/northline-homes/scene-02.mp4",
+      "original": {
+        "blockIndex": 4,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      },
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 361,
+        "duration": 6.016666666666667,
+        "fps": 60,
+        "motionStyle": "hover-state"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/northline-homes/scene-02.jpg",
+        "width": 720,
+        "height": 960,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-02-large.jpg",
+            "width": 1425,
+            "height": 1900
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-02-medium.jpg",
+            "width": 1050,
+            "height": 1400
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-02-small.jpg",
+            "width": 675,
+            "height": 900
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-02-xsmall.jpg",
+            "width": 300,
+            "height": 400
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/northline-homes/scene-02-thumbnail.jpg",
+            "width": 184,
+            "height": 245
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/northline-homes/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 5,
+      "id": "solace-skin-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/solace-skin/scene-01.mp4",
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 340,
+        "duration": 5.666666666666667,
+        "fps": 60,
+        "motionStyle": "restrained-parallax"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/solace-skin/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/solace-skin/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 6,
+      "id": "solace-skin-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/solace-skin/scene-02.mp4",
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      },
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 202,
+        "duration": 3.3666666666666667,
+        "fps": 60,
+        "motionStyle": "page-scroll"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/solace-skin/scene-02.jpg",
+        "width": 720,
+        "height": 960,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-02-large.jpg",
+            "width": 1425,
+            "height": 1900
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-02-medium.jpg",
+            "width": 1050,
+            "height": 1400
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-02-small.jpg",
+            "width": 675,
+            "height": 900
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-02-xsmall.jpg",
+            "width": 300,
+            "height": 400
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/solace-skin/scene-02-thumbnail.jpg",
+            "width": 184,
+            "height": 245
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/solace-skin/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 7,
+      "id": "solace-skin-square",
+      "kind": "glb",
+      "output": "/qualyds-preview/media/agency/solace-skin/scene-03.glb",
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 3,
+        "gridWidth": 3,
+        "displayWidth": 340,
+        "displayHeight": 340
+      }
+    },
+    {
+      "index": 8,
+      "id": "vela-coffee-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/vela-coffee/scene-01.mp4",
+      "original": {
+        "blockIndex": 7,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 244,
+        "duration": 4.066666666666666,
+        "fps": 60,
+        "motionStyle": "carousel-change"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/vela-coffee/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/vela-coffee/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 9,
+      "id": "vela-coffee-secondary",
+      "kind": "image",
+      "output": "/qualyds-preview/media/agency/vela-coffee/scene-02.jpg",
+      "original": {
+        "blockIndex": 7,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/vela-coffee/scene-02.jpg",
+        "width": 750,
+        "height": 422,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-02-large.jpg",
+            "width": 1900,
+            "height": 1069
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-02-medium.jpg",
+            "width": 1400,
+            "height": 788
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-02-small.jpg",
+            "width": 900,
+            "height": 506
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-02-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/vela-coffee/scene-02-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/vela-coffee/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 10,
+      "id": "lumen-dental-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/lumen-dental/scene-01.mp4",
+      "original": {
+        "blockIndex": 8,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 299,
+        "duration": 4.983333333333333,
+        "fps": 60,
+        "motionStyle": "restrained-parallax"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/lumen-dental/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/lumen-dental/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 11,
+      "id": "lumen-dental-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/lumen-dental/scene-02.mp4",
+      "original": {
+        "blockIndex": 8,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      },
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 288,
+        "duration": 4.8,
+        "fps": 60,
+        "motionStyle": "page-scroll"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/lumen-dental/scene-02.jpg",
+        "width": 720,
+        "height": 960,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-02-large.jpg",
+            "width": 1425,
+            "height": 1900
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-02-medium.jpg",
+            "width": 1050,
+            "height": 1400
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-02-small.jpg",
+            "width": 675,
+            "height": 900
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-02-xsmall.jpg",
+            "width": 300,
+            "height": 400
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/lumen-dental/scene-02-thumbnail.jpg",
+            "width": 184,
+            "height": 245
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/lumen-dental/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 12,
+      "id": "kinetic-labs-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01.mp4",
+      "original": {
+        "blockIndex": 9,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 407,
+        "duration": 6.783333333333333,
+        "fps": 60,
+        "motionStyle": "masked-reveal"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/kinetic-labs/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 13,
+      "id": "kinetic-labs-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02.mp4",
+      "original": {
+        "blockIndex": 9,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 328,
+        "duration": 5.466666666666667,
+        "fps": 60,
+        "motionStyle": "carousel-change"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/kinetic-labs/scene-02-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/kinetic-labs/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 14,
+      "id": "formwell-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/formwell/scene-01.mp4",
+      "original": {
+        "blockIndex": 10,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 331,
+        "duration": 5.516666666666667,
+        "fps": 60,
+        "motionStyle": "hover-state"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/formwell/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/formwell/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 15,
+      "id": "formwell-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/formwell/scene-02.mp4",
+      "original": {
+        "blockIndex": 10,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 338,
+        "duration": 5.633333333333334,
+        "fps": 60,
+        "motionStyle": "restrained-parallax"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/formwell/scene-02.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-02-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-02-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-02-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-02-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/formwell/scene-02-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/formwell/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 16,
+      "id": "noura-jewelry-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01.mp4",
+      "original": {
+        "blockIndex": 11,
+        "mediaIndex": 0,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 247,
+        "duration": 4.116666666666666,
+        "fps": 60,
+        "motionStyle": "page-scroll"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/noura-jewelry/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 17,
+      "id": "noura-jewelry-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02.mp4",
+      "original": {
+        "blockIndex": 11,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      },
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 331,
+        "duration": 5.516666666666667,
+        "fps": 60,
+        "motionStyle": "masked-reveal"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02.jpg",
+        "width": 720,
+        "height": 960,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02-large.jpg",
+            "width": 1425,
+            "height": 1900
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02-medium.jpg",
+            "width": 1050,
+            "height": 1400
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02-small.jpg",
+            "width": 675,
+            "height": 900
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02-xsmall.jpg",
+            "width": 300,
+            "height": 400
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/noura-jewelry/scene-02-thumbnail.jpg",
+            "width": 184,
+            "height": 245
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/noura-jewelry/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 18,
+      "id": "roamstead-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/roamstead/scene-01.mp4",
+      "original": {
+        "blockIndex": 12,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 280,
+        "duration": 4.666666666666667,
+        "fps": 60,
+        "motionStyle": "carousel-change"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/roamstead/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/roamstead/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 19,
+      "id": "roamstead-secondary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/roamstead/scene-02.mp4",
+      "original": {
+        "blockIndex": 12,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 352,
+        "duration": 5.866666666666666,
+        "fps": 60,
+        "motionStyle": "hover-state"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/roamstead/scene-02.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-02-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-02-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-02-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-02-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/roamstead/scene-02-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/roamstead/ktx2/scene-02.ktx2"
+      }
+    },
+    {
+      "index": 20,
+      "id": "onda-house-primary",
+      "kind": "video",
+      "output": "/qualyds-preview/media/agency/onda-house/scene-01.mp4",
+      "original": {
+        "blockIndex": 13,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 179,
+        "duration": 2.9833333333333334,
+        "fps": 60,
+        "motionStyle": "restrained-parallax"
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/onda-house/scene-01.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-01-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-01-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-01-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-01-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-01-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/onda-house/ktx2/scene-01.ktx2"
+      }
+    },
+    {
+      "index": 21,
+      "id": "onda-house-secondary",
+      "kind": "image",
+      "output": "/qualyds-preview/media/agency/onda-house/scene-02.jpg",
+      "original": {
+        "blockIndex": 13,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      },
+      "poster": {
+        "output": "/qualyds-preview/media/agency/onda-house/scene-02.jpg",
+        "width": 1280,
+        "height": 721,
+        "responsive": {
+          "large": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-02-large.jpg",
+            "width": 1900,
+            "height": 1070
+          },
+          "medium": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-02-medium.jpg",
+            "width": 1400,
+            "height": 789
+          },
+          "small": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-02-small.jpg",
+            "width": 900,
+            "height": 507
+          },
+          "xsmall": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-02-xsmall.jpg",
+            "width": 400,
+            "height": 225
+          },
+          "thumbnail": {
+            "output": "/qualyds-preview/media/agency/onda-house/scene-02-thumbnail.jpg",
+            "width": 245,
+            "height": 138
+          }
+        },
+        "ktx2": "/qualyds-preview/media/agency/onda-house/ktx2/scene-02.ktx2"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "aster-atelier/ktx2/scene-01.ktx2",
+      "bytes": 23342,
+      "sha256": "73b231bc3e8cd6071b5ad1cb91fed751b99da3c4230f97cac97b7565cc66122d"
+    },
+    {
+      "path": "aster-atelier/ktx2/scene-02.ktx2",
+      "bytes": 6591,
+      "sha256": "fbf047b8968d97381acb357ec5a12ad98873afa5fc97a152ff223797e7477559"
+    },
+    {
+      "path": "aster-atelier/scene-01-large.jpg",
+      "bytes": 55479,
+      "sha256": "8923288511c704bcf8e0c44abdfee824b978d8b4eca08b5a4a732a00cacc8e1f"
+    },
+    {
+      "path": "aster-atelier/scene-01-medium.jpg",
+      "bytes": 38240,
+      "sha256": "2e1eda819ea258e42b3ddbbfd63e00cfe9ee07b53fd3507c5a417a9cef4fbea6"
+    },
+    {
+      "path": "aster-atelier/scene-01-small.jpg",
+      "bytes": 19392,
+      "sha256": "baae72724281b3ea91885aa6dcafb9fb234025aa3b35fee8b4b8481f3d09fb23"
+    },
+    {
+      "path": "aster-atelier/scene-01-thumbnail.jpg",
+      "bytes": 2172,
+      "sha256": "af882e7fa06317e3f099a5ffc667f50020ff8a47e384b97c75fb125a9f4da28a"
+    },
+    {
+      "path": "aster-atelier/scene-01-xsmall.jpg",
+      "bytes": 5023,
+      "sha256": "acaa384c6da533763068d4066c03f7cd95cdebdfb9ff10d74b2a4ff62cd53134"
+    },
+    {
+      "path": "aster-atelier/scene-01.jpg",
+      "bytes": 33243,
+      "sha256": "650ddb2406b71114e1a18ed25d7996b3eabf843a668ef42f478f3a8da62cfda9"
+    },
+    {
+      "path": "aster-atelier/scene-01.mp4",
+      "bytes": 158149,
+      "sha256": "e28a92c9be2796ab57e395b20df34b0758a4e450c5d6cfc3359324ae864d474d"
+    },
+    {
+      "path": "aster-atelier/scene-02-large.jpg",
+      "bytes": 25115,
+      "sha256": "241d06455342b9fd056ae0efe7cf325b23824f39b59fbcc5d013ea9d31bafea4"
+    },
+    {
+      "path": "aster-atelier/scene-02-medium.jpg",
+      "bytes": 14512,
+      "sha256": "f3cdf825d251ea3cf5503fd1cc7365a9d76878ce91fe952193c21877c1eba7be"
+    },
+    {
+      "path": "aster-atelier/scene-02-small.jpg",
+      "bytes": 7440,
+      "sha256": "58c4f6fe9cc090331c89bf954246e91212ca744f1479120e8a7e68d9317f6c8e"
+    },
+    {
+      "path": "aster-atelier/scene-02-thumbnail.jpg",
+      "bytes": 1027,
+      "sha256": "543da1b89530fda5c00e8165abb0d140b6d662d6f22b14368ad9bec85059038f"
+    },
+    {
+      "path": "aster-atelier/scene-02-xsmall.jpg",
+      "bytes": 1776,
+      "sha256": "4cf93c7964526db0da14da8960af3beea955f774dbb4c85f31bda70487c96327"
+    },
+    {
+      "path": "aster-atelier/scene-02.jpg",
+      "bytes": 7606,
+      "sha256": "31c2f3600374365245b1b093dbf97adea329162d6afd90d58f3dde84fb04f833"
+    },
+    {
+      "path": "aster-atelier/scene-02.mp4",
+      "bytes": 95999,
+      "sha256": "b0dffe23af63da5710732093f4c0d073cadfdec9f42f1db6ae0f6424c20c7b6d"
+    },
+    {
+      "path": "formwell/ktx2/scene-01.ktx2",
+      "bytes": 24723,
+      "sha256": "f8b77299e658ff3364129ed9ffa843a607046bb4af6d32d9626cefd7058dd235"
+    },
+    {
+      "path": "formwell/ktx2/scene-02.ktx2",
+      "bytes": 22988,
+      "sha256": "e9e70b88f0bac5780eced5ed56797172ec313b5ce5e8c687797d9a0f469cad65"
+    },
+    {
+      "path": "formwell/scene-01-large.jpg",
+      "bytes": 55547,
+      "sha256": "9e20b2fe9d1b324822df5e0c3b551cb1edd0d9da734f3b6b677475b54252e0ed"
+    },
+    {
+      "path": "formwell/scene-01-medium.jpg",
+      "bytes": 38533,
+      "sha256": "26c7155082566e98b1cab6bf27c0322ff40b6baac073e60c9ff38aa75c040e6b"
+    },
+    {
+      "path": "formwell/scene-01-small.jpg",
+      "bytes": 20418,
+      "sha256": "d5b505ab4b8e7c0298eb97b2575e9975340b9909f08ac4011d368ca442496210"
+    },
+    {
+      "path": "formwell/scene-01-thumbnail.jpg",
+      "bytes": 2248,
+      "sha256": "31b572db41e59b1b2ecfafff5c0b8ae52c8cde7cffd35421acb047fb782957f1"
+    },
+    {
+      "path": "formwell/scene-01-xsmall.jpg",
+      "bytes": 5298,
+      "sha256": "d60994b74f9b951c0edb3dbd02cb72a15a08238cb0d0a6908baf9469cdbdae0f"
+    },
+    {
+      "path": "formwell/scene-01.jpg",
+      "bytes": 33507,
+      "sha256": "eec1ee0d5058e44fb203fd5596adc905846faaae64622a4477e55fc14caba4f1"
+    },
+    {
+      "path": "formwell/scene-01.mp4",
+      "bytes": 77898,
+      "sha256": "6fdb248083d9d4b84a4e5c76746e34ee6c4377a25f818e43a1a6a70067141519"
+    },
+    {
+      "path": "formwell/scene-02-large.jpg",
+      "bytes": 46889,
+      "sha256": "fd80a0d22d1d3ee4db987668947f28628ff8149cc84672b3e7928b1799601cc3"
+    },
+    {
+      "path": "formwell/scene-02-medium.jpg",
+      "bytes": 33322,
+      "sha256": "e7c6cdf6af01e5d4a0d6fb35c7c7d3151cdb72ea59fc3e9e48f2e3246e0e45ec"
+    },
+    {
+      "path": "formwell/scene-02-small.jpg",
+      "bytes": 16447,
+      "sha256": "60ed9086cafdaa0c36b0b1256c2dd36603d59d3178de7e482996d5ead658e348"
+    },
+    {
+      "path": "formwell/scene-02-thumbnail.jpg",
+      "bytes": 1862,
+      "sha256": "eb974f9d9e3a101ef4284af79269855cf73a9f4856c399755575e42844df101f"
+    },
+    {
+      "path": "formwell/scene-02-xsmall.jpg",
+      "bytes": 4533,
+      "sha256": "80893783665e67a69fa444285ccdd49ca3d89af3459193ccbd84821bc611f2cb"
+    },
+    {
+      "path": "formwell/scene-02.jpg",
+      "bytes": 27664,
+      "sha256": "4932a52dd8f777496f83b56b44f4eee9cc1e2fe7bacbaccc9b37b86862a7cacf"
+    },
+    {
+      "path": "formwell/scene-02.mp4",
+      "bytes": 487143,
+      "sha256": "53cc2339c48ba889ee36f7dea9838553a009888362a39736830ab8c8815c7672"
+    },
+    {
+      "path": "kinetic-labs/ktx2/scene-01.ktx2",
+      "bytes": 7289,
+      "sha256": "151a3502d6373306041b2856ac6cbfac85d04f57b845f1221d1c04594904fc50"
+    },
+    {
+      "path": "kinetic-labs/ktx2/scene-02.ktx2",
+      "bytes": 20918,
+      "sha256": "b70dd846b353eba125259161fc61777068a257d3e40b198978f70c9236d200c8"
+    },
+    {
+      "path": "kinetic-labs/scene-01-large.jpg",
+      "bytes": 21060,
+      "sha256": "67d685e35e90354e27f642cde21e5b7082a9f805fb4274ac1c54453733ffe1be"
+    },
+    {
+      "path": "kinetic-labs/scene-01-medium.jpg",
+      "bytes": 13445,
+      "sha256": "fdb091639e8765b88d2897d82536257111fe4fc6d2dfb0ca9ecfb83a9d942e80"
+    },
+    {
+      "path": "kinetic-labs/scene-01-small.jpg",
+      "bytes": 6255,
+      "sha256": "164b5db42cf11a25beab0beefe69204eac8903b0b44d89d59eba2c4d7655591a"
+    },
+    {
+      "path": "kinetic-labs/scene-01-thumbnail.jpg",
+      "bytes": 1132,
+      "sha256": "1aa02f3d8e77e99760c7e36b1311f57bcc494019817f23c18f282fbd2b9e3351"
+    },
+    {
+      "path": "kinetic-labs/scene-01-xsmall.jpg",
+      "bytes": 1818,
+      "sha256": "5a1cee8d4b1cfcf59ea562bdedaf85b3f2efea74c12d5a534e1a38f71fe1b252"
+    },
+    {
+      "path": "kinetic-labs/scene-01.jpg",
+      "bytes": 10681,
+      "sha256": "4f27767b68f97178ae026021decf2cf01ddc4eeeda7eaf900ef181dbd95b9deb"
+    },
+    {
+      "path": "kinetic-labs/scene-01.mp4",
+      "bytes": 135160,
+      "sha256": "ce6c74313d586d56680d3451f0b71b67a1ccf0654c255ba805498f806cd334a4"
+    },
+    {
+      "path": "kinetic-labs/scene-02-large.jpg",
+      "bytes": 45339,
+      "sha256": "abb65871ae32c7ee50712dd43f06697804badf0394f73bed42b7d1519540c86c"
+    },
+    {
+      "path": "kinetic-labs/scene-02-medium.jpg",
+      "bytes": 28396,
+      "sha256": "51635606c0e67150c5fd6102a0913ef4e51ea3cbb73fe49e3512b229540b3aa9"
+    },
+    {
+      "path": "kinetic-labs/scene-02-small.jpg",
+      "bytes": 14948,
+      "sha256": "e884f4f4fbdccd53dd72f837bfd30e6a909f510967b9d41a4cae562eacc6814a"
+    },
+    {
+      "path": "kinetic-labs/scene-02-thumbnail.jpg",
+      "bytes": 1579,
+      "sha256": "971a923ba048cbcadbe9bdf59838dc95de52cd7f61e2765282a530c4b3358633"
+    },
+    {
+      "path": "kinetic-labs/scene-02-xsmall.jpg",
+      "bytes": 4031,
+      "sha256": "8f699dd76963d93dbb7d65d46359eda1213c6c2d5bca5d25975dc58b2b8461a2"
+    },
+    {
+      "path": "kinetic-labs/scene-02.jpg",
+      "bytes": 25422,
+      "sha256": "f547e7bd2470385ae9667ba0757c8cca1d20174f6b9b43e43d1dcc81ea4f48d7"
+    },
+    {
+      "path": "kinetic-labs/scene-02.mp4",
+      "bytes": 150280,
+      "sha256": "5786d766f51c11c3ceb06a94b29138a913f48080ea2d24fac992b0407770ad39"
+    },
+    {
+      "path": "lumen-dental/ktx2/scene-01.ktx2",
+      "bytes": 21496,
+      "sha256": "c5cd61b9dfc0d10361914a6e51a917b95d48a1a4d66af12032acec784bbd4cb1"
+    },
+    {
+      "path": "lumen-dental/ktx2/scene-02.ktx2",
+      "bytes": 21893,
+      "sha256": "2f17bb43bdc7c76333c8730432104eeb670a4828208e66f7d5ae9e4ddc8f60d4"
+    },
+    {
+      "path": "lumen-dental/scene-01-large.jpg",
+      "bytes": 43761,
+      "sha256": "30d7aeb68450135cd82015be8d4f5d4ec5c525bb9cf1f0ecb2b5588f56807021"
+    },
+    {
+      "path": "lumen-dental/scene-01-medium.jpg",
+      "bytes": 29682,
+      "sha256": "07999f765da1cae0790f8b3c290892ec7e5630f03802bfddf46bf8ff13422bda"
+    },
+    {
+      "path": "lumen-dental/scene-01-small.jpg",
+      "bytes": 15228,
+      "sha256": "beeee978b2f0c47427757d2f541277ea4e601bcb8b02bc69e4214ad738c94a3c"
+    },
+    {
+      "path": "lumen-dental/scene-01-thumbnail.jpg",
+      "bytes": 1807,
+      "sha256": "1c56a8bbe0e396eb95a4f5fd35ff77a0240690f91d7c6f5c08850a3c3a1c2d6f"
+    },
+    {
+      "path": "lumen-dental/scene-01-xsmall.jpg",
+      "bytes": 4292,
+      "sha256": "a8713a7fd408b60f4a0e8a1b5c7b72a97e6b917ff59ff4323102e995ec65a38e"
+    },
+    {
+      "path": "lumen-dental/scene-01.jpg",
+      "bytes": 26241,
+      "sha256": "343d7880927425fc0b0b7f1a479de6ef7d0ce5796c5ea9336389c01623a9ad48"
+    },
+    {
+      "path": "lumen-dental/scene-01.mp4",
+      "bytes": 201413,
+      "sha256": "db6879f8430fde4cce64d82e5183b29e1411b27eb1a6393365905541cac0f543"
+    },
+    {
+      "path": "lumen-dental/scene-02-large.jpg",
+      "bytes": 61630,
+      "sha256": "a1bc4dac34f7d51b12e2244e50c5d34e7cbdb2de68f5996007e39a2b3805f43b"
+    },
+    {
+      "path": "lumen-dental/scene-02-medium.jpg",
+      "bytes": 39619,
+      "sha256": "c190fcf62159799d52cd36c104be9e30cd02aa87878a672905d38663787fdccf"
+    },
+    {
+      "path": "lumen-dental/scene-02-small.jpg",
+      "bytes": 25147,
+      "sha256": "6be2ee94c08d0cca7d6e774917ab6563eace77249a319beb481d4d6c529c2383"
+    },
+    {
+      "path": "lumen-dental/scene-02-thumbnail.jpg",
+      "bytes": 3057,
+      "sha256": "3654ec8d517c481b5c3ea17d8ba4342a9d31690a86189f180702b3fb7126c1d9"
+    },
+    {
+      "path": "lumen-dental/scene-02-xsmall.jpg",
+      "bytes": 7013,
+      "sha256": "b37144e952ee345827285ed5ac2d4a6040ab3e5d32791c31f31e406d844dfd3e"
+    },
+    {
+      "path": "lumen-dental/scene-02.jpg",
+      "bytes": 25256,
+      "sha256": "d335308f42ffb8f127801bfba801244cc0678781b54560e6738de439a749a137"
+    },
+    {
+      "path": "lumen-dental/scene-02.mp4",
+      "bytes": 78336,
+      "sha256": "5307104cdaf029acea386d78848610b3383140277b0a5c23958da70960f2aa0c"
+    },
+    {
+      "path": "northline-homes/ktx2/scene-01.ktx2",
+      "bytes": 17009,
+      "sha256": "d7650ceaa88d3f63e716e77dee75f5463d7de51d257a5e5a2b3e88280aa640ec"
+    },
+    {
+      "path": "northline-homes/ktx2/scene-02.ktx2",
+      "bytes": 19190,
+      "sha256": "cf5a1d0744136ca11bdef8ae59ff0f1b452c52b02057791ec2c8af6409635ef1"
+    },
+    {
+      "path": "northline-homes/scene-01-large.jpg",
+      "bytes": 40768,
+      "sha256": "9de1e3cd2ee10d94bbad9562e491e0008c1f7c12f50e0908fb7591934670c58a"
+    },
+    {
+      "path": "northline-homes/scene-01-medium.jpg",
+      "bytes": 27104,
+      "sha256": "5dd6af4751779c255ff93eb429668232b6732260517ae248660eec517fc13b2f"
+    },
+    {
+      "path": "northline-homes/scene-01-small.jpg",
+      "bytes": 14299,
+      "sha256": "94d3adf059d0dd640fd5271eff72f39a6f61c3ca32a0d8cd5689e43e41872d3c"
+    },
+    {
+      "path": "northline-homes/scene-01-thumbnail.jpg",
+      "bytes": 1513,
+      "sha256": "d1947ea638a3976fb420dd303de8e1cd9fd828aa93a38cb3ab8b2c2fc48b48bd"
+    },
+    {
+      "path": "northline-homes/scene-01-xsmall.jpg",
+      "bytes": 3894,
+      "sha256": "4e76d1339ee33fe18af52a04943003417f0b55a608ff24ecade3d1226265ea82"
+    },
+    {
+      "path": "northline-homes/scene-01.jpg",
+      "bytes": 23701,
+      "sha256": "d0325bf51aa8341fd72b67a635ad32d7cfeeb8d852c6515b5fce561227630a4e"
+    },
+    {
+      "path": "northline-homes/scene-01.mp4",
+      "bytes": 166635,
+      "sha256": "3ecc9fa58a96b74f1a00d085eb91eb8fde295e56b5aa59293d44a1f16de8cde6"
+    },
+    {
+      "path": "northline-homes/scene-02-large.jpg",
+      "bytes": 59188,
+      "sha256": "3ccad77e9c2b17833698f63dbccea4325e1fe3c792d27ed8f12ce984adc56dba"
+    },
+    {
+      "path": "northline-homes/scene-02-medium.jpg",
+      "bytes": 36465,
+      "sha256": "425bb8a5bfd837ef6035122bd6bee1cc6ec8535b4fd91a1aa473395547100e02"
+    },
+    {
+      "path": "northline-homes/scene-02-small.jpg",
+      "bytes": 23851,
+      "sha256": "61f70af732c0bbfd021976168b0a95480eee4e0b54cd28047a3a8ec5a0974032"
+    },
+    {
+      "path": "northline-homes/scene-02-thumbnail.jpg",
+      "bytes": 2986,
+      "sha256": "1e256ed5f52ead589deb28356e3ffaea8a39f3ff3a4ed2fcfa172fa0efb1b94a"
+    },
+    {
+      "path": "northline-homes/scene-02-xsmall.jpg",
+      "bytes": 6357,
+      "sha256": "cbf2587cc02ce16bedfc53ba74d3334542522020c0bf8ec69e8e89e255e7f156"
+    },
+    {
+      "path": "northline-homes/scene-02.jpg",
+      "bytes": 24049,
+      "sha256": "346dde88cc78eedb364932cee7b3db9ae6cc68eefcca6be0e5c07d1ae42f63e4"
+    },
+    {
+      "path": "northline-homes/scene-02.mp4",
+      "bytes": 39691,
+      "sha256": "977e98b0d3947fc1d88a44532419c280b17d09884b6c0e8ba469840ec057f004"
+    },
+    {
+      "path": "noura-jewelry/ktx2/scene-01.ktx2",
+      "bytes": 23305,
+      "sha256": "3f89db94e7dd7da9eefafbf9c5e90d4146c6d334b7d21d62e8f90e8de82a659f"
+    },
+    {
+      "path": "noura-jewelry/ktx2/scene-02.ktx2",
+      "bytes": 6561,
+      "sha256": "79cb1863e00de50132e9d15928a787114fd88fb5866341f9d3076ca60ed39c92"
+    },
+    {
+      "path": "noura-jewelry/scene-01-large.jpg",
+      "bytes": 54498,
+      "sha256": "4ed8b44840d9e9ef3c0031b65959015e22c55eeea283c0dcb85c265c49810a79"
+    },
+    {
+      "path": "noura-jewelry/scene-01-medium.jpg",
+      "bytes": 37416,
+      "sha256": "ca2a1332bb21df5e0576d4358f9ac8ddb9effb2564dea1cd8d705faa846fc797"
+    },
+    {
+      "path": "noura-jewelry/scene-01-small.jpg",
+      "bytes": 19359,
+      "sha256": "a971c32d19d281bb44721e5667e79dea1a55d63bc9e51ce906684d0b0b459ca9"
+    },
+    {
+      "path": "noura-jewelry/scene-01-thumbnail.jpg",
+      "bytes": 2183,
+      "sha256": "a722972e8f3a8b8b4f4cea01080543bbf1f996f6de4fc7a7be80597bcaabc072"
+    },
+    {
+      "path": "noura-jewelry/scene-01-xsmall.jpg",
+      "bytes": 5053,
+      "sha256": "11f6f2c1efaa35611bd6025e5f5745d734cfe3a8838cdbe004e07f25484f3948"
+    },
+    {
+      "path": "noura-jewelry/scene-01.jpg",
+      "bytes": 32562,
+      "sha256": "1f6466722a95e3bec52d7fec27b051a387329f9d49bbdbf847f1e429fa2e109e"
+    },
+    {
+      "path": "noura-jewelry/scene-01.mp4",
+      "bytes": 130201,
+      "sha256": "fd7053cb81eed30eb58895f29a628a7865f1e405441e6beb2fd5875763fc997e"
+    },
+    {
+      "path": "noura-jewelry/scene-02-large.jpg",
+      "bytes": 25129,
+      "sha256": "64c8bcd4d861a0be7ee90e8ed9789248630f2be9d2ab445957a1456eb9acc70d"
+    },
+    {
+      "path": "noura-jewelry/scene-02-medium.jpg",
+      "bytes": 14760,
+      "sha256": "09629c0d75ed348f2ee867bb19b932b776b299f365f5aae2dd5a7c657f3c65ac"
+    },
+    {
+      "path": "noura-jewelry/scene-02-small.jpg",
+      "bytes": 7544,
+      "sha256": "2a8c9cc365df55f7caadcf12fbab2720424c9ae1bd0630d5f511b2f4357272ec"
+    },
+    {
+      "path": "noura-jewelry/scene-02-thumbnail.jpg",
+      "bytes": 1039,
+      "sha256": "706bc7bf55188b23a5e82c6341c0d6f2dd36eff35db726d97caaf892f45b2656"
+    },
+    {
+      "path": "noura-jewelry/scene-02-xsmall.jpg",
+      "bytes": 1809,
+      "sha256": "4a5003cffa142fbfb0dbdabf06b9f58318e1d0667c9560a4e158dd32c0d96b31"
+    },
+    {
+      "path": "noura-jewelry/scene-02.jpg",
+      "bytes": 7607,
+      "sha256": "0a041b1dee66ce5630b5309a6dad09357f19f8b19deda60a9b5abf1b17a0696c"
+    },
+    {
+      "path": "noura-jewelry/scene-02.mp4",
+      "bytes": 82537,
+      "sha256": "2742de15e690fc9247cdf7bdd6afe4fa5021b2f015e9b8d7eac06a889edcf9e4"
+    },
+    {
+      "path": "onda-house/ktx2/scene-01.ktx2",
+      "bytes": 21797,
+      "sha256": "bc8143b4e736ef441bd5e9d11a8971cae50c3d92580c61d444748a5c1d9b998c"
+    },
+    {
+      "path": "onda-house/ktx2/scene-02.ktx2",
+      "bytes": 25238,
+      "sha256": "e86d5186ccbff1967ac8e0de74e2896bce44323e91c3894dafcff1941ce9eaa2"
+    },
+    {
+      "path": "onda-house/scene-01-large.jpg",
+      "bytes": 43844,
+      "sha256": "34b3deca6277b2fe0398a4ddee37b814c1882ce59edd2f94695feb166d5ffff0"
+    },
+    {
+      "path": "onda-house/scene-01-medium.jpg",
+      "bytes": 30099,
+      "sha256": "41ce5a86bb000548618813a9ddc97826158c2c84ecaa9a06cbe17d86e9aca88e"
+    },
+    {
+      "path": "onda-house/scene-01-small.jpg",
+      "bytes": 15318,
+      "sha256": "d1a1d626cdfed9787840c84705657213dd01542ed9b53afd71a9bcb98444cd53"
+    },
+    {
+      "path": "onda-house/scene-01-thumbnail.jpg",
+      "bytes": 1802,
+      "sha256": "d72da3363d39eb43ff08d96acf7b19d4d625900b3c377721c3491cfb10a2d36b"
+    },
+    {
+      "path": "onda-house/scene-01-xsmall.jpg",
+      "bytes": 4293,
+      "sha256": "4ead1123155f5c0ebf1435e3d8d01afbecb2fde493bd669ceb4381ca6e4afbf4"
+    },
+    {
+      "path": "onda-house/scene-01.jpg",
+      "bytes": 26494,
+      "sha256": "9edd9999a742e77cd0288bc461670e3d73b73c73aa7b58225121046cadd1cffa"
+    },
+    {
+      "path": "onda-house/scene-01.mp4",
+      "bytes": 143195,
+      "sha256": "ad1d9a2b2949029dae89ec0b66e47111f1559a4299dba13baca051ec9a599801"
+    },
+    {
+      "path": "onda-house/scene-02-large.jpg",
+      "bytes": 56868,
+      "sha256": "06be50b29ec2827fad13562ceb6d2f5a926cab0e97b321007cd8bb3cbe6aec26"
+    },
+    {
+      "path": "onda-house/scene-02-medium.jpg",
+      "bytes": 39384,
+      "sha256": "e202327a45a0a7f62e9c3a1b046a10f3ea7969a5899f9da0a083b2f986e5d1b9"
+    },
+    {
+      "path": "onda-house/scene-02-small.jpg",
+      "bytes": 20762,
+      "sha256": "39526be200f2f49eaf23275bc7b94138d77e51dcc2b57faf64b0b85c3f9b7d68"
+    },
+    {
+      "path": "onda-house/scene-02-thumbnail.jpg",
+      "bytes": 2091,
+      "sha256": "a87e5e2ad09f4f4644f837ff4099efd5a0c32d1ca8656579c7f76606003f908b"
+    },
+    {
+      "path": "onda-house/scene-02-xsmall.jpg",
+      "bytes": 4974,
+      "sha256": "338d47d99c8464799ab9e5d4dc8bb16861969450894cd76dc113717ef997530c"
+    },
+    {
+      "path": "onda-house/scene-02.jpg",
+      "bytes": 36133,
+      "sha256": "a286862c0fbff182beeb834299b69550af31a214ea5028824c4beb7c989d1ac5"
+    },
+    {
+      "path": "roamstead/ktx2/scene-01.ktx2",
+      "bytes": 20865,
+      "sha256": "25616acb6ca1b96285af323e6ea044e49e84edab4d05537259c8ed6ead0d9285"
+    },
+    {
+      "path": "roamstead/ktx2/scene-02.ktx2",
+      "bytes": 24512,
+      "sha256": "34e97f9b1f0c7c8c13d4e1cfa5a334f76656a38162875381b338848f40267afa"
+    },
+    {
+      "path": "roamstead/scene-01-large.jpg",
+      "bytes": 45212,
+      "sha256": "6498929f1f302f2c9ff8c14d3f004527ab51160f0a8fc687cec499330365578c"
+    },
+    {
+      "path": "roamstead/scene-01-medium.jpg",
+      "bytes": 28238,
+      "sha256": "7e700b56ac1270c7bb8e33955ff3273a5db8f03dcfa3362ba538b1ce2f41bea5"
+    },
+    {
+      "path": "roamstead/scene-01-small.jpg",
+      "bytes": 14991,
+      "sha256": "d99417ac79347d4dc805636d4c49e6780d5d7fbc515386d6d1ccb4fb1fe9a92b"
+    },
+    {
+      "path": "roamstead/scene-01-thumbnail.jpg",
+      "bytes": 1572,
+      "sha256": "c875f130053591ccb11755b26006cf3890bc53ae76b8055cebb260cc887f8c46"
+    },
+    {
+      "path": "roamstead/scene-01-xsmall.jpg",
+      "bytes": 3999,
+      "sha256": "564bb7dd7351d5fd5d14d8e0a5b1fcc39fc0deab4ef3b7e851f7148af5a57e83"
+    },
+    {
+      "path": "roamstead/scene-01.jpg",
+      "bytes": 25516,
+      "sha256": "0d3c121b72e74152f709b7619cc5c87303cd1c38f2062a9a8a6d0fc6276532c1"
+    },
+    {
+      "path": "roamstead/scene-01.mp4",
+      "bytes": 143507,
+      "sha256": "5062807a5d8a3d14141f2b9232e422aff35460d6f3950b29ab76e684311ed552"
+    },
+    {
+      "path": "roamstead/scene-02-large.jpg",
+      "bytes": 55789,
+      "sha256": "ec4607b0af7e7520c7da9451bf303c5d5e02d00e0f8593a3c2f6cc8910112c0b"
+    },
+    {
+      "path": "roamstead/scene-02-medium.jpg",
+      "bytes": 38172,
+      "sha256": "443f331ff5ad978eef806ab7f671ee965d4c81b6420ba263864d497b70336297"
+    },
+    {
+      "path": "roamstead/scene-02-small.jpg",
+      "bytes": 20457,
+      "sha256": "b9755966bff84f4eac347974dce53e02fde1c641a09c67c47ac34ab3232dad84"
+    },
+    {
+      "path": "roamstead/scene-02-thumbnail.jpg",
+      "bytes": 2262,
+      "sha256": "27940fdce4b051ace409505369af4735badef257f077880859dc097ecfec57db"
+    },
+    {
+      "path": "roamstead/scene-02-xsmall.jpg",
+      "bytes": 5301,
+      "sha256": "adb3b64e72e070012c40253e9d55552c9c717ec1f20f5684d06f3f3fb6142b29"
+    },
+    {
+      "path": "roamstead/scene-02.jpg",
+      "bytes": 33692,
+      "sha256": "5418fa8f0c13e622cfc211dcef7a5a29844c4b3d9aaf89c97a8bd95fdf902363"
+    },
+    {
+      "path": "roamstead/scene-02.mp4",
+      "bytes": 83076,
+      "sha256": "1cede91b5f05ea2464f22f9031b69c763a55270056f6c727a6f785404d5a2b23"
+    },
+    {
+      "path": "showreel/ktx2/poster.ktx2",
+      "bytes": 27672,
+      "sha256": "4fe9631234c3280071c66fa5fa619862c004aff63b08c54da4cd2f38db2b7703"
+    },
+    {
+      "path": "showreel/poster-large.jpg",
+      "bytes": 61101,
+      "sha256": "26741f54ec0327292ab4d1c4fc83e6f984b6f2c93599a33cb6ac2dc7183d67b2"
+    },
+    {
+      "path": "showreel/poster-medium.jpg",
+      "bytes": 41758,
+      "sha256": "0be3267ecafb8f3f6a0e78d48ced7d1128880cb8c3c55a6ed5437c4c570fec7e"
+    },
+    {
+      "path": "showreel/poster-small.jpg",
+      "bytes": 20400,
+      "sha256": "24d3c2e6694dd88ca8a49203728a12b75792592c221a3dbd718bf3e7357c582c"
+    },
+    {
+      "path": "showreel/poster-thumbnail.jpg",
+      "bytes": 2062,
+      "sha256": "24ebd2ebd3d7a975293d9ad882b4bbec81bb6675de296b5b48601c5550d4ed0c"
+    },
+    {
+      "path": "showreel/poster-xsmall.jpg",
+      "bytes": 5150,
+      "sha256": "79291bc9b2c18b0ff946c914f4bce4f0727e5865326a14a5d018e9b058c367a4"
+    },
+    {
+      "path": "showreel/poster.jpg",
+      "bytes": 41763,
+      "sha256": "9c64079f05e0b7c84150be782f86387b2d7bd8ea695bb11effdeed9d337e8d76"
+    },
+    {
+      "path": "showreel/showreel.mp4",
+      "bytes": 644193,
+      "sha256": "aef225706dac7be1a455e3cddc8a4d6bab2a739dd8a58fae464b47f762f9f170"
+    },
+    {
+      "path": "solace-skin/ktx2/scene-01.ktx2",
+      "bytes": 21699,
+      "sha256": "844584f611242eebe620b91e24f4eb93d74cdeee6c17bf099a5ddb656cfc02f4"
+    },
+    {
+      "path": "solace-skin/ktx2/scene-02.ktx2",
+      "bytes": 22121,
+      "sha256": "d73e703524645b74f5ba575d12ce5751392598a25d2bf4efee962ac50f323c37"
+    },
+    {
+      "path": "solace-skin/scene-01-large.jpg",
+      "bytes": 44070,
+      "sha256": "acd77ae8adc1acc78763b86b560ab61845bedf71bbbf3c20e1df4254feb57b80"
+    },
+    {
+      "path": "solace-skin/scene-01-medium.jpg",
+      "bytes": 29694,
+      "sha256": "3a2f48a5848dce5a9d54c35bf92a64254e4edecc22ab786a3128ff2e43cef7cf"
+    },
+    {
+      "path": "solace-skin/scene-01-small.jpg",
+      "bytes": 15214,
+      "sha256": "10d25f1dbf596e1b853653e4f967dc771af683eb55d6d5c8dd2c505a67073b42"
+    },
+    {
+      "path": "solace-skin/scene-01-thumbnail.jpg",
+      "bytes": 1802,
+      "sha256": "d50f91b791cc41705b3e07f35659c25eb4f50a7813add90fdd0c61bc16b17183"
+    },
+    {
+      "path": "solace-skin/scene-01-xsmall.jpg",
+      "bytes": 4317,
+      "sha256": "24b5b0fe08d6722381e45283cb0ea43b7a441513e36b7b6d8b50e2edd0833d7c"
+    },
+    {
+      "path": "solace-skin/scene-01.jpg",
+      "bytes": 26499,
+      "sha256": "f0673217ae4c964940925c89bd8feec52cd6b3a158a9cc000afa4a75c3707b72"
+    },
+    {
+      "path": "solace-skin/scene-01.mp4",
+      "bytes": 210431,
+      "sha256": "d002cc319c48c11a95da97e3d7451cd6a732e8e1a4ffab320ed8834aa2f242ff"
+    },
+    {
+      "path": "solace-skin/scene-02-large.jpg",
+      "bytes": 61157,
+      "sha256": "f72f331d7bb4e424e734976712233a74f81d81c0aaa466c9ad54bc0e568cd0a3"
+    },
+    {
+      "path": "solace-skin/scene-02-medium.jpg",
+      "bytes": 39488,
+      "sha256": "0674a3080cbac2653883f7b40e4bdd671b6c4453452823b4d2a2d399775ce414"
+    },
+    {
+      "path": "solace-skin/scene-02-small.jpg",
+      "bytes": 25475,
+      "sha256": "5130d6a0d6ce15052e422f11cbac2dfd3ab6834f2fa6a7ee002d61ce91c870c9"
+    },
+    {
+      "path": "solace-skin/scene-02-thumbnail.jpg",
+      "bytes": 3064,
+      "sha256": "4c13eb10f4c05bf90a65bfdbd14ad7d6fd0fd1c6c4f301cead9f1fe1171b3fae"
+    },
+    {
+      "path": "solace-skin/scene-02-xsmall.jpg",
+      "bytes": 7034,
+      "sha256": "7a5953e55e91e37ddf427bc5ed2bbe3adf8c64e58a92a9d948368af7a8a8310a"
+    },
+    {
+      "path": "solace-skin/scene-02.jpg",
+      "bytes": 25481,
+      "sha256": "3230edcb15b014a4a5551817c74d6388509dabd9aaa9e95fdb97b941e0547cf5"
+    },
+    {
+      "path": "solace-skin/scene-02.mp4",
+      "bytes": 75859,
+      "sha256": "3feaade8e8458d8e49745cec1af74881924d2405a6473dc76d85d2bc242b7cd1"
+    },
+    {
+      "path": "solace-skin/scene-03.glb",
+      "bytes": 46892,
+      "sha256": "f662707d785b561a486798704312463f1f70bf8521e046844aa958efcfb1d75d"
+    },
+    {
+      "path": "vela-coffee/ktx2/scene-01.ktx2",
+      "bytes": 20421,
+      "sha256": "2b04032a66de17975d536f93a052eacc580d588853472395a74c536c5edbc84d"
+    },
+    {
+      "path": "vela-coffee/ktx2/scene-02.ktx2",
+      "bytes": 12251,
+      "sha256": "6cac32711f36cb405fab5d50136a5f0e9eff6d3a7b884d0fe6a2a11afbc4ee81"
+    },
+    {
+      "path": "vela-coffee/scene-01-large.jpg",
+      "bytes": 46398,
+      "sha256": "fa430c1a8ab36ed5b5e8f994691f6a4c56044d124257c16fe0238a74f3dd510c"
+    },
+    {
+      "path": "vela-coffee/scene-01-medium.jpg",
+      "bytes": 28605,
+      "sha256": "f5f98db9d216bc3bbfdfab2c4c129f4c4ba5aa93d618b418a38e20a66684de38"
+    },
+    {
+      "path": "vela-coffee/scene-01-small.jpg",
+      "bytes": 15268,
+      "sha256": "b69e2228ee58c2461c3a9a211459a0eab279fcd6a471f3b92f97d6646e1c3484"
+    },
+    {
+      "path": "vela-coffee/scene-01-thumbnail.jpg",
+      "bytes": 1590,
+      "sha256": "54529e6ddbe12443b6c5f94d161ecde5e03b549d8ae4113f1f7402e26107dd0e"
+    },
+    {
+      "path": "vela-coffee/scene-01-xsmall.jpg",
+      "bytes": 4019,
+      "sha256": "7f5201a637930d831c124f48a374836fffe252763142414d1a0c97e0437ab2bc"
+    },
+    {
+      "path": "vela-coffee/scene-01.jpg",
+      "bytes": 25654,
+      "sha256": "af7bf1ceeaf4ed1a690c9d243a636cf9d4ea5fb25c16a76c8df46a091996e54d"
+    },
+    {
+      "path": "vela-coffee/scene-01.mp4",
+      "bytes": 128434,
+      "sha256": "2a8d66a4ba4e1fb586943b1fa3bfddf984ee7946d93232d729aa81949069e7f2"
+    },
+    {
+      "path": "vela-coffee/scene-02-large.jpg",
+      "bytes": 48732,
+      "sha256": "0fe01344373f68fb52a102435fc11f431d5ab5a24cf45839039c1b84dda20634"
+    },
+    {
+      "path": "vela-coffee/scene-02-medium.jpg",
+      "bytes": 31649,
+      "sha256": "a2f61b3a99d560aba67c353fc1a7d38c88a8e9795742716239f1d7c90e81447f"
+    },
+    {
+      "path": "vela-coffee/scene-02-small.jpg",
+      "bytes": 17909,
+      "sha256": "6bd10d0e46dfe3ad21bf1b5b838c884755ee9d859268f3ea97a2ab19d3dcd8f6"
+    },
+    {
+      "path": "vela-coffee/scene-02-thumbnail.jpg",
+      "bytes": 2066,
+      "sha256": "4a2a9f6271ec1d3be093f4bf3a1f3d5b0a804139e02b1f28c51f634c40e55954"
+    },
+    {
+      "path": "vela-coffee/scene-02-xsmall.jpg",
+      "bytes": 4904,
+      "sha256": "2670dfe5cdda1d5f39cc0a25e2912ac8e7587529d049da645f3f8e9b46a9c7c5"
+    },
+    {
+      "path": "vela-coffee/scene-02.jpg",
+      "bytes": 15152,
+      "sha256": "a88cf63a9a998784fb933281c2bed57e02f7ecafac76189a363d9d6322b8981f"
+    }
+  ]
+}
