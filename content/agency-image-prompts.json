@@ -1,0 +1,130 @@
+{
+  "model": "gpt-image-2",
+  "quality": "high",
+  "outputDir": "output/imagegen/agency",
+  "common": {
+    "useCase": "ui-mockup",
+    "assetType": "full-frame, fully populated website portfolio preview",
+    "style": "shippable premium website UI inspired only by the eight local Qualyds style references; oversized clean typography, full-bleed niche photography, precise editorial grid, restrained rounded cards and pills, polished spacing, strong brand-specific color, not concept art",
+    "constraints": "show a complete believable website interface with a distinct custom symbol, wordmark, navigation, hero headline, meaningful subheadline, CTA, category or section labels, and visible body content; important copy must be crisp and correctly spelled; use the exact phrase Lorem ipsum dolor sit amet. only when filler is needed; include Concept fictif; no real brands, no trademarks, no awards, no metrics, no testimonials, no browser or device frame, no watermark",
+    "avoid": "anonymous moodboards, sparse sample screens, copied layouts, existing portfolio work, illegible or malformed text, generic dashboard styling, template-marketplace look, excessive glassmorphism, visual clutter",
+    "styleReferences": [
+      "docs/design-references/qualyds-gpt2-high-style/01-blue-editorial.png",
+      "docs/design-references/qualyds-gpt2-high-style/02-fitness-teal.png",
+      "docs/design-references/qualyds-gpt2-high-style/03-furniture-sage.png",
+      "docs/design-references/qualyds-gpt2-high-style/04-interior-orange.png",
+      "docs/design-references/qualyds-gpt2-high-style/05-architecture-dark.png",
+      "docs/design-references/qualyds-gpt2-high-style/06-solar-product.png",
+      "docs/design-references/qualyds-gpt2-high-style/07-interior-grid.png",
+      "docs/design-references/qualyds-gpt2-high-style/08-dental-clean.png"
+    ]
+  },
+  "showreel": {
+    "out": "showreel-keyframe.png",
+    "size": "2048x1152",
+    "prompt": "A cinematic wide composition made from the approved fictional premium website identities moving through a dark neutral spatial gallery. Preserve their wordmarks, typography, colors, populated UI, and recognizable art direction. Strong depth, elegant editorial rhythm, black, warm white, cobalt, lime, brushed metal, and mineral green accents. Add only QUALYDS, Nos sites en mouvement, and Concepts fictifs. No real brands, trademarks, metrics, device frames, malformed text, or watermark."
+  },
+  "concepts": [
+    {
+      "slug": "aster-atelier",
+      "name": "ASTER ATELIER",
+      "niche": "fictional independent fashion e-commerce brand",
+      "palette": "ivory, ink black, oxblood, muted silver",
+      "direction": "high-fashion editorial photography, asymmetrical magazine grid, refined serif display type, restrained product details",
+      "primary": "Create the desktop home page with a dramatic editorial hero, a quiet navigation, one fashion campaign image, and a precise collection preview.",
+      "secondary": "Create a different editorial collection page for the same brand, focused on garment details, a tall campaign image, filters, and a refined product grid.",
+      "secondarySize": "1024x1536"
+    },
+    {
+      "slug": "northline-homes",
+      "name": "NORTHLINE HOMES",
+      "niche": "fictional premium real-estate studio",
+      "palette": "warm stone, charcoal, chalk white, muted olive",
+      "direction": "architectural photography, spacious Swiss grid, discreet map cues, calm luxury",
+      "primary": "Create the desktop home page with one exceptional modern residence, simple property search controls, and a curated listing preview.",
+      "secondary": "Create a tall property-detail experience for the same brand with architectural imagery, concise facts, floor-plan cues, and a clear visit-request action.",
+      "secondarySize": "1024x1536"
+    },
+    {
+      "slug": "solace-skin",
+      "name": "SOLACE SKIN",
+      "niche": "fictional science-led skincare e-commerce brand",
+      "palette": "porcelain, pale peach, clinical blue, deep plum",
+      "direction": "premium skincare photography, translucent material studies, clean editorial commerce UI",
+      "primary": "Create the desktop home page with a sculptural skincare product hero, routine finder, ingredient story, and product cards.",
+      "secondary": "Create a tall product and routine page for the same brand with one bottle, ingredient layers, benefits, and a clear purchase action.",
+      "secondarySize": "1024x1536",
+      "square": "Create a square, centered interactive skincare product interface for the same brand, designed as an emissive texture for a rotating 3D browser card. Strong central bottle silhouette, crisp UI edges, no device frame."
+    },
+    {
+      "slug": "vela-coffee",
+      "name": "VELA COFFEE",
+      "niche": "fictional specialty coffee roaster and café",
+      "palette": "espresso brown, burnt orange, cream, electric cyan",
+      "direction": "tactile coffee photography, bold modern typography, energetic but uncluttered editorial grid",
+      "primary": "Create the desktop home page with coffee beans, a signature cup, roast selection, origin story, and online order action.",
+      "secondary": "Create a wide shop page for the same brand with colorful coffee bags, roast filters, tasting-note graphics, and a clean product grid.",
+      "secondarySize": "2048x1152"
+    },
+    {
+      "slug": "lumen-dental",
+      "name": "LUMEN DENTAL",
+      "niche": "fictional modern dental clinic",
+      "palette": "soft white, mineral blue, pale sage, graphite",
+      "direction": "warm clinical photography, reassuring whitespace, precise healthcare information hierarchy",
+      "primary": "Create the desktop home page with a welcoming clinic portrait, treatment overview, trust-building information, and a clear appointment action.",
+      "secondary": "Create a tall treatment page for the same clinic with a simple care journey, clean icons, one human portrait, and booking controls.",
+      "secondarySize": "1024x1536"
+    },
+    {
+      "slug": "kinetic-labs",
+      "name": "KINETIC LABS",
+      "niche": "fictional B2B workflow SaaS product",
+      "palette": "near black, bright cobalt, acid lime, cool gray",
+      "direction": "confident product-led SaaS interface, modular diagrams, crisp data visualization, bold geometric type",
+      "primary": "Create the desktop marketing home page with a clear product promise, a large workflow interface preview, feature modules, and a demo action.",
+      "secondary": "Create a wide product page for the same brand showing an automation canvas, connected steps, analytics preview, and practical navigation.",
+      "secondarySize": "2048x1152"
+    },
+    {
+      "slug": "formwell",
+      "name": "FORMWELL",
+      "niche": "fictional digital fitness and training platform",
+      "palette": "midnight navy, warm skin tones, vivid coral, off-white",
+      "direction": "editorial movement photography, strong condensed headings, clean program cards, premium sports energy",
+      "primary": "Create the desktop home page with an athlete in motion, program selection, trainer introduction, and membership action.",
+      "secondary": "Create a wide training-program page for the same brand with workout modules, progress cues, schedule cards, and confident editorial imagery.",
+      "secondarySize": "2048x1152"
+    },
+    {
+      "slug": "noura-jewelry",
+      "name": "NOURA JEWELRY",
+      "niche": "fictional contemporary fine-jewelry e-commerce brand",
+      "palette": "midnight black, champagne gold, pearl, deep emerald",
+      "direction": "luxury macro jewelry photography, dramatic negative space, elegant serif typography, minimal commerce UI",
+      "primary": "Create the desktop home page with one sculptural jewelry piece, collection navigation, craftsmanship story, and a restrained shop action.",
+      "secondary": "Create a tall product-detail page for the same brand with macro material imagery, size choices, craftsmanship notes, and a refined purchase action.",
+      "secondarySize": "1024x1536"
+    },
+    {
+      "slug": "roamstead",
+      "name": "ROAMSTEAD",
+      "niche": "fictional curated travel company",
+      "palette": "desert sand, deep ocean blue, terracotta, cloud white",
+      "direction": "cinematic destination photography, tactile itinerary cards, editorial travel journal layout",
+      "primary": "Create the desktop home page with an extraordinary remote destination, trip discovery controls, curated journeys, and an inquiry action.",
+      "secondary": "Create a wide itinerary page for the same brand with landscape photography, a day-by-day journey, map cues, and simple inquiry controls.",
+      "secondarySize": "2048x1152"
+    },
+    {
+      "slug": "onda-house",
+      "name": "ONDA HOUSE",
+      "niche": "fictional interior architecture studio",
+      "palette": "plaster white, walnut, clay, ink",
+      "direction": "quiet architectural photography, monographic portfolio grid, material-led art direction",
+      "primary": "Create the desktop studio home page with a serene interior, selected projects, material details, and a project inquiry action.",
+      "secondary": "Create a wide project case-study page for the same studio with immersive rooms, a plan fragment, material palette, and restrained captions.",
+      "secondarySize": "2048x1152"
+    }
+  ]
+}

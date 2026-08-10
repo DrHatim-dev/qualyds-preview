@@ -1,0 +1,251 @@
+{
+  "locale": "fr",
+  "brand": {
+    "name": "Qualyds",
+    "baseUrl": "https://qualyds.com",
+    "email": "contact@qualyds.com",
+    "location": "Casablanca, Maroc",
+    "title": "Qualyds — Création et refonte de sites web",
+    "description": "Qualyds conçoit et développe des sites web sur mesure, à partir de zéro ou en refonte, adaptés à votre activité, votre produit, votre marque et vos préférences."
+  },
+  "global": {
+    "close": "Fermer",
+    "about": "À propos",
+    "scrollDown": "Découvrir",
+    "loader": "Sites web sur mesure pensés pour votre activité",
+    "soundPrompt": "Cliquer pour activer le son",
+    "viewConcept": "Voir le projet",
+    "allConcepts": "Voir les projets",
+    "nextConcept": "Projet suivant",
+    "contactTitle": "Parlons de votre site",
+    "projectsTitle": "Projets",
+    "projectsIntro": "Les projets seront ajoutés bientôt.",
+    "projectsPopinTitle": "Projets à venir",
+    "footerBaseline": "Un projet ?",
+    "startProject": "Démarrer un projet",
+    "emailPlaceholder": "Votre e-mail",
+    "emailInvalid": "Adresse e-mail invalide",
+    "emailOpened": "Votre messagerie va s’ouvrir.",
+    "footerLinks": [
+      {
+        "label": "Site",
+        "url": "https://qualyds.com"
+      },
+      {
+        "label": "Services",
+        "url": "https://qualyds.com/services/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://qualyds.com/contact/"
+      }
+    ],
+    "projectPlaceholderLabel": "Projet à venir"
+  },
+  "home": {
+    "hero": "Nous créons votre site.<br/>Nous pouvons aussi refaire celui que vous avez.<br/>Le design suit votre activité,<br/>votre marque et vos besoins.",
+    "showreelLegend": "Aperçu à venir",
+    "methodEyebrow": "Notre méthode",
+    "methodBody": "Nous écoutons vos idées avant de créer le design.",
+    "missionEyebrow": "Notre mission",
+    "missionBody": "Un site clair, moderne et facile à utiliser."
+  },
+  "projects": [
+    {
+      "id": "01",
+      "title": "Projet 01",
+      "slug": "aster-atelier",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "02",
+      "title": "Projet 02",
+      "slug": "northline-homes",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "03",
+      "title": "Projet 03",
+      "slug": "solace-skin",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "04",
+      "title": "Projet 04",
+      "slug": "vela-coffee",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "05",
+      "title": "Projet 05",
+      "slug": "lumen-dental",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "06",
+      "title": "Projet 06",
+      "slug": "kinetic-labs",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "07",
+      "title": "Projet 07",
+      "slug": "formwell",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "08",
+      "title": "Projet 08",
+      "slug": "noura-jewelry",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "09",
+      "title": "Projet 09",
+      "slug": "roamstead",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    },
+    {
+      "id": "10",
+      "title": "Projet 10",
+      "slug": "onda-house",
+      "type": "Projet à venir",
+      "specs": "Projet à venir",
+      "summary": "Bientôt disponible.",
+      "overview": "Projet en préparation.",
+      "approach": "Détails à venir.",
+      "deliverables": "Design : À venir<br/>Développement : À venir"
+    }
+  ],
+  "studio": [
+    {
+      "number": "I",
+      "title": "Qualyds",
+      "slug": "qualyds",
+      "description": "Sites web sur mesure",
+      "paragraphs": [
+        "Nous créons des sites web sur mesure.",
+        "Nous pouvons partir de zéro ou refaire un site existant.",
+        "Chaque page a un rôle clair.",
+        "Le site fonctionne sur mobile et ordinateur.",
+        "Nous vous accompagnons jusqu’à la mise en ligne.",
+        "contact@qualyds.com"
+      ]
+    },
+    {
+      "number": "II",
+      "title": "Notre méthode",
+      "slug": "notre-methode",
+      "description": "De l’idée à la mise en ligne",
+      "paragraphs": [
+        "Nous commençons par écouter vos besoins.",
+        "Nous organisons les pages.",
+        "Nous créons le design.",
+        "Nous développons le site.",
+        "Nous testons chaque écran.",
+        "Nous restons disponibles après la mise en ligne."
+      ]
+    },
+    {
+      "number": "III",
+      "title": "Services",
+      "slug": "services",
+      "description": "Création, refonte et suivi",
+      "paragraphs": [
+        "Création : Sites vitrines<br/>Pages de vente<br/>Boutiques en ligne",
+        "Refonte : Structure<br/>Design<br/>Contenu",
+        "Développement : Mobile<br/>Contenu modifiable<br/>Animations",
+        "Qualité : Vitesse<br/>Visibilité sur Google<br/>Tests",
+        "Suivi : Mise en ligne<br/>Formation<br/>Maintenance",
+        "Nous adaptons le service à votre projet."
+      ]
+    },
+    {
+      "number": "IV",
+      "title": "Ce que vous obtenez",
+      "slug": "ce-que-vous-obtenez",
+      "description": "Un site prêt à utiliser",
+      "paragraphs": [
+        "Des pages faciles à comprendre.",
+        "Un design fidèle à votre marque.",
+        "Un site adapté à tous les écrans.",
+        "Les fonctions dont vous avez besoin.",
+        "Un contenu facile à modifier.",
+        "Un site testé et prêt à publier."
+      ]
+    },
+    {
+      "number": "V",
+      "title": "Pour qui",
+      "slug": "pour-qui",
+      "description": "Pour chaque type d’activité",
+      "paragraphs": [
+        "Marques : Présenter et vendre des produits.",
+        "Services : Expliquer une offre.",
+        "Commerces : Montrer un lieu ou un catalogue.",
+        "Logiciels : Présenter un produit.",
+        "Créatifs : Montrer leurs projets.",
+        "Entreprises : Remplacer un ancien site."
+      ]
+    },
+    {
+      "number": "VI",
+      "title": "Démarrer un projet",
+      "slug": "demarrer-un-projet",
+      "description": "Contactez-nous",
+      "paragraphs": [
+        "Dites-nous ce que vous faites.",
+        "Dites-nous ce qu’il vous faut.",
+        "Partagez votre identité visuelle si vous en avez une.",
+        "Nous définissons les pages et les fonctions.",
+        "Vous recevez une réponse simple.",
+        "Qualyds<br/>Casablanca, Maroc<br/><br/>contact@qualyds.com"
+      ]
+    }
+  ]
+}

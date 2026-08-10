@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "inputRoot": "output/imagegen/agency",
+  "outputRoot": "public/media/agency",
+  "sourceSizes": {
+    "landscape": {
+      "width": 2048,
+      "height": 1152
+    },
+    "portrait": {
+      "width": 1024,
+      "height": 1536
+    },
+    "square": {
+      "width": 2048,
+      "height": 2048
+    }
+  },
+  "video": {
+    "fps": 60,
+    "codec": "libx264",
+    "pixelFormat": "yuv420p",
+    "crf": 20,
+    "preset": "slow"
+  },
+  "motionStyles": [
+    "page-scroll",
+    "masked-reveal",
+    "carousel-change",
+    "hover-state",
+    "restrained-parallax"
+  ],
+  "responsiveWidths": {
+    "large": 1900,
+    "medium": 1400,
+    "small": 900,
+    "xsmall": 400,
+    "thumbnail": 245
+  },
+  "showreelSources": [
+    "aster-atelier/scene-01.mp4",
+    "vela-coffee/scene-01.mp4",
+    "kinetic-labs/scene-01.mp4",
+    "noura-jewelry/scene-01.mp4",
+    "roamstead/scene-01.mp4",
+    "onda-house/scene-01.mp4"
+  ],
+  "slots": [
+    {
+      "index": 0,
+      "id": "showreel",
+      "source": "showreel-keyframe.png",
+      "kind": "showreel",
+      "output": "showreel/showreel.mp4",
+      "poster": "showreel/poster.jpg",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 569
+      },
+      "posterSize": {
+        "width": 1400,
+        "height": 788
+      },
+      "original": {
+        "blockIndex": 1,
+        "mediaIndex": 0,
+        "gridWidth": 8,
+        "displayWidth": 933,
+        "displayHeight": 525
+      }
+    },
+    {
+      "index": 1,
+      "id": "aster-atelier-primary",
+      "source": "aster-atelier-primary.png",
+      "kind": "video",
+      "output": "aster-atelier/scene-01.mp4",
+      "poster": "aster-atelier/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 331
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 3,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 2,
+      "id": "aster-atelier-secondary",
+      "source": "aster-atelier-secondary.png",
+      "kind": "video",
+      "output": "aster-atelier/scene-02.mp4",
+      "poster": "aster-atelier/scene-02.jpg",
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 412
+      },
+      "posterSize": {
+        "width": 720,
+        "height": 960
+      },
+      "original": {
+        "blockIndex": 3,
+        "mediaIndex": 1,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      }
+    },
+    {
+      "index": 3,
+      "id": "northline-homes-primary",
+      "source": "northline-homes-primary.png",
+      "kind": "video",
+      "output": "northline-homes/scene-01.mp4",
+      "poster": "northline-homes/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 360
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 720
+      },
+      "original": {
+        "blockIndex": 4,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 4,
+      "id": "northline-homes-secondary",
+      "source": "northline-homes-secondary.png",
+      "kind": "video",
+      "output": "northline-homes/scene-02.mp4",
+      "poster": "northline-homes/scene-02.jpg",
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 361
+      },
+      "posterSize": {
+        "width": 720,
+        "height": 960
+      },
+      "original": {
+        "blockIndex": 4,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      }
+    },
+    {
+      "index": 5,
+      "id": "solace-skin-primary",
+      "source": "solace-skin-primary.png",
+      "kind": "video",
+      "output": "solace-skin/scene-01.mp4",
+      "poster": "solace-skin/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 340
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 6,
+      "id": "solace-skin-secondary",
+      "source": "solace-skin-secondary.png",
+      "kind": "video",
+      "output": "solace-skin/scene-02.mp4",
+      "poster": "solace-skin/scene-02.jpg",
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 202
+      },
+      "posterSize": {
+        "width": 720,
+        "height": 960
+      },
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      }
+    },
+    {
+      "index": 7,
+      "id": "solace-skin-square",
+      "source": "solace-skin-square.png",
+      "kind": "glb",
+      "output": "solace-skin/scene-03.glb",
+      "original": {
+        "blockIndex": 5,
+        "mediaIndex": 3,
+        "gridWidth": 3,
+        "displayWidth": 340,
+        "displayHeight": 340
+      }
+    },
+    {
+      "index": 8,
+      "id": "vela-coffee-primary",
+      "source": "vela-coffee-primary.png",
+      "kind": "video",
+      "output": "vela-coffee/scene-01.mp4",
+      "poster": "vela-coffee/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 244
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 7,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 9,
+      "id": "vela-coffee-secondary",
+      "source": "vela-coffee-secondary.png",
+      "kind": "image",
+      "output": "vela-coffee/scene-02.jpg",
+      "poster": "vela-coffee/scene-02.jpg",
+      "posterSize": {
+        "width": 750,
+        "height": 422
+      },
+      "original": {
+        "blockIndex": 7,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    },
+    {
+      "index": 10,
+      "id": "lumen-dental-primary",
+      "source": "lumen-dental-primary.png",
+      "kind": "video",
+      "output": "lumen-dental/scene-01.mp4",
+      "poster": "lumen-dental/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 299
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 8,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 11,
+      "id": "lumen-dental-secondary",
+      "source": "lumen-dental-secondary.png",
+      "kind": "video",
+      "output": "lumen-dental/scene-02.mp4",
+      "poster": "lumen-dental/scene-02.jpg",
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 288
+      },
+      "posterSize": {
+        "width": 720,
+        "height": 960
+      },
+      "original": {
+        "blockIndex": 8,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      }
+    },
+    {
+      "index": 12,
+      "id": "kinetic-labs-primary",
+      "source": "kinetic-labs-primary.png",
+      "kind": "video",
+      "output": "kinetic-labs/scene-01.mp4",
+      "poster": "kinetic-labs/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 407
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 9,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 13,
+      "id": "kinetic-labs-secondary",
+      "source": "kinetic-labs-secondary.png",
+      "kind": "video",
+      "output": "kinetic-labs/scene-02.mp4",
+      "poster": "kinetic-labs/scene-02.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 328
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 9,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    },
+    {
+      "index": 14,
+      "id": "formwell-primary",
+      "source": "formwell-primary.png",
+      "kind": "video",
+      "output": "formwell/scene-01.mp4",
+      "poster": "formwell/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 331
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 10,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 15,
+      "id": "formwell-secondary",
+      "source": "formwell-secondary.png",
+      "kind": "video",
+      "output": "formwell/scene-02.mp4",
+      "poster": "formwell/scene-02.jpg",
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "frames": 338
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 10,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    },
+    {
+      "index": 16,
+      "id": "noura-jewelry-primary",
+      "source": "noura-jewelry-primary.png",
+      "kind": "video",
+      "output": "noura-jewelry/scene-01.mp4",
+      "poster": "noura-jewelry/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 247
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 11,
+        "mediaIndex": 0,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    },
+    {
+      "index": 17,
+      "id": "noura-jewelry-secondary",
+      "source": "noura-jewelry-secondary.png",
+      "kind": "video",
+      "output": "noura-jewelry/scene-02.mp4",
+      "poster": "noura-jewelry/scene-02.jpg",
+      "video": {
+        "width": 720,
+        "height": 960,
+        "frames": 331
+      },
+      "posterSize": {
+        "width": 720,
+        "height": 960
+      },
+      "original": {
+        "blockIndex": 11,
+        "mediaIndex": 2,
+        "gridWidth": 4,
+        "displayWidth": 459,
+        "displayHeight": 612
+      }
+    },
+    {
+      "index": 18,
+      "id": "roamstead-primary",
+      "source": "roamstead-primary.png",
+      "kind": "video",
+      "output": "roamstead/scene-01.mp4",
+      "poster": "roamstead/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 280
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 12,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 19,
+      "id": "roamstead-secondary",
+      "source": "roamstead-secondary.png",
+      "kind": "video",
+      "output": "roamstead/scene-02.mp4",
+      "poster": "roamstead/scene-02.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 352
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 12,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    },
+    {
+      "index": 20,
+      "id": "onda-house-primary",
+      "source": "onda-house-primary.png",
+      "kind": "video",
+      "output": "onda-house/scene-01.mp4",
+      "poster": "onda-house/scene-01.jpg",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "frames": 179
+      },
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 13,
+        "mediaIndex": 0,
+        "gridWidth": 6,
+        "displayWidth": 696,
+        "displayHeight": 392
+      }
+    },
+    {
+      "index": 21,
+      "id": "onda-house-secondary",
+      "source": "onda-house-secondary.png",
+      "kind": "image",
+      "output": "onda-house/scene-02.jpg",
+      "poster": "onda-house/scene-02.jpg",
+      "posterSize": {
+        "width": 1280,
+        "height": 721
+      },
+      "original": {
+        "blockIndex": 13,
+        "mediaIndex": 2,
+        "gridWidth": 5,
+        "displayWidth": 577,
+        "displayHeight": 325
+      }
+    }
+  ]
+}

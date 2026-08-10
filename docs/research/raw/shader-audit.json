@@ -1,0 +1,63 @@
+[
+  {
+    "file": "entry.nmlBdY4S.js",
+    "bytes": 2019596,
+    "counts": {
+      "gl_Position": 17,
+      "gl_FragColor": 33,
+      "ShaderMaterial": 32,
+      "RawShaderMaterial": 11,
+      "vertexShader": 42,
+      "fragmentShader": 42,
+      "uniform": 204,
+      "varying": 114
+    },
+    "features": {
+      "fresnel": 21,
+      "displacement": 131,
+      "lut": 139,
+      "bloom": 17,
+      "blur": 77,
+      "sdf": 6,
+      "matcap": 29,
+      "normalMap": 152,
+      "toneMapping": 87,
+      "dither": 35,
+      "grain": 2,
+      "transition": 240
+    }
+  },
+  {
+    "file": "default.BZYNaK9D.js",
+    "bytes": 715037,
+    "counts": {
+      "gl_Position": 76,
+      "gl_FragColor": 93,
+      "ShaderMaterial": 0,
+      "RawShaderMaterial": 0,
+      "vertexShader": 89,
+      "fragmentShader": 91,
+      "uniform": 526,
+      "varying": 277
+    },
+    "features": {
+      "noise": 561,
+      "fresnel": 53,
+      "displacement": 3,
+      "chromatic": 54,
+      "sparkle": 5,
+      "dust": 17,
+      "lut": 187,
+      "bloom": 100,
+      "blur": 89,
+      "sdf": 120,
+      "msdf": 26,
+      "matcap": 52,
+      "normalMap": 127,
+      "toneMapping": 20,
+      "dither": 23,
+      "transition": 108,
+      "distortion": 8
+    }
+  }
+]

@@ -1,0 +1,3024 @@
+{
+  "en_home": {
+    "id": "1",
+    "type": "home",
+    "title": "Home",
+    "slug": "home",
+    "blocks": [
+      {
+        "type": "hero",
+        "text1": "Transcend anything seen<br/> or felt before by crafting<br/> unparalleled experiences<br/> for ambitious brands.",
+        "textAlign": "left",
+        "cta": null,
+        "url": null
+      },
+      {
+        "type": "media",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Showreel_Short_3_f3699e2f02.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 3646.03,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Showreel_63aa7388ec.jpg",
+              "mime": "image/jpeg",
+              "width": 1920,
+              "height": 1080,
+              "size": 120.85,
+              "formats": {
+                "large": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/large_Showreel_63aa7388ec.jpg",
+                  "hash": "large_Showreel_63aa7388ec",
+                  "mime": "image/jpeg",
+                  "name": "large_Showreel.jpg",
+                  "path": null,
+                  "size": 187.42,
+                  "width": 1900,
+                  "height": 1069
+                },
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Showreel_63aa7388ec.jpg",
+                  "hash": "small_Showreel_63aa7388ec",
+                  "mime": "image/jpeg",
+                  "name": "small_Showreel.jpg",
+                  "path": null,
+                  "size": 55.84,
+                  "width": 900,
+                  "height": 506
+                },
+                "medium": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Showreel_63aa7388ec.jpg",
+                  "hash": "medium_Showreel_63aa7388ec",
+                  "mime": "image/jpeg",
+                  "name": "medium_Showreel.jpg",
+                  "path": null,
+                  "size": 117.08,
+                  "width": 1400,
+                  "height": 788
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Showreel_63aa7388ec.jpg",
+                  "hash": "xsmall_Showreel_63aa7388ec",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Showreel.jpg",
+                  "path": null,
+                  "size": 14.24,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Showreel_63aa7388ec.jpg",
+                  "hash": "thumbnail_Showreel_63aa7388ec",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Showreel.jpg",
+                  "path": null,
+                  "size": 6.68,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 8,
+            "position": "center",
+            "margin": "none",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          }
+        ],
+        "backgroundColor": null,
+        "backgroundImage": null,
+        "videoPlayerSrc": {
+          "type": "video",
+          "url": "https://ams3.digitaloceanspaces.com/ig-medias-prod/00_IG_SHOWREEL_2024_DESKTOP_f715f32819.mp4",
+          "mime": "video/mp4"
+        },
+        "legend": "Showreel"
+      },
+      {
+        "type": "text",
+        "id": "40",
+        "align": "center",
+        "text1": "Our approach",
+        "text2": "A global leader in groundbreaking digital design and strategy, we help forward‑thinking clients achieve impact and growth.",
+        "text1Size": "small",
+        "text1Layout": "default",
+        "text2Size": "large",
+        "text2Layout": "default"
+      },
+      {
+        "type": "project",
+        "title": "Louis Vuitton VIA",
+        "slug": "louis-vuitton-1",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Tech, E-shop, NFT, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Louis Vuitton VIA"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/louis-vuitton-1",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_01_44142e6b4a.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2391.25,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_01_v2_a5bfaad79e.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 131.1,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_LV_01_v2_a5bfaad79e.jpg",
+                  "hash": "small_LV_01_v2_a5bfaad79e",
+                  "mime": "image/jpeg",
+                  "name": "small_LV 01 v2.jpg",
+                  "path": null,
+                  "size": 75.73,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_LV_01_v2_a5bfaad79e.jpg",
+                  "hash": "xsmall_LV_01_v2_a5bfaad79e",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_LV 01 v2.jpg",
+                  "path": null,
+                  "size": 19.95,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_LV_01_v2_a5bfaad79e.jpg",
+                  "hash": "thumbnail_LV_01_v2_a5bfaad79e",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_LV 01 v2.jpg",
+                  "path": null,
+                  "size": 8.52,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": "Explore our collaboration with Louis Vuitton on VIA, showcasing the Maison's Web 3 vision through its first digital trunk.",
+            "width": 6,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_02_v2_ce900a9d2a.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2072.41,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_02_v2_540fbdd1ae.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 59.59,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_LV_02_v2_540fbdd1ae.jpg",
+                  "hash": "small_LV_02_v2_540fbdd1ae",
+                  "mime": "image/jpeg",
+                  "name": "small_LV 02 v2.jpg",
+                  "path": null,
+                  "size": 64.39,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_LV_02_v2_540fbdd1ae.jpg",
+                  "hash": "xsmall_LV_02_v2_540fbdd1ae",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_LV 02 v2.jpg",
+                  "path": null,
+                  "size": 19.08,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_LV_02_v2_540fbdd1ae.jpg",
+                  "hash": "thumbnail_LV_02_v2_540fbdd1ae",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_LV 02 v2.jpg",
+                  "path": null,
+                  "size": 8.7,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "1"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "David Whyte Experience",
+        "slug": "david-whyte-experience",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Experience, Watercolor",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "David Whyte Experience"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/david-whyte-experience",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_01_v2_838d74bd8d.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1696.65,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_01_b94f57296b.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 720,
+              "size": 99.4,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_David_Whyte_01_b94f57296b.jpg",
+                  "hash": "small_David_Whyte_01_b94f57296b",
+                  "mime": "image/jpeg",
+                  "name": "small_David Whyte 01.jpg",
+                  "path": null,
+                  "size": 59.23,
+                  "width": 900,
+                  "height": 506
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_David_Whyte_01_b94f57296b.jpg",
+                  "hash": "xsmall_David_Whyte_01_b94f57296b",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_David Whyte 01.jpg",
+                  "path": null,
+                  "size": 15.11,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_David_Whyte_01_b94f57296b.jpg",
+                  "hash": "thumbnail_David_Whyte_01_b94f57296b",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_David Whyte 01.jpg",
+                  "path": null,
+                  "size": 6.45,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Step into David Whyte's poetry in a digital journey, capturing life's profound moments with artistic depth.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_03_9e40ec2070.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1744.15,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_03_0adbd2c713.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 57.91,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_David_Whyte_03_0adbd2c713.jpg",
+                  "hash": "small_David_Whyte_03_0adbd2c713",
+                  "mime": "image/jpeg",
+                  "name": "small_David Whyte 03.jpg",
+                  "path": null,
+                  "size": 54.31,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_David_Whyte_03_0adbd2c713.jpg",
+                  "hash": "xsmall_David_Whyte_03_0adbd2c713",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_David Whyte 03.jpg",
+                  "path": null,
+                  "size": 16.3,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_David_Whyte_03_0adbd2c713.jpg",
+                  "hash": "thumbnail_David_Whyte_03_0adbd2c713",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_David Whyte 03.jpg",
+                  "path": null,
+                  "size": 7.36,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Cartier End of Year 23",
+        "slug": "cartier-end-of-year-23",
+        "projectType": "E-Shop",
+        "projectSpecs": "Design, Experience, E-shop",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Cartier End of Year 23"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/cartier-end-of-year-23",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_01_310fc52fe3.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1757.35,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_01_V2_ebfc3e1430.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 36.47,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+                  "hash": "small_Cartier_EOY_01_V2_ebfc3e1430",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier EOY 01 V2.jpg",
+                  "path": null,
+                  "size": 21.75,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+                  "hash": "xsmall_Cartier_EOY_01_V2_ebfc3e1430",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier EOY 01 V2.jpg",
+                  "path": null,
+                  "size": 6.36,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+                  "hash": "thumbnail_Cartier_EOY_01_V2_ebfc3e1430",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier EOY 01 V2.jpg",
+                  "path": null,
+                  "size": 3.13,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Discover Cartier's End of Year: redefining elegance with an immersive campaign, Above the Clouds.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_02_v2_dc59d7f090.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 520.27,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_03_V2_7f15b1200a.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 39.61,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_EOY_03_V2_7f15b1200a.jpg",
+                  "hash": "small_Cartier_EOY_03_V2_7f15b1200a",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier EOY 03 V2.jpg",
+                  "path": null,
+                  "size": 34.79,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_EOY_03_V2_7f15b1200a.jpg",
+                  "hash": "xsmall_Cartier_EOY_03_V2_7f15b1200a",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier EOY 03 V2.jpg",
+                  "path": null,
+                  "size": 8.62,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_EOY_03_V2_7f15b1200a.jpg",
+                  "hash": "thumbnail_Cartier_EOY_03_V2_7f15b1200a",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier EOY 03 V2.jpg",
+                  "path": null,
+                  "size": 4.23,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "glb",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/CARTIER_EOY_v3_79b0f89b22.glb",
+              "mime": "application/octet-stream",
+              "width": null,
+              "height": null,
+              "size": 654.46,
+              "formats": null
+            },
+            "videoPreview": null,
+            "legend": null,
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 800,
+            "mediaHeight": 800,
+            "index": "3"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "id": "43",
+        "align": "center",
+        "text1": "Our mission",
+        "text2": "We partner with exceptional clients, helping drive their success.",
+        "text1Size": "small",
+        "text1Layout": "default",
+        "text2Size": "large",
+        "text2Layout": "default"
+      },
+      {
+        "type": "project",
+        "title": "Chartogne Taillet",
+        "slug": "chartogne-taillet-1",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Champagne, Experience, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Chartogne Taillet"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/chartogne-taillet-1",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_01_114d7da5b8.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1830.08,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_01_v2_8b5e3a7939.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 194.05,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_01_v2_8b5e3a7939.jpg",
+                  "hash": "small_Chartogne_01_v2_8b5e3a7939",
+                  "mime": "image/jpeg",
+                  "name": "small_Chartogne 01 v2.jpg",
+                  "path": null,
+                  "size": 96.9,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Chartogne_01_v2_8b5e3a7939.jpg",
+                  "hash": "xsmall_Chartogne_01_v2_8b5e3a7939",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Chartogne 01 v2.jpg",
+                  "path": null,
+                  "size": 17.95,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_01_v2_8b5e3a7939.jpg",
+                  "hash": "thumbnail_Chartogne_01_v2_8b5e3a7939",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Chartogne 01 v2.jpg",
+                  "path": null,
+                  "size": 6.24,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "center",
+            "margin": "grid_3",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Explore the rich heritage and vineyards of Chartogne-Taillet through immersive digital storytelling.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Chartogne_03_7476a61852.jpg",
+              "mime": "image/jpeg",
+              "width": 2160,
+              "height": 1215,
+              "size": 249.47,
+              "formats": {
+                "large": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/large_Chartogne_03_7476a61852.jpg",
+                  "hash": "large_Chartogne_03_7476a61852",
+                  "mime": "image/jpeg",
+                  "name": "large_Chartogne 03.jpg",
+                  "path": null,
+                  "size": 76.01,
+                  "width": 1000,
+                  "height": 563
+                },
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_03_7476a61852.jpg",
+                  "hash": "small_Chartogne_03_7476a61852",
+                  "mime": "image/jpeg",
+                  "name": "small_Chartogne 03.jpg",
+                  "path": null,
+                  "size": 23.34,
+                  "width": 500,
+                  "height": 281
+                },
+                "medium": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Chartogne_03_7476a61852.jpg",
+                  "hash": "medium_Chartogne_03_7476a61852",
+                  "mime": "image/jpeg",
+                  "name": "medium_Chartogne 03.jpg",
+                  "path": null,
+                  "size": 47.09,
+                  "width": 750,
+                  "height": 422
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_03_7476a61852.jpg",
+                  "hash": "thumbnail_Chartogne_03_7476a61852",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Chartogne 03.jpg",
+                  "path": null,
+                  "size": 6.65,
+                  "width": 245,
+                  "height": 137
+                }
+              }
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_02_v2_0e70cde19a.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 112.83,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_02_v2_0e70cde19a.jpg",
+                  "hash": "small_Chartogne_02_v2_0e70cde19a",
+                  "mime": "image/jpeg",
+                  "name": "small_Chartogne 02 v2.jpg",
+                  "path": null,
+                  "size": 63.24,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Chartogne_02_v2_0e70cde19a.jpg",
+                  "hash": "xsmall_Chartogne_02_v2_0e70cde19a",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Chartogne 02 v2.jpg",
+                  "path": null,
+                  "size": 15.64,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_02_v2_0e70cde19a.jpg",
+                  "hash": "thumbnail_Chartogne_02_v2_0e70cde19a",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Chartogne 02 v2.jpg",
+                  "path": null,
+                  "size": 6.5,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Cartier in Time",
+        "slug": "cartier-in-time",
+        "projectType": "Web Experience",
+        "projectSpecs": "Experience, Design, Film",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Cartier in Time"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/cartier-in-time",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_01_0a3d952723.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1338.96,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_01_v2_da1e4befa9.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 75.27,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Time_01_v2_da1e4befa9.jpg",
+                  "hash": "small_Cartier_Time_01_v2_da1e4befa9",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier Time 01 v2.jpg",
+                  "path": null,
+                  "size": 47.25,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Time_01_v2_da1e4befa9.jpg",
+                  "hash": "xsmall_Cartier_Time_01_v2_da1e4befa9",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier Time 01 v2.jpg",
+                  "path": null,
+                  "size": 13.04,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Time_01_v2_da1e4befa9.jpg",
+                  "hash": "thumbnail_Cartier_Time_01_v2_da1e4befa9",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier Time 01 v2.jpg",
+                  "path": null,
+                  "size": 5.7,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Dive into a journey with Jake Gyllenhaal, unveiling Cartier’s timeless bond with time in a stunning digital showcase.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_02_v2_4ff6778abf.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 492.95,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_02_v2_4b0a3bc61f.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 34.97,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+                  "hash": "small_Cartier_Time_02_v2_4b0a3bc61f",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier Time 02 v2.jpg",
+                  "path": null,
+                  "size": 31.99,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+                  "hash": "xsmall_Cartier_Time_02_v2_4b0a3bc61f",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier Time 02 v2.jpg",
+                  "path": null,
+                  "size": 9.66,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+                  "hash": "thumbnail_Cartier_Time_02_v2_4b0a3bc61f",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier Time 02 v2.jpg",
+                  "path": null,
+                  "size": 4.76,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Aten7",
+        "slug": "aten7",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Tech, Strategy, 3D, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Aten7"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/aten7",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_01_0835552052.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2850.83,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_01_v2_5b25bdd826.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 101.79,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Aten7_01_v2_5b25bdd826.jpg",
+                  "hash": "small_Aten7_01_v2_5b25bdd826",
+                  "mime": "image/jpeg",
+                  "name": "small_Aten7 01 v2.jpg",
+                  "path": null,
+                  "size": 55.56,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Aten7_01_v2_5b25bdd826.jpg",
+                  "hash": "xsmall_Aten7_01_v2_5b25bdd826",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Aten7 01 v2.jpg",
+                  "path": null,
+                  "size": 14.18,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Aten7_01_v2_5b25bdd826.jpg",
+                  "hash": "thumbnail_Aten7_01_v2_5b25bdd826",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Aten7 01 v2.jpg",
+                  "path": null,
+                  "size": 6.48,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Uncover the secrets of Aten7 and the rise of EVA in the immersive \"Toom Archives\" experience.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_02_34d31c73cd.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1168.23,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_02_v2_ef89e32aae.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 28.21,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Aten7_02_v2_ef89e32aae.jpg",
+                  "hash": "small_Aten7_02_v2_ef89e32aae",
+                  "mime": "image/jpeg",
+                  "name": "small_Aten7 02 v2.jpg",
+                  "path": null,
+                  "size": 18.32,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Aten7_02_v2_ef89e32aae.jpg",
+                  "hash": "xsmall_Aten7_02_v2_ef89e32aae",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Aten7 02 v2.jpg",
+                  "path": null,
+                  "size": 5.14,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Aten7_02_v2_ef89e32aae.jpg",
+                  "hash": "thumbnail_Aten7_02_v2_ef89e32aae",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Aten7 02 v2.jpg",
+                  "path": null,
+                  "size": 2.59,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Gleec",
+        "slug": "gleec",
+        "projectType": "Corporate",
+        "projectSpecs": "Design, Tech, Strategy",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Gleec"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/gleec",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_01_3c7a042fbb.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2361.07,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_01_v2_660ff457b7.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 97.85,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Gleec_01_v2_660ff457b7.jpg",
+                  "hash": "small_Gleec_01_v2_660ff457b7",
+                  "mime": "image/jpeg",
+                  "name": "small_Gleec 01 v2.jpg",
+                  "path": null,
+                  "size": 57.53,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Gleec_01_v2_660ff457b7.jpg",
+                  "hash": "xsmall_Gleec_01_v2_660ff457b7",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Gleec 01 v2.jpg",
+                  "path": null,
+                  "size": 16.05,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Gleec_01_v2_660ff457b7.jpg",
+                  "hash": "thumbnail_Gleec_01_v2_660ff457b7",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Gleec 01 v2.jpg",
+                  "path": null,
+                  "size": 7.1,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Explore the GLEEC ecosystem — a mobile-first gateway showcasing their unified crypto ecosystem through cutting-edge digital design.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_02_v2_ceb8bfcf3c.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1614.42,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_02_v2_f0ec027b92.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 45.42,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Gleec_02_v2_f0ec027b92.jpg",
+                  "hash": "small_Gleec_02_v2_f0ec027b92",
+                  "mime": "image/jpeg",
+                  "name": "small_Gleec 02 v2.jpg",
+                  "path": null,
+                  "size": 29.48,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Gleec_02_v2_f0ec027b92.jpg",
+                  "hash": "xsmall_Gleec_02_v2_f0ec027b92",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Gleec 02 v2.jpg",
+                  "path": null,
+                  "size": 8.19,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Gleec_02_v2_f0ec027b92.jpg",
+                  "hash": "thumbnail_Gleec_02_v2_f0ec027b92",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Gleec 02 v2.jpg",
+                  "path": null,
+                  "size": 3.67,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Dioriviera",
+        "slug": "dioriviera-1",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, E-shop, Experience, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Dioriviera"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/dioriviera-1",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_01_f274422e91.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1759.61,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_01_v2_53e6b6cac8.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 111.45,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Dior_01_v2_53e6b6cac8.jpg",
+                  "hash": "small_Dior_01_v2_53e6b6cac8",
+                  "mime": "image/jpeg",
+                  "name": "small_Dior 01 v2.jpg",
+                  "path": null,
+                  "size": 71.69,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Dior_01_v2_53e6b6cac8.jpg",
+                  "hash": "xsmall_Dior_01_v2_53e6b6cac8",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Dior 01 v2.jpg",
+                  "path": null,
+                  "size": 22.04,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Dior_01_v2_53e6b6cac8.jpg",
+                  "hash": "thumbnail_Dior_01_v2_53e6b6cac8",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Dior 01 v2.jpg",
+                  "path": null,
+                  "size": 10.21,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Step into an exquisite 3D journey through Dioriviera, where Maria Grazia Chiuri’s visionary designs come to life in breathtaking detail.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_02_99b0564cb0.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2354.71,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_02_v2_8cc5b2615a.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 64.03,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Dior_02_v2_8cc5b2615a.jpg",
+                  "hash": "small_Dior_02_v2_8cc5b2615a",
+                  "mime": "image/jpeg",
+                  "name": "small_Dior 02 v2.jpg",
+                  "path": null,
+                  "size": 63.09,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Dior_02_v2_8cc5b2615a.jpg",
+                  "hash": "xsmall_Dior_02_v2_8cc5b2615a",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Dior 02 v2.jpg",
+                  "path": null,
+                  "size": 17.79,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Dior_02_v2_8cc5b2615a.jpg",
+                  "hash": "thumbnail_Dior_02_v2_8cc5b2615a",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Dior 02 v2.jpg",
+                  "path": null,
+                  "size": 8.22,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Longines Spirit Zulu Time",
+        "slug": "longines-zulu-time",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Longines Spirit Zulu Time"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/longines-zulu-time",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_01_v2_40249484cb.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 889.4,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_01_v2_3b01d0326b.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 43.07,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Longines_01_v2_3b01d0326b.jpg",
+                  "hash": "small_Longines_01_v2_3b01d0326b",
+                  "mime": "image/jpeg",
+                  "name": "small_Longines 01 v2.jpg",
+                  "path": null,
+                  "size": 27.88,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Longines_01_v2_3b01d0326b.jpg",
+                  "hash": "xsmall_Longines_01_v2_3b01d0326b",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Longines 01 v2.jpg",
+                  "path": null,
+                  "size": 8.6,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Longines_01_v2_3b01d0326b.jpg",
+                  "hash": "thumbnail_Longines_01_v2_3b01d0326b",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Longines 01 v2.jpg",
+                  "path": null,
+                  "size": 4.05,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Embark on the pioneering flights of Amy Johnson, Clyde Pangborn, and Hugh Herndon Jr. Discover Longines Spirit Zulu Time: honoring aviation pioneers with precision and innovation.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_02_v2_0c31a77891.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1499.44,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_02_v2_5f1ca49379.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 38.15,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Longines_02_v2_5f1ca49379.jpg",
+                  "hash": "small_Longines_02_v2_5f1ca49379",
+                  "mime": "image/jpeg",
+                  "name": "small_Longines 02 v2.jpg",
+                  "path": null,
+                  "size": 25.06,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Longines_02_v2_5f1ca49379.jpg",
+                  "hash": "xsmall_Longines_02_v2_5f1ca49379",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Longines 02 v2.jpg",
+                  "path": null,
+                  "size": 7.94,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Longines_02_v2_5f1ca49379.jpg",
+                  "hash": "thumbnail_Longines_02_v2_5f1ca49379",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Longines 02 v2.jpg",
+                  "path": null,
+                  "size": 4.14,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Masar Destination",
+        "slug": "masar-destination",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Experience, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Masar Destination"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/masar-destination",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_01_v2_96ba3b6853.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 777.06,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_01_v2_7d8553d22e.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 77.18,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Masar_01_v2_7d8553d22e.jpg",
+                  "hash": "small_Masar_01_v2_7d8553d22e",
+                  "mime": "image/jpeg",
+                  "name": "small_Masar 01 v2.jpg",
+                  "path": null,
+                  "size": 44.79,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Masar_01_v2_7d8553d22e.jpg",
+                  "hash": "xsmall_Masar_01_v2_7d8553d22e",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Masar 01 v2.jpg",
+                  "path": null,
+                  "size": 11.2,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Masar_01_v2_7d8553d22e.jpg",
+                  "hash": "thumbnail_Masar_01_v2_7d8553d22e",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Masar 01 v2.jpg",
+                  "path": null,
+                  "size": 4.89,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "center",
+            "margin": "none",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Explore Masar’s Vision: A captivating digital experience redefining the urban heart of Saudi Arabia.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_02_v2_48e6a8c72c.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 56.29,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Masar_02_v2_48e6a8c72c.jpg",
+                  "hash": "small_Masar_02_v2_48e6a8c72c",
+                  "mime": "image/jpeg",
+                  "name": "small_Masar 02 v2.jpg",
+                  "path": null,
+                  "size": 31.34,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Masar_02_v2_48e6a8c72c.jpg",
+                  "hash": "xsmall_Masar_02_v2_48e6a8c72c",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Masar 02 v2.jpg",
+                  "path": null,
+                  "size": 6.66,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Masar_02_v2_48e6a8c72c.jpg",
+                  "hash": "thumbnail_Masar_02_v2_48e6a8c72c",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Masar 02 v2.jpg",
+                  "path": null,
+                  "size": 2.82,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "videoPreview": null,
+            "legend": null,
+            "width": 5,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Midwam",
+        "slug": "midwam",
+        "projectType": "Corporate",
+        "projectSpecs": "Design, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Midwam"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/midwam",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_01_53916bc619.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1437.72,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_01_v2_5db25db950.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 48.42,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Midwam_01_v2_5db25db950.jpg",
+                  "hash": "small_Midwam_01_v2_5db25db950",
+                  "mime": "image/jpeg",
+                  "name": "small_Midwam 01 v2.jpg",
+                  "path": null,
+                  "size": 26.44,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Midwam_01_v2_5db25db950.jpg",
+                  "hash": "xsmall_Midwam_01_v2_5db25db950",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Midwam 01 v2.jpg",
+                  "path": null,
+                  "size": 7.14,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Midwam_01_v2_5db25db950.jpg",
+                  "hash": "thumbnail_Midwam_01_v2_5db25db950",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Midwam 01 v2.jpg",
+                  "path": null,
+                  "size": 3.7,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Dive deeper into Midwam's vision — an extraordinary blend of human-centric design and immersive storytelling.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_02_62d209d0c9.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 532.95,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_02_v2_b69cd6d8fb.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 59.51,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Midwam_02_v2_b69cd6d8fb.jpg",
+                  "hash": "small_Midwam_02_v2_b69cd6d8fb",
+                  "mime": "image/jpeg",
+                  "name": "small_Midwam 02 v2.jpg",
+                  "path": null,
+                  "size": 36.75,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Midwam_02_v2_b69cd6d8fb.jpg",
+                  "hash": "xsmall_Midwam_02_v2_b69cd6d8fb",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Midwam 02 v2.jpg",
+                  "path": null,
+                  "size": 10.44,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Midwam_02_v2_b69cd6d8fb.jpg",
+                  "hash": "thumbnail_Midwam_02_v2_b69cd6d8fb",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Midwam 02 v2.jpg",
+                  "path": null,
+                  "size": 5.1,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Omega Space Sustainability",
+        "slug": "omega-space",
+        "projectType": "Corporate",
+        "projectSpecs": "Design, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Omega Space Sustainability"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/omega-space",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_01_dc50de4e80.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1059.04,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_01_v2_d592c0afdc.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 44.86,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Omega_01_v2_d592c0afdc.jpg",
+                  "hash": "small_Omega_01_v2_d592c0afdc",
+                  "mime": "image/jpeg",
+                  "name": "small_Omega 01 v2.jpg",
+                  "path": null,
+                  "size": 27.27,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Omega_01_v2_d592c0afdc.jpg",
+                  "hash": "xsmall_Omega_01_v2_d592c0afdc",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Omega 01 v2.jpg",
+                  "path": null,
+                  "size": 6.99,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Omega_01_v2_d592c0afdc.jpg",
+                  "hash": "thumbnail_Omega_01_v2_d592c0afdc",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Omega 01 v2.jpg",
+                  "path": null,
+                  "size": 3.18,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Discover OMEGA’s Journey in Space Sustainability — Shaping Innovation and Pioneering Impact.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_02_v2_5f34880dd9.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 346.24,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_02_v2_8794daa27d.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 60.51,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Omega_02_v2_8794daa27d.jpg",
+                  "hash": "small_Omega_02_v2_8794daa27d",
+                  "mime": "image/jpeg",
+                  "name": "small_Omega 02 v2.jpg",
+                  "path": null,
+                  "size": 54.91,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Omega_02_v2_8794daa27d.jpg",
+                  "hash": "xsmall_Omega_02_v2_8794daa27d",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Omega 02 v2.jpg",
+                  "path": null,
+                  "size": 14.77,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Omega_02_v2_8794daa27d.jpg",
+                  "hash": "thumbnail_Omega_02_v2_8794daa27d",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Omega 02 v2.jpg",
+                  "path": null,
+                  "size": 6.79,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Orano",
+        "slug": "orano",
+        "projectType": "Corporate",
+        "projectSpecs": "Design, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Orano"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/orano",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_01_V2_8c629ee69d.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1372.99,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_01_v2_863bab9258.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 67.07,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Orano_01_v2_863bab9258.jpg",
+                  "hash": "small_Orano_01_v2_863bab9258",
+                  "mime": "image/jpeg",
+                  "name": "small_Orano 01 v2.jpg",
+                  "path": null,
+                  "size": 35.77,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Orano_01_v2_863bab9258.jpg",
+                  "hash": "xsmall_Orano_01_v2_863bab9258",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Orano 01 v2.jpg",
+                  "path": null,
+                  "size": 7.52,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Orano_01_v2_863bab9258.jpg",
+                  "hash": "thumbnail_Orano_01_v2_863bab9258",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Orano 01 v2.jpg",
+                  "path": null,
+                  "size": 3.12,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Navigate safely through radioactive zones with Orano’s cutting-edge innovations — explore interactive wireframes and gamified design solutions.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_02_v2_d7a650dc54.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1383.1,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_02_v2_20f3970e3f.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 90.84,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Orano_02_v2_20f3970e3f.jpg",
+                  "hash": "small_Orano_02_v2_20f3970e3f",
+                  "mime": "image/jpeg",
+                  "name": "small_Orano 02 v2.jpg",
+                  "path": null,
+                  "size": 57.1,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Orano_02_v2_20f3970e3f.jpg",
+                  "hash": "xsmall_Orano_02_v2_20f3970e3f",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Orano 02 v2.jpg",
+                  "path": null,
+                  "size": 17.58,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Orano_02_v2_20f3970e3f.jpg",
+                  "hash": "thumbnail_Orano_02_v2_20f3970e3f",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Orano 02 v2.jpg",
+                  "path": null,
+                  "size": 8.19,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Prior Holding",
+        "slug": "prior-holding",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Prior Holding"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/prior-holding",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_01_v2_7234d8cd63.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 339.76,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_01_v2_0238296036.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 31.79,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Prior_01_v2_0238296036.jpg",
+                  "hash": "small_Prior_01_v2_0238296036",
+                  "mime": "image/jpeg",
+                  "name": "small_Prior 01 v2.jpg",
+                  "path": null,
+                  "size": 20.2,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Prior_01_v2_0238296036.jpg",
+                  "hash": "xsmall_Prior_01_v2_0238296036",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Prior 01 v2.jpg",
+                  "path": null,
+                  "size": 6.28,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Prior_01_v2_0238296036.jpg",
+                  "hash": "thumbnail_Prior_01_v2_0238296036",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Prior 01 v2.jpg",
+                  "path": null,
+                  "size": 3.18,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "right",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Unveil the essence of authentic hospitality with Prior Holdings — an immersive experience that celebrates dreams and culture.",
+            "width": 3,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_02_v2_2540e4b13e.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 467.98,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_02_v2_4b4d369e95.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 17.22,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Prior_02_v2_4b4d369e95.jpg",
+                  "hash": "small_Prior_02_v2_4b4d369e95",
+                  "mime": "image/jpeg",
+                  "name": "small_Prior 02 v2.jpg",
+                  "path": null,
+                  "size": 16.37,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Prior_02_v2_4b4d369e95.jpg",
+                  "hash": "xsmall_Prior_02_v2_4b4d369e95",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Prior 02 v2.jpg",
+                  "path": null,
+                  "size": 5.69,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Prior_02_v2_4b4d369e95.jpg",
+                  "hash": "thumbnail_Prior_02_v2_4b4d369e95",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Prior 02 v2.jpg",
+                  "path": null,
+                  "size": 3.2,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Artisans d'Idées",
+        "slug": "artisans-d-idees",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Tech, Branding, Experience",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Artisans d'Idées"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/artisans-d-idees",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_01_080f9b65c8.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2684.16,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_01_v2_aea1561d31.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 53.37,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/small_Artisans_d_idees_01_v2_aea1561d31.jpg",
+                  "hash": "small_Artisans_d_idees_01_v2_aea1561d31",
+                  "mime": "image/jpeg",
+                  "name": "small_Artisans d'idées 01 v2.jpg",
+                  "path": null,
+                  "size": 29.27,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/xsmall_Artisans_d_idees_01_v2_aea1561d31.jpg",
+                  "hash": "xsmall_Artisans_d_idees_01_v2_aea1561d31",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Artisans d'idées 01 v2.jpg",
+                  "path": null,
+                  "size": 7.48,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/thumbnail_Artisans_d_idees_01_v2_aea1561d31.jpg",
+                  "hash": "thumbnail_Artisans_d_idees_01_v2_aea1561d31",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Artisans d'idées 01 v2.jpg",
+                  "path": null,
+                  "size": 3.57,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "center",
+            "margin": "none",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": "Step into Artisans d’Idées’ digital world — an interactive journey blending art, history, and storytelling for a truly immersive experience.",
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_03_2ec8c9f5bc.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1528.64,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_02_v2_280279f0a9.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 63.43,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/small_Artisans_d_idees_02_v2_280279f0a9.jpg",
+                  "hash": "small_Artisans_d_idees_02_v2_280279f0a9",
+                  "mime": "image/jpeg",
+                  "name": "small_Artisans d'idées 02 v2.jpg",
+                  "path": null,
+                  "size": 42.48,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/xsmall_Artisans_d_idees_02_v2_280279f0a9.jpg",
+                  "hash": "xsmall_Artisans_d_idees_02_v2_280279f0a9",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Artisans d'idées 02 v2.jpg",
+                  "path": null,
+                  "size": 13.32,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://cms-staging-medias.ams3.digitaloceanspaces.com/thumbnail_Artisans_d_idees_02_v2_280279f0a9.jpg",
+                  "hash": "thumbnail_Artisans_d_idees_02_v2_280279f0a9",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Artisans d'idées 02 v2.jpg",
+                  "path": null,
+                  "size": 5.6,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 5,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Cartier Watches and Wonders 24",
+        "slug": "cartier-watches-and-wonders-24",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, E-shop, Experience, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Cartier Watches and Wonders 24"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/cartier-watches-and-wonders-24",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_01_v2_6c8ac11487.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1337.24,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 76.48,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+                  "hash": "small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier Watches Wonders 24 01 V2.jpg",
+                  "path": null,
+                  "size": 44.22,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+                  "hash": "xsmall_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier Watches Wonders 24 01 V2.jpg",
+                  "path": null,
+                  "size": 10.87,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+                  "hash": "thumbnail_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier Watches Wonders 24 01 V2.jpg",
+                  "path": null,
+                  "size": 4.98,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "left",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 48.78,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+                  "hash": "small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b",
+                  "mime": "image/jpeg",
+                  "name": "small_Cartier Watches Wonders 24 02 v2.jpg",
+                  "path": null,
+                  "size": 27.84,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+                  "hash": "xsmall_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Cartier Watches Wonders 24 02 v2.jpg",
+                  "path": null,
+                  "size": 7.33,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+                  "hash": "thumbnail_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Cartier Watches Wonders 24 02 v2.jpg",
+                  "path": null,
+                  "size": 3.68,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "videoPreview": null,
+            "legend": "An inspiring selection of Cartier timepieces, offering a remarkable journey for Watches and Wonders 2024.",
+            "width": 5,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "1"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "glb",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/CARTIER_WW_24_v3_974a09cb82.glb",
+              "mime": "application/octet-stream",
+              "width": null,
+              "height": null,
+              "size": 1413.08,
+              "formats": null
+            },
+            "videoPreview": null,
+            "legend": null,
+            "width": 4,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 800,
+            "mediaHeight": 800,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Girard Perregaux Casquette",
+        "slug": "girard-perregaux-casquette-1",
+        "projectType": "E-Shop",
+        "projectSpecs": "Design, E-shop",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Girard Perregaux Casquette"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/girard-perregaux-casquette-1",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_01_8e555dc895.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1856.95,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_01_v2_e43bc42221.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 35.44,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_GP_Casquette_01_v2_e43bc42221.jpg",
+                  "hash": "small_GP_Casquette_01_v2_e43bc42221",
+                  "mime": "image/jpeg",
+                  "name": "small_GP Casquette 01 v2.jpg",
+                  "path": null,
+                  "size": 23.16,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_GP_Casquette_01_v2_e43bc42221.jpg",
+                  "hash": "xsmall_GP_Casquette_01_v2_e43bc42221",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_GP Casquette 01 v2.jpg",
+                  "path": null,
+                  "size": 6.77,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_GP_Casquette_01_v2_e43bc42221.jpg",
+                  "hash": "thumbnail_GP_Casquette_01_v2_e43bc42221",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_GP Casquette 01 v2.jpg",
+                  "path": null,
+                  "size": 3.39,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": "Rediscover the Limited Edition GP Casquette – Experience Modern Elegance and Timeless Heritage from Girard-Perregaux.",
+            "width": 6,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_02_aaf206a3ff.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 859.03,
+              "formats": {}
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_02_v2_97f9763c10.jpg",
+              "mime": "image/jpeg",
+              "width": 720,
+              "height": 960,
+              "size": 48.03,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_GP_Casquette_02_v2_97f9763c10.jpg",
+                  "hash": "small_GP_Casquette_02_v2_97f9763c10",
+                  "mime": "image/jpeg",
+                  "name": "small_GP Casquette 02 v2.jpg",
+                  "path": null,
+                  "size": 44,
+                  "width": 675,
+                  "height": 900
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_GP_Casquette_02_v2_97f9763c10.jpg",
+                  "hash": "xsmall_GP_Casquette_02_v2_97f9763c10",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_GP Casquette 02 v2.jpg",
+                  "path": null,
+                  "size": 11.7,
+                  "width": 300,
+                  "height": 400
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_GP_Casquette_02_v2_97f9763c10.jpg",
+                  "hash": "thumbnail_GP_Casquette_02_v2_97f9763c10",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_GP Casquette 02 v2.jpg",
+                  "path": null,
+                  "size": 5.55,
+                  "width": 184,
+                  "height": 245
+                }
+              }
+            },
+            "legend": null,
+            "width": 4,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1080,
+            "mediaHeight": 1440,
+            "index": "1"
+          }
+        ]
+      },
+      {
+        "type": "project",
+        "title": "Hatom",
+        "slug": "hatom",
+        "projectType": "Web Experience",
+        "projectSpecs": "Design, Tech, Experience, 3D",
+        "projectUrl": null,
+        "blocks": [
+          {
+            "type": "hero",
+            "text1": "Hatom"
+          },
+          {
+            "type": "footer"
+          }
+        ],
+        "uri": "projects/hatom",
+        "medias": [
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_01_20596dd308.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 1599.36,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_01_v2_4f5b37e17d.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 27.95,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Hatom_01_v2_4f5b37e17d.jpg",
+                  "hash": "small_Hatom_01_v2_4f5b37e17d",
+                  "mime": "image/jpeg",
+                  "name": "small_Hatom 01 v2.jpg",
+                  "path": null,
+                  "size": 19.62,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Hatom_01_v2_4f5b37e17d.jpg",
+                  "hash": "xsmall_Hatom_01_v2_4f5b37e17d",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Hatom 01 v2.jpg",
+                  "path": null,
+                  "size": 5.81,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Hatom_01_v2_4f5b37e17d.jpg",
+                  "hash": "thumbnail_Hatom_01_v2_4f5b37e17d",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Hatom 01 v2.jpg",
+                  "path": null,
+                  "size": 2.98,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": "Dive into the essence of cryptocurrency and explore Hatom’s immersive universe — unlocking the story of their evolving crypto platform through symbolic storytelling.",
+            "width": 6,
+            "position": "center",
+            "margin": "none",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1080,
+            "index": "0"
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": null,
+            "videoPreview": null,
+            "legend": null,
+            "width": 3,
+            "position": "left",
+            "margin": "grid_2",
+            "offsetY": null,
+            "mediaWidth": null,
+            "mediaHeight": null
+          },
+          {
+            "type": "ComponentCommonMedia",
+            "media": {
+              "type": "video",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_02_c9918730ab.mp4",
+              "mime": "video/mp4",
+              "width": null,
+              "height": null,
+              "size": 2963.63,
+              "formats": null
+            },
+            "videoPreview": {
+              "type": "image",
+              "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_02_v2_1ea39a4d81.jpg",
+              "mime": "image/jpeg",
+              "width": 1280,
+              "height": 721,
+              "size": 93.55,
+              "formats": {
+                "small": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Hatom_02_v2_1ea39a4d81.jpg",
+                  "hash": "small_Hatom_02_v2_1ea39a4d81",
+                  "mime": "image/jpeg",
+                  "name": "small_Hatom 02 v2.jpg",
+                  "path": null,
+                  "size": 59.21,
+                  "width": 900,
+                  "height": 507
+                },
+                "xsmall": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Hatom_02_v2_1ea39a4d81.jpg",
+                  "hash": "xsmall_Hatom_02_v2_1ea39a4d81",
+                  "mime": "image/jpeg",
+                  "name": "xsmall_Hatom 02 v2.jpg",
+                  "path": null,
+                  "size": 15.6,
+                  "width": 400,
+                  "height": 225
+                },
+                "thumbnail": {
+                  "ext": ".jpg",
+                  "url": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Hatom_02_v2_1ea39a4d81.jpg",
+                  "hash": "thumbnail_Hatom_02_v2_1ea39a4d81",
+                  "mime": "image/jpeg",
+                  "name": "thumbnail_Hatom 02 v2.jpg",
+                  "path": null,
+                  "size": 6.85,
+                  "width": 245,
+                  "height": 138
+                }
+              }
+            },
+            "legend": null,
+            "width": 6,
+            "position": "right",
+            "margin": "grid_1",
+            "offsetY": null,
+            "mediaWidth": 1920,
+            "mediaHeight": 1040,
+            "index": "2"
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ],
+    "uri": "",
+    "loaded": true,
+    "loading": false,
+    "metas": null,
+    "url": "//"
+  }
+}

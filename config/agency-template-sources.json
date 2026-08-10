@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "provider": "OpenAI GPT Image 2",
+  "model": "gpt-image-2",
+  "quality": "high",
+  "status": "original-fictional-concepts",
+  "usage": "Generated for the Qualyds portfolio. The eight user-supplied images are style references only; no referenced layout or brand is copied.",
+  "styleReferences": [
+    "docs/design-references/qualyds-gpt2-high-style/01-blue-editorial.png",
+    "docs/design-references/qualyds-gpt2-high-style/02-fitness-teal.png",
+    "docs/design-references/qualyds-gpt2-high-style/03-furniture-sage.png",
+    "docs/design-references/qualyds-gpt2-high-style/04-interior-orange.png",
+    "docs/design-references/qualyds-gpt2-high-style/05-architecture-dark.png",
+    "docs/design-references/qualyds-gpt2-high-style/06-solar-product.png",
+    "docs/design-references/qualyds-gpt2-high-style/07-interior-grid.png",
+    "docs/design-references/qualyds-gpt2-high-style/08-dental-clean.png"
+  ],
+  "concepts": [
+    {
+      "slug": "aster-atelier",
+      "name": "Aster Atelier",
+      "fictional": true
+    },
+    {
+      "slug": "northline-homes",
+      "name": "Northline Homes",
+      "fictional": true
+    },
+    {
+      "slug": "solace-skin",
+      "name": "Solace Skin",
+      "fictional": true
+    },
+    {
+      "slug": "vela-coffee",
+      "name": "Vela Coffee",
+      "fictional": true
+    },
+    {
+      "slug": "lumen-dental",
+      "name": "Lumen Dental",
+      "fictional": true
+    },
+    {
+      "slug": "kinetic-labs",
+      "name": "Kinetic Labs",
+      "fictional": true
+    },
+    {
+      "slug": "formwell",
+      "name": "Formwell",
+      "fictional": true
+    },
+    {
+      "slug": "noura-jewelry",
+      "name": "Noura Jewelry",
+      "fictional": true
+    },
+    {
+      "slug": "roamstead",
+      "name": "Roamstead",
+      "fictional": true
+    },
+    {
+      "slug": "onda-house",
+      "name": "Onda House",
+      "fictional": true
+    }
+  ]
+}

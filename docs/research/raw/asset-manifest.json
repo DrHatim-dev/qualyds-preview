@@ -1,0 +1,3219 @@
+{
+  "source": "https://immersive-g.com/",
+  "generatedAt": "2026-07-29T17:19:26.928Z",
+  "files": [
+    {
+      "source": "https://immersive-g.com/_payload.json",
+      "target": "public/_payload.json",
+      "bytes": 52564,
+      "sha256": "a341f537e916324ae3c1ed6e456c75dd73de18688bbcc3c3315be162df9e7acd",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/AboutPage.BhXJXxmi.js",
+      "target": "public/assets/AboutPage.BhXJXxmi.js",
+      "bytes": 6204,
+      "sha256": "69f33e6a30cc6c99644e706d2ea3f643cb7774a103296fe50cd76089ab6d68a3",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/AboutPage.BW-Hijd5.css",
+      "target": "public/assets/AboutPage.BW-Hijd5.css",
+      "bytes": 32514,
+      "sha256": "1de8cb6bb752ef2959c92df8f9cdd868a6d3e6a21f1ab9999e9bb3959c4a4ed9",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/AllProjectsButton.Bx43zUpN.js",
+      "target": "public/assets/AllProjectsButton.Bx43zUpN.js",
+      "bytes": 16928,
+      "sha256": "6fb0fc820fbfc65bf9e91982a2d6d5c975c16f9eedef04a1dbcf856c0f33d006",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/AllProjectsButton.Dvh70TUZ.css",
+      "target": "public/assets/AllProjectsButton.Dvh70TUZ.css",
+      "bytes": 40871,
+      "sha256": "f7962400689fbfce030fd438b6d91428be3f0d8cdab4ebd51fa461d164b82739",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/asyncData.DiVkeOqy.js",
+      "target": "public/assets/asyncData.DiVkeOqy.js",
+      "bytes": 2603,
+      "sha256": "fb776649b28a8ade5a258d52470823d95a1406f349744c1844cad1386597c4fc",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/BasicButton.CR_WlI1j.js",
+      "target": "public/assets/BasicButton.CR_WlI1j.js",
+      "bytes": 1217,
+      "sha256": "22d8fbd945b426da705099cd3e50ae2b2e04b4f0b31742c44293dbb7286c2590",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/BasicButton.dkrphxDE.css",
+      "target": "public/assets/BasicButton.dkrphxDE.css",
+      "bytes": 9708,
+      "sha256": "57869e706ed3f7f876b52e9bd18e1ace9e1cd5ae78ab7410b6c6f1dc98819baf",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/BlocksPage.BqmYQcTj.css",
+      "target": "public/assets/BlocksPage.BqmYQcTj.css",
+      "bytes": 8955,
+      "sha256": "0c1fcdc264ad249261b9561cda50ea7b8b8283fa5b33e92385727193693baa2a",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/BlocksPage.nOUIs4dF.js",
+      "target": "public/assets/BlocksPage.nOUIs4dF.js",
+      "bytes": 1413,
+      "sha256": "f9c9408d5bcc7967349d58f4ab4ce7fa0eb2281fa9cf51e8bdf3847aa9aa12a5",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/builds/meta/a64c9336-9020-440e-bc35-fc3e4d8aa2c6.json",
+      "target": "public/assets/builds/meta/a64c9336-9020-440e-bc35-fc3e4d8aa2c6.json",
+      "bytes": 6236,
+      "sha256": "3a61154fc87b4ce9952a1ffbebb3f16e21cbcb928f98dcc64ac4bb4983b4aedd",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/component-stub.FmFgRqLi.js",
+      "target": "public/assets/component-stub.FmFgRqLi.js",
+      "bytes": 33,
+      "sha256": "49751e83c2dabf8a8ead01b84ca4a250f0f305b4845f33a0cd4ffe880e409d63",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/cremap.CU3cgCQg.js",
+      "target": "public/assets/cremap.CU3cgCQg.js",
+      "bytes": 15307,
+      "sha256": "dc227166228c9c2d233efc664e26a0918c3150bf5b6de3873bd562ca68c0115c",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/default.B3pFHjcu.css",
+      "target": "public/assets/default.B3pFHjcu.css",
+      "bytes": 52388,
+      "sha256": "259716cb08784efdb2e5d105a0f89e049e8455693a437ec17e122d7729dde94a",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/default.BZYNaK9D.js",
+      "target": "public/assets/default.BZYNaK9D.js",
+      "bytes": 715037,
+      "sha256": "e2cd43a289d9b3647eaab1625dcc767076a708b1f55142da33b9b46aa8dc4e1f",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/entry.CEhA1U0S.css",
+      "target": "public/assets/entry.CEhA1U0S.css",
+      "bytes": 65187,
+      "sha256": "c57d1bf9ebde9f7afe060e9a195364602c6dca9ad684b28b6c94bc42cdd6c7b5",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/entry.nmlBdY4S.js",
+      "target": "public/assets/entry.nmlBdY4S.js",
+      "bytes": 2019529,
+      "sha256": "c54c76fb6fa1d14a70110f89833d72dce620ee5b4a0c5c335ad1f5072735064d",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HelveticaNeue-Light.Cws8QGQI.woff",
+      "target": "public/assets/HelveticaNeue-Light.Cws8QGQI.woff",
+      "bytes": 25860,
+      "sha256": "50e19cceb34cc0038b325c5ac5000e678477352abd07ae3b57a1c73f62289e47",
+      "contentType": "font/woff"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HelveticaNeue-Light.DlSTh50s.woff2",
+      "target": "public/assets/HelveticaNeue-Light.DlSTh50s.woff2",
+      "bytes": 19556,
+      "sha256": "cff603124d4e68d1c4cd78c53fd3f9f631b68640ef0a416861256e0b7b8b6194",
+      "contentType": "font/woff2"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HelveticaNeue-Regular.Cby7U49T.woff",
+      "target": "public/assets/HelveticaNeue-Regular.Cby7U49T.woff",
+      "bytes": 14012,
+      "sha256": "3d750eb18c736cc6363952bb47288927cca74849debca95e3055a449b30f73f8",
+      "contentType": "font/woff"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HelveticaNeue-Regular.XE2tdPOO.woff2",
+      "target": "public/assets/HelveticaNeue-Regular.XE2tdPOO.woff2",
+      "bytes": 9244,
+      "sha256": "b6372f9de898a1b1cf64a6ee4416d6de7ed97e59a56e1822afbc16805e572b95",
+      "contentType": "font/woff2"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HeroBlock.B4FVGa29.css",
+      "target": "public/assets/HeroBlock.B4FVGa29.css",
+      "bytes": 52030,
+      "sha256": "2b1dbcc3948dde97535c6209d1ff5314ca1284ff29f30788035892c9e27e48f1",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HeroBlock.DUCPflPV.js",
+      "target": "public/assets/HeroBlock.DUCPflPV.js",
+      "bytes": 10178,
+      "sha256": "b3a0745735ede20808018ba8f048f9e8cedf4f9eaaec05c4c1a99dc163f4c640",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HomePage.BJ24Kf7s.js",
+      "target": "public/assets/HomePage.BJ24Kf7s.js",
+      "bytes": 5999,
+      "sha256": "7257a592a716149ab16b3507277e8d5e4ef677841b24c6e2e2250cb1efc599f5",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/HomePage.BQnvY_vF.css",
+      "target": "public/assets/HomePage.BQnvY_vF.css",
+      "bytes": 29042,
+      "sha256": "cbf2b42112dd1a02754f8262acadac7992448f0d0583329d914ad1f6cc7722ea",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.Bx7JbHeP.js",
+      "target": "public/assets/index.Bx7JbHeP.js",
+      "bytes": 967,
+      "sha256": "68ca0e251aef1b5a7bdfdc5460536bb99790b22f8fadfca8e43ee7187b454965",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.CpievNPt.css",
+      "target": "public/assets/index.CpievNPt.css",
+      "bytes": 49600,
+      "sha256": "a129a37a8b694b7c8d3d78801eb45a340269536b8fb7698ad0c744496c9a1fe8",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.D8aEzknT.css",
+      "target": "public/assets/index.D8aEzknT.css",
+      "bytes": 8999,
+      "sha256": "954b76fd97423e8df202bcd146be9b5407b094fb860dc49a3f7eceaa3d124f39",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.DH69l2oz.js",
+      "target": "public/assets/index.DH69l2oz.js",
+      "bytes": 9522,
+      "sha256": "78cb85bd7dea9a14eb15e62bbc9083d47156e13c3c4d400e0a4e3f6626d2019c",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.DRXpoX1T.js",
+      "target": "public/assets/index.DRXpoX1T.js",
+      "bytes": 690,
+      "sha256": "8b625c5f7988ba2feaebedde2fa893862a006043f4d5c4c73c95b8689f596774",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.DYZy6zOW.css",
+      "target": "public/assets/index.DYZy6zOW.css",
+      "bytes": 8999,
+      "sha256": "66b8006b109920b516417f2a39a80503c2e1d0a65f4fe2c87094e05dce687cd9",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/index.XbOGr4SH.js",
+      "target": "public/assets/index.XbOGr4SH.js",
+      "bytes": 1225,
+      "sha256": "cc1aafb953265b18625f052cc023897af6917829d9620bcf1f5c8d33d252b12c",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/IntroLoader.D9qttrK0.js",
+      "target": "public/assets/IntroLoader.D9qttrK0.js",
+      "bytes": 14167,
+      "sha256": "c3bde7ffc762d65b6f4fb6caf0e83ab2982ac9426e499a399c004b4657b31dd9",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/IntroLoader.jKs7xZ3q.css",
+      "target": "public/assets/IntroLoader.jKs7xZ3q.css",
+      "bytes": 11900,
+      "sha256": "465c3e013a6c14b63424ddef97661e2f99a7e0f37ee1b20440e7ef05a5e609c6",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/mergeDeep.wrZMLiVW.js",
+      "target": "public/assets/mergeDeep.wrZMLiVW.js",
+      "bytes": 268,
+      "sha256": "43986253b80ef59935f838997e0ea11bfc9d9967dc0bb18b37d8f147edff3f4e",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/Page.BdwCS1VQ.js",
+      "target": "public/assets/Page.BdwCS1VQ.js",
+      "bytes": 2297,
+      "sha256": "cdcc35791f38aa5274b3949a305d06351408d77ecd9e4d77d1b5172cea71383c",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/Page.PfNDqFqN.css",
+      "target": "public/assets/Page.PfNDqFqN.css",
+      "bytes": 15181,
+      "sha256": "6a441fb9613a9b34a6896f99c2b44232be64216bdf0746f5b785f5f2a1282cdb",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/Preloader.CCgyJU7b.js",
+      "target": "public/assets/Preloader.CCgyJU7b.js",
+      "bytes": 183351,
+      "sha256": "fde09fac31c3c466c54bc182e12d61b0a292100e01c7a87d9faaece0959bb5a3",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/preview.BneRqRgX.css",
+      "target": "public/assets/preview.BneRqRgX.css",
+      "bytes": 8999,
+      "sha256": "7246032bd158575b90ad182b2091f35a303cb4050074e052766e36b59a053033",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/preview.DzD8FdCf.js",
+      "target": "public/assets/preview.DzD8FdCf.js",
+      "bytes": 1561,
+      "sha256": "e8f5a60147ee1511a81c6214a6078b9b79d66962c526edc79af6f9d582c24e9f",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/PrevNextButton.BLveGlP1.css",
+      "target": "public/assets/PrevNextButton.BLveGlP1.css",
+      "bytes": 19082,
+      "sha256": "d1bd2988df8f73afd5c977bae34a21b72cdf3e00e49d595a9840eae357aa984c",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/PrevNextButton.BqU3Wakk.js",
+      "target": "public/assets/PrevNextButton.BqU3Wakk.js",
+      "bytes": 2935,
+      "sha256": "be6af13f058c3995a5b675286551b4a0e6dd83ea2104e1070fb139a9dd32cbed",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/ProjectBackstagePage.B9OvOZ_U.css",
+      "target": "public/assets/ProjectBackstagePage.B9OvOZ_U.css",
+      "bytes": 23031,
+      "sha256": "c55952c787dacfe5e38adfa103157c58b6b9ced265a18a3c6d6677f240c3c0c1",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/ProjectBackstagePage.Cr-eUrKK.js",
+      "target": "public/assets/ProjectBackstagePage.Cr-eUrKK.js",
+      "bytes": 3176,
+      "sha256": "dc9dcd0483091491ff8fcf2592f57a4281196cb5ad3872697be550599f072173",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/ProjectPage.C5ArecO2.js",
+      "target": "public/assets/ProjectPage.C5ArecO2.js",
+      "bytes": 12198,
+      "sha256": "92e9c960c661c401f0af41dde315d11d07811f923b106934bae1b73967007120",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/ProjectPage.ZMIbSBcL.css",
+      "target": "public/assets/ProjectPage.ZMIbSBcL.css",
+      "bytes": 59474,
+      "sha256": "1876ef4571953f6c05c4da4a0fca5d6669eb7184361fb0767f1c32dff10e3832",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/proto.CNkHVU50.css",
+      "target": "public/assets/proto.CNkHVU50.css",
+      "bytes": 9039,
+      "sha256": "38fe0a238ae9e73b5b711e10c7f40d1701f6976d0e850fea97067f72db74af8c",
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/proto.mddEFhu4.js",
+      "target": "public/assets/proto.mddEFhu4.js",
+      "bytes": 269,
+      "sha256": "cdbd1043e7066deb146cda31463cd4f63803fc51450170653a16e96c0373d059",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/assets/PSTimes-Regular.BKbmUxeR.woff",
+      "target": "public/assets/PSTimes-Regular.BKbmUxeR.woff",
+      "bytes": 54788,
+      "sha256": "2da1db6c6f48d0525f189cd4857e65b86738d4f3c40a53e009767122c625125b",
+      "contentType": "font/woff"
+    },
+    {
+      "source": "https://immersive-g.com/assets/PSTimes-Regular.hY69LrJ0.woff2",
+      "target": "public/assets/PSTimes-Regular.hY69LrJ0.woff2",
+      "bytes": 50812,
+      "sha256": "21f89b0bd1aecb3989498ec6a73c4b238312b95703d38f3d86575abd4a606d1a",
+      "contentType": "font/woff2"
+    },
+    {
+      "source": "https://immersive-g.com/assets/sortGeometryVertices-CjfG_b7R.js",
+      "target": "public/assets/sortGeometryVertices-CjfG_b7R.js",
+      "bytes": 867,
+      "sha256": "1970c5db108f440528e6d8fd041319462fea506488658e6e089b50d862d8593d",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/images/favicon/apple-touch-icon.png",
+      "target": "public/images/favicon/apple-touch-icon.png",
+      "bytes": 4257,
+      "sha256": "2392f97f1c48967fabd5fc9413d8b294e7a1f8f5fd2206abf9a18879ec5f1a68",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/images/favicon/favicon-16x16.png",
+      "target": "public/images/favicon/favicon-16x16.png",
+      "bytes": 367,
+      "sha256": "a39772152d9f0284e5d9ed940aa4b50f44e22905b33c8f9e4136251fc312d754",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/images/favicon/favicon-32x32.png",
+      "target": "public/images/favicon/favicon-32x32.png",
+      "bytes": 581,
+      "sha256": "b5f0f92de0c9fba17299a6ea80e14d56897149fdde1696757a6c70ad5bde42ff",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/images/favicon/site.webmanifest",
+      "target": "public/images/favicon/site.webmanifest",
+      "bytes": 365,
+      "sha256": "587e41e0bdbbba3ec462eab03a86e3cf8272bc020e8a92b03e936bc1b16e67ac",
+      "contentType": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/images/projects/fish.jpg",
+      "target": "public/images/projects/fish.jpg",
+      "bytes": 631386,
+      "sha256": "d4e2b244dd0169198d178f12b312d5147036301dfaabae7c0b95590096994143",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/images/projects/matcap2.png",
+      "target": "public/images/projects/matcap2.png",
+      "bytes": 567548,
+      "sha256": "b9ba731a04b5a5f7920a9448f6bf0d9853506a45560efd290f14f98e00e0a6b8",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/images/share/immersive-garden.jpg",
+      "target": "public/images/share/immersive-garden.jpg",
+      "bytes": 27528,
+      "sha256": "0264027a9f5aefad774d2ab07fda8a7cd73ac32e5a30d7471242c41281c07912",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/allProjects/allProjectsBlack.json",
+      "target": "public/lotties/allProjects/allProjectsBlack.json",
+      "bytes": 46839,
+      "sha256": "db58200c925979723bed7569220b523874e7f928bb3817a0ee5faf9a5e35aca6",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/allProjects/allProjectsWhite.json",
+      "target": "public/lotties/allProjects/allProjectsWhite.json",
+      "bytes": 42789,
+      "sha256": "c2750dd7f294dcbc0b25f066a77dfc0852c007f790990bb082684bc074e7d8f6",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/backstage.json",
+      "target": "public/lotties/backstage.json",
+      "bytes": 9084,
+      "sha256": "c151f885ae3679be73a87fdef976a0ca7d8738b8d68a4048d5bf25847099089c",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/blackClick.json",
+      "target": "public/lotties/menu/about/blackClick.json",
+      "bytes": 2517,
+      "sha256": "2303977e6bcfd8e37da695967265cedb216b661f32a390e1669cea28902e8927",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/blackIn.json",
+      "target": "public/lotties/menu/about/blackIn.json",
+      "bytes": 6801,
+      "sha256": "a6cb4c23647f099f004b19c4e4545f6623dea62ec67ff72ea36c8d244f81f755",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/blackOut.json",
+      "target": "public/lotties/menu/about/blackOut.json",
+      "bytes": 6834,
+      "sha256": "584f0c2f2664660d058ae8593304e44d818ee26b9b9d8a72ddbf0083c9d3d06a",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/whiteClick.json",
+      "target": "public/lotties/menu/about/whiteClick.json",
+      "bytes": 2523,
+      "sha256": "a58fe83d72299da317c6ce2c57813e2d80b288a2486deb2afd9cfa0fc832f8ad",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/whiteIn.json",
+      "target": "public/lotties/menu/about/whiteIn.json",
+      "bytes": 6807,
+      "sha256": "a48044bce4221ebacaa28b962749538eef11f2b234d29936047939ebd9a97158",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/about/whiteOut.json",
+      "target": "public/lotties/menu/about/whiteOut.json",
+      "bytes": 6840,
+      "sha256": "2e1c497cb5a0fcd5710f087ba48d42dcf514078655a415b7ddb273956a583167",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/blackClick.json",
+      "target": "public/lotties/menu/home/blackClick.json",
+      "bytes": 3510,
+      "sha256": "bf1ef7419f266f40ec541afd5cf880f21aff28423c2219af7c1b658231449fad",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/blackIn.json",
+      "target": "public/lotties/menu/home/blackIn.json",
+      "bytes": 5968,
+      "sha256": "ffd2c99dab34f5fef2ae9d77833090a884f5c685aa45eaa33c0392c10645e6da",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/blackOut.json",
+      "target": "public/lotties/menu/home/blackOut.json",
+      "bytes": 5989,
+      "sha256": "6fccfdaa8313931bc24458d4b0392591d58b2063c7eb29d7c71dd77e38baf1d8",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/whiteClick.json",
+      "target": "public/lotties/menu/home/whiteClick.json",
+      "bytes": 3516,
+      "sha256": "6b410fae5d3b83714146b815892c26dcd2325434fef181c0358aedaedd33b56b",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/whiteIn.json",
+      "target": "public/lotties/menu/home/whiteIn.json",
+      "bytes": 5974,
+      "sha256": "9088ae084352a0f3a02a1877ed9e83afdb2d50bb9ae282a7772ec79ba69ab23b",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/lotties/menu/home/whiteOut.json",
+      "target": "public/lotties/menu/home/whiteOut.json",
+      "bytes": 5995,
+      "sha256": "0dc38d8996e7707bd63e63426db1b6faa1ed4844190143c5c1e7180dda7fc29e",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/0_Days_dda67bf2e1.mp4",
+      "target": "public/media/0_Days_dda67bf2e1.mp4",
+      "bytes": 232493,
+      "sha256": "64d1bc7ce9474e04a2e9374e4e317e6025fa3f03d0995b2969cad7c11266c552",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/8_Advisory_7f4c83082b.mp4",
+      "target": "public/media/8_Advisory_7f4c83082b.mp4",
+      "bytes": 512358,
+      "sha256": "6a9b04119a780ee692f0eacab3f6f99d908893477351e8ccef1be2f618f79079",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Alireza_0ac3a7bf09.mp4",
+      "target": "public/media/Alireza_0ac3a7bf09.mp4",
+      "bytes": 977964,
+      "sha256": "b6eec53629871caee4609c48de1b92fe8d94401195b904c2fe5a08cd01c2511b",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_01_080f9b65c8.mp4",
+      "target": "public/media/Artisans_d_idees_01_080f9b65c8.mp4",
+      "bytes": 2684158,
+      "sha256": "c50c39dbf54357e64c74844db4b0a4dce61fc4ff5361f850b706f3e4bac9b1c7",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_01_v2_aea1561d31.jpg",
+      "target": "public/media/Artisans_d_idees_01_v2_aea1561d31.jpg",
+      "bytes": 53369,
+      "sha256": "32b0b6561c1db0d0d23aa83a4289e3d8f5d04aee5b961615ca6a0e89ba6ee2d9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_02_v2_280279f0a9.jpg",
+      "target": "public/media/Artisans_d_idees_02_v2_280279f0a9.jpg",
+      "bytes": 63427,
+      "sha256": "9817442e08fffd798215cbafce3b380a0be19aa7f36e6a2296fc6f79f1a73f90",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_d_idees_03_2ec8c9f5bc.mp4",
+      "target": "public/media/Artisans_d_idees_03_2ec8c9f5bc.mp4",
+      "bytes": 1528635,
+      "sha256": "6a51eefd9b58de5becdad3901e8751f8f6cd3bfca623c78d5dd51427befc5164",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Artisans_Idees_9826a2a989.mp4",
+      "target": "public/media/Artisans_Idees_9826a2a989.mp4",
+      "bytes": 961405,
+      "sha256": "e7df186f31ff0b1dc9cf33d9f28b58723b46f5f76c02d214d92e487b99052eac",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten_15e9ca1563.mp4",
+      "target": "public/media/Aten_15e9ca1563.mp4",
+      "bytes": 1512527,
+      "sha256": "ca0cb6429c966a24344f57000125ccc0d4d4976759e1b2045fc2068d212034dc",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_01_0835552052.mp4",
+      "target": "public/media/Aten7_01_0835552052.mp4",
+      "bytes": 2850827,
+      "sha256": "9dfa20c7f093e636a66b0332ed59885721d82b326ccba89b32f923b70801174e",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_01_v2_5b25bdd826.jpg",
+      "target": "public/media/Aten7_01_v2_5b25bdd826.jpg",
+      "bytes": 101786,
+      "sha256": "3240665c1ec5875848a706114d68c36b6d727586272166a385e4d340447d01ee",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_02_34d31c73cd.mp4",
+      "target": "public/media/Aten7_02_34d31c73cd.mp4",
+      "bytes": 1168235,
+      "sha256": "6fb6184e50d58c3d2d2c08435e30bf72165ed45199c220a09bb8a874ce38a033",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Aten7_02_v2_ef89e32aae.jpg",
+      "target": "public/media/Aten7_02_v2_ef89e32aae.jpg",
+      "bytes": 28205,
+      "sha256": "8a2502191a68d41e145be29b064c3faa1fc55fed0d5f29ef7c753b1c0b531bf4",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Carolina_Herrera_7e6a921c86.mp4",
+      "target": "public/media/Carolina_Herrera_7e6a921c86.mp4",
+      "bytes": 1036607,
+      "sha256": "f6b29af17b45dc70cc3be85d4c20c4457c6f15ce1c320a426148581065b45996",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_01_310fc52fe3.mp4",
+      "target": "public/media/Cartier_EOY_01_310fc52fe3.mp4",
+      "bytes": 1757348,
+      "sha256": "3f6e0bbdc060a9eca03df78edef1d1280ad1f8d5ad901d88520c061566fc09e8",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "target": "public/media/Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "bytes": 36470,
+      "sha256": "d649e813549de40331a342bb6b967d2d7a181fbf468d82f991dcb9e4a8c6ee83",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_02_v2_dc59d7f090.mp4",
+      "target": "public/media/Cartier_EOY_02_v2_dc59d7f090.mp4",
+      "bytes": 520266,
+      "sha256": "f7e4480670299790b37acc380ce282fd5d3ee0410baa742331b7c7fe5f02a7f7",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "target": "public/media/Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "bytes": 39610,
+      "sha256": "dc27916a45b7234c9a1b30deb8702a97bd0fd9fda66e6d9ac7ca3a10e1f88be7",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_22_4aa8340ca1.mp4",
+      "target": "public/media/Cartier_EOY_22_4aa8340ca1.mp4",
+      "bytes": 2883615,
+      "sha256": "c9b2a26df2a2479695c3a6d685bc59837e25895a946e2a61946f1eb0f894b53b",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_EOY_23_b70aa8fb93.mp4",
+      "target": "public/media/Cartier_EOY_23_b70aa8fb93.mp4",
+      "bytes": 533993,
+      "sha256": "cb38ebfad3566b9c503e8c727ececbe089a8da2e9171622cae94b96e207038b6",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/CARTIER_EOY_v3_79b0f89b22.glb",
+      "target": "public/media/CARTIER_EOY_v3_79b0f89b22.glb",
+      "bytes": 654460,
+      "sha256": "02df0eb4817d8ca38468ff1a2eaa390f4aef2da137c52225d9c896b55a273001",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_In_Time_0d0e4b63f5.mp4",
+      "target": "public/media/Cartier_In_Time_0d0e4b63f5.mp4",
+      "bytes": 481743,
+      "sha256": "cc041f646a51400bcf6845cc31a99ace64d8dbb9ae4a0d95427d53e6eb9993ba",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Love_Is_All_c5174756c3.mp4",
+      "target": "public/media/Cartier_Love_Is_All_c5174756c3.mp4",
+      "bytes": 693770,
+      "sha256": "d2cccb0bd1b43ca3014c37a7256482dff86d14f9c18f27d44b8f0cace2cce493",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_01_0a3d952723.mp4",
+      "target": "public/media/Cartier_Time_01_0a3d952723.mp4",
+      "bytes": 1338962,
+      "sha256": "0e7576c3e2f222428db86b0dcad61432902046ebd24a5f432e94952d1b843aa0",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_01_v2_da1e4befa9.jpg",
+      "target": "public/media/Cartier_Time_01_v2_da1e4befa9.jpg",
+      "bytes": 75269,
+      "sha256": "34eb3faada06c9c13e54ed3062ba2b65f4685d56cc20339866a30f1860bf8ded",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "target": "public/media/Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "bytes": 34968,
+      "sha256": "33a0796003bbb2ce87b1687b9fd6092a03675a7faeb43a9d66d4103d4b1228a3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Time_02_v2_4ff6778abf.mp4",
+      "target": "public/media/Cartier_Time_02_v2_4ff6778abf.mp4",
+      "bytes": 492947,
+      "sha256": "0b8a8c3392efba213918c9972062eb9e460860e0064ec6770c5f8b1f93277165",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_01_v2_6c8ac11487.mp4",
+      "target": "public/media/Cartier_Watches_Wonders_24_01_v2_6c8ac11487.mp4",
+      "bytes": 1337240,
+      "sha256": "9897e1cbbe98a4e000163803706db67b78aa0c3ddbf52e47fdf5282d4dc58501",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "target": "public/media/Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "bytes": 76476,
+      "sha256": "cb3668084416693d55a60620b2149877c662d1f4b3289c634cb1c45ad82ca620",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "target": "public/media/Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "bytes": 48781,
+      "sha256": "3d72227a126b95de476d8a11f4efd9f7d422808565bbf60082a5a0ef67356df9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_WW_23_7412a262d2.mp4",
+      "target": "public/media/Cartier_WW_23_7412a262d2.mp4",
+      "bytes": 635485,
+      "sha256": "ea9202810ae0f7ef1e837244b57c70005bf4d74fac3ef7292d9d55f25ca793ea",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Cartier_WW_24_7ac2dc2678.mp4",
+      "target": "public/media/Cartier_WW_24_7ac2dc2678.mp4",
+      "bytes": 785734,
+      "sha256": "c46eab07a05f69466f3ee5921235f6be7ebb3c7a7a5b08bcfac4701b52186a40",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/CARTIER_WW_24_v3_974a09cb82.glb",
+      "target": "public/media/CARTIER_WW_24_v3_974a09cb82.glb",
+      "bytes": 1413084,
+      "sha256": "ab4dcc1cee6d83f5f3b37f570d3d55da06a8c3f2592cfed6c2edf556fd1c8628",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_01_114d7da5b8.mp4",
+      "target": "public/media/Chartogne_01_114d7da5b8.mp4",
+      "bytes": 1830077,
+      "sha256": "b338710249ac928c8fcd06723d336b2df121354859e90a0936940d1f9e24505e",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_01_v2_8b5e3a7939.jpg",
+      "target": "public/media/Chartogne_01_v2_8b5e3a7939.jpg",
+      "bytes": 194051,
+      "sha256": "521edce508f8e523e19c4a9a275d432f17d37a66264d204cea80af2dcd5101a0",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_02_v2_0e70cde19a.jpg",
+      "target": "public/media/Chartogne_02_v2_0e70cde19a.jpg",
+      "bytes": 112829,
+      "sha256": "1098832557a17aed94f28ff25b4dc461d944b1bfef357d97550f286677d501fe",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Chartogne_Taillet_b27c381bcb.mp4",
+      "target": "public/media/Chartogne_Taillet_b27c381bcb.mp4",
+      "bytes": 1351615,
+      "sha256": "2f4ee7f91d18aae711ab339806c1dac60280e2135c0efd605267c5b9b13e8282",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Citrix_80907de67a.mp4",
+      "target": "public/media/Citrix_80907de67a.mp4",
+      "bytes": 639526,
+      "sha256": "31f277bf6201209ae998933b50cd853a55a5076de1fc02e25cbb0cfd016d8ad1",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Creandum_85bbb40573.mp4",
+      "target": "public/media/Creandum_85bbb40573.mp4",
+      "bytes": 1119257,
+      "sha256": "5dbf75453464ba2c3281332767c2ae8a46c8ec1d5bc5a69c15234e5055841137",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_01_b94f57296b.jpg",
+      "target": "public/media/David_Whyte_01_b94f57296b.jpg",
+      "bytes": 99403,
+      "sha256": "5a105be03fed706c9a83e986528c4bba934d193e1a191d2354cefbd278c7c864",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_01_v2_838d74bd8d.mp4",
+      "target": "public/media/David_Whyte_01_v2_838d74bd8d.mp4",
+      "bytes": 1696646,
+      "sha256": "ad6f9a6f05b67283f92438f8553c830982f0ff83fc27745397717411df1b7fb2",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_03_0adbd2c713.jpg",
+      "target": "public/media/David_Whyte_03_0adbd2c713.jpg",
+      "bytes": 57905,
+      "sha256": "b2e76ccd25bb3e36e75d6daab6fc092a0aa369d306801c95423f52089caf90ea",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_03_9e40ec2070.mp4",
+      "target": "public/media/David_Whyte_03_9e40ec2070.mp4",
+      "bytes": 1744148,
+      "sha256": "a84f07bd06514f3483c69ce2377bf86d5d9520f649a1836eff9f075477dd75b8",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/David_Whyte_XP_42d74a137a.mp4",
+      "target": "public/media/David_Whyte_XP_42d74a137a.mp4",
+      "bytes": 3579823,
+      "sha256": "c833ac0e9cb0d5345e278fcc56e061b954ea0b0d1e87d60984a44013b61fea32",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_01_f274422e91.mp4",
+      "target": "public/media/Dior_01_f274422e91.mp4",
+      "bytes": 1759613,
+      "sha256": "5bf87c1ddf856b741f4acc0c19a0ca168c2e89fca3e79c1cc4447090fc02743b",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_01_v2_53e6b6cac8.jpg",
+      "target": "public/media/Dior_01_v2_53e6b6cac8.jpg",
+      "bytes": 111450,
+      "sha256": "e788db5b817d6328e29a4bc16dd40996f666c623b890094246fa762827ec84ed",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_02_99b0564cb0.mp4",
+      "target": "public/media/Dior_02_99b0564cb0.mp4",
+      "bytes": 2354708,
+      "sha256": "aaacce486a2af050b554480f11533a2af4894ceb9f4f435ae9f3c1bf8175c6a5",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dior_02_v2_8cc5b2615a.jpg",
+      "target": "public/media/Dior_02_v2_8cc5b2615a.jpg",
+      "bytes": 64033,
+      "sha256": "cc2e7b9d5df9a83c7bc311382168dc6c53d4c4655c8d0b2b96b683343819ec33",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Dioriviera_b236f22e56.mp4",
+      "target": "public/media/Dioriviera_b236f22e56.mp4",
+      "bytes": 1332301,
+      "sha256": "42e71a85a433e81c1eae863ac18fc7976e5575355ea603749a1e80f91b577c50",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/DNA_a5a2e29cf2.mp4",
+      "target": "public/media/DNA_a5a2e29cf2.mp4",
+      "bytes": 605592,
+      "sha256": "092a56d1c85c057ad29034cb1b6d4b1c2a3f8c18ef4015113267a9f84b94f4c6",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/EQT_c152ca01a1.mp4",
+      "target": "public/media/EQT_c152ca01a1.mp4",
+      "bytes": 593885,
+      "sha256": "a67eeb7ca376d645193567a0c9625a7833dc5da3853a8b1fb1b16007ae93ede9",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_01_3c7a042fbb.mp4",
+      "target": "public/media/Gleec_01_3c7a042fbb.mp4",
+      "bytes": 2361067,
+      "sha256": "0a527c24c10fd0bb5242bb254c578dd2e7d88df4061d3c9a8f88d11ee18a6446",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_01_v2_660ff457b7.jpg",
+      "target": "public/media/Gleec_01_v2_660ff457b7.jpg",
+      "bytes": 97850,
+      "sha256": "d08c690b7a4140d3bfc58486626f133136f55a26bacfdcd54a54e40ec965c116",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_02_v2_ceb8bfcf3c.mp4",
+      "target": "public/media/Gleec_02_v2_ceb8bfcf3c.mp4",
+      "bytes": 1614421,
+      "sha256": "639b1e23026507983784aec12db2c9788395c39201ff8947918433172f3c9f39",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_02_v2_f0ec027b92.jpg",
+      "target": "public/media/Gleec_02_v2_f0ec027b92.jpg",
+      "bytes": 45417,
+      "sha256": "0d10376fd803c64ea385a3685479bacb9c092113cc1810745910e967fc9173da",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Gleec_2c54d1400b.mp4",
+      "target": "public/media/Gleec_2c54d1400b.mp4",
+      "bytes": 1496577,
+      "sha256": "2177a0332143febd49cbc0d92ed4884fa084bfd1e6d4d63bcf612841cec8d696",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_01_8e555dc895.mp4",
+      "target": "public/media/GP_Casquette_01_8e555dc895.mp4",
+      "bytes": 1856952,
+      "sha256": "06e0d79089f0fe34a4a2ab189b1ce60985e7b2c55f30acdc0255eec09b44169a",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_01_v2_e43bc42221.jpg",
+      "target": "public/media/GP_Casquette_01_v2_e43bc42221.jpg",
+      "bytes": 35435,
+      "sha256": "bfd98624126dfd677e9abb243e6d7a8c0187ff85ea2b7077871b22be6d29ea31",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_02_aaf206a3ff.mp4",
+      "target": "public/media/GP_Casquette_02_aaf206a3ff.mp4",
+      "bytes": 859029,
+      "sha256": "b7dfd20d7775afae75593e0e8c152133a4dfa370d9dd767253f61d5ab5545a35",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_02_v2_97f9763c10.jpg",
+      "target": "public/media/GP_Casquette_02_v2_97f9763c10.jpg",
+      "bytes": 48033,
+      "sha256": "177a5c3d1d4adb357c7d291cf89c0d45f63d9b1776fba95aafbdb15e8a030c00",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/GP_Casquette_17422ab1b8.mp4",
+      "target": "public/media/GP_Casquette_17422ab1b8.mp4",
+      "bytes": 846236,
+      "sha256": "585d2d9811ad9824fc154d85961b82b0277d87d6c7e0a15a36d0f47adf3e2841",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_01_20596dd308.mp4",
+      "target": "public/media/Hatom_01_20596dd308.mp4",
+      "bytes": 1599357,
+      "sha256": "4e2f73b496c67d068c950813dc24c88bbc6283e36c64fe84bc63449c257b77fd",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_01_v2_4f5b37e17d.jpg",
+      "target": "public/media/Hatom_01_v2_4f5b37e17d.jpg",
+      "bytes": 27954,
+      "sha256": "739426cb0bd27d174848e3acc0124f24745e1d52404cfbf282faa5b38c009cce",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_02_c9918730ab.mp4",
+      "target": "public/media/Hatom_02_c9918730ab.mp4",
+      "bytes": 2963626,
+      "sha256": "bf4e0d53475b3b7d347e4984c06b965c2cb96aca678cbd220e9a722fa8dfad05",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_02_v2_1ea39a4d81.jpg",
+      "target": "public/media/Hatom_02_v2_1ea39a4d81.jpg",
+      "bytes": 93554,
+      "sha256": "fbb01d35645c70a4edb629884eaa44aeb5b44be592f354717ff1b0728667d0e8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Hatom_0b284cc62b.mp4",
+      "target": "public/media/Hatom_0b284cc62b.mp4",
+      "bytes": 906442,
+      "sha256": "0498daaba70931db22e61f1ad2aecdd76f3e117b2014e3c2fdd9b6ce4b7a0ee8",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Artisans_d_idees_01_v2_aea1561d31.ktx2",
+      "target": "public/media/ktx2/Artisans_d_idees_01_v2_aea1561d31.ktx2",
+      "bytes": 82309,
+      "sha256": "825d9a953e7fc74b1262eee8517a66f158876ebac8dfc168f79a9bd6fecd34e5",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Artisans_d_idees_02_v2_280279f0a9.ktx2",
+      "target": "public/media/ktx2/Artisans_d_idees_02_v2_280279f0a9.ktx2",
+      "bytes": 64136,
+      "sha256": "0d5ba6e98bdf15adb5e9a47423abd64b5688f40e2d756aa1d46124ec2341343f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Aten7_01_v2_5b25bdd826.ktx2",
+      "target": "public/media/ktx2/Aten7_01_v2_5b25bdd826.ktx2",
+      "bytes": 145036,
+      "sha256": "da18455380d17e5d31737f023f8334c8bb967b3d3dc8c3919561fab6704992ec",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Aten7_02_v2_ef89e32aae.ktx2",
+      "target": "public/media/ktx2/Aten7_02_v2_ef89e32aae.ktx2",
+      "bytes": 35582,
+      "sha256": "cad85a4a755b672b2ab81683e0014d6dc8b071d58a84b8411aec38623f8ebd44",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_EOY_01_V2_ebfc3e1430.ktx2",
+      "target": "public/media/ktx2/Cartier_EOY_01_V2_ebfc3e1430.ktx2",
+      "bytes": 61513,
+      "sha256": "d4a8dad6097762a0bca1f65b9943e1749d9904a559a6d5839e30589ee64af286",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_EOY_03_V2_7f15b1200a.ktx2",
+      "target": "public/media/ktx2/Cartier_EOY_03_V2_7f15b1200a.ktx2",
+      "bytes": 63216,
+      "sha256": "48493e83531032804a53e8f283b00b708dc81ea30fc182a9051d303159f25755",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_Time_01_v2_da1e4befa9.ktx2",
+      "target": "public/media/ktx2/Cartier_Time_01_v2_da1e4befa9.ktx2",
+      "bytes": 90276,
+      "sha256": "51dec654946f05cce85fa4151f5d47546505e1a31c1f24858ed36d587a930ab8",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_Time_02_v2_4b0a3bc61f.ktx2",
+      "target": "public/media/ktx2/Cartier_Time_02_v2_4b0a3bc61f.ktx2",
+      "bytes": 46095,
+      "sha256": "eaf7637d6dbeab0b1c0ad9eb8cae62d3854b64a6af3cc6a546d14b025ace5921",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.ktx2",
+      "target": "public/media/ktx2/Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.ktx2",
+      "bytes": 101267,
+      "sha256": "c90d1ba6554a7abc48bba7d71b8322934a0aa87511697c5b5285968541f87f0d",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.ktx2",
+      "target": "public/media/ktx2/Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.ktx2",
+      "bytes": 84119,
+      "sha256": "8703189137edde5445c2ce06187494949d1b8ebc0d59e17d7bef8ee9eea24b9e",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Chartogne_01_v2_8b5e3a7939.ktx2",
+      "target": "public/media/ktx2/Chartogne_01_v2_8b5e3a7939.ktx2",
+      "bytes": 172982,
+      "sha256": "5ea969327befc141c6793adc161c4a5cf2110a6197dda9705a0fb99e4ee455b9",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/David_Whyte_01_b94f57296b.ktx2",
+      "target": "public/media/ktx2/David_Whyte_01_b94f57296b.ktx2",
+      "bytes": 140241,
+      "sha256": "e539aa86496afcd8c8c8fb00386dc25ee893624a1b456b53b24573e6389bb19a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/David_Whyte_03_0adbd2c713.ktx2",
+      "target": "public/media/ktx2/David_Whyte_03_0adbd2c713.ktx2",
+      "bytes": 81400,
+      "sha256": "82666cdc2228fe26b27470104e1552a286472794e4d9dd78cd8580ded2fc7008",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Dior_01_v2_53e6b6cac8.ktx2",
+      "target": "public/media/ktx2/Dior_01_v2_53e6b6cac8.ktx2",
+      "bytes": 149353,
+      "sha256": "2c631e7d59acf31ee824616ed8b601d05e4c689b34506f983726ff6f3a01bf17",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Dior_02_v2_8cc5b2615a.ktx2",
+      "target": "public/media/ktx2/Dior_02_v2_8cc5b2615a.ktx2",
+      "bytes": 118364,
+      "sha256": "32e0debbb4e6adbc4660c02c41a26c808d635fb18519d9379018d3f9d9bcbe7f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Gleec_01_v2_660ff457b7.ktx2",
+      "target": "public/media/ktx2/Gleec_01_v2_660ff457b7.ktx2",
+      "bytes": 129873,
+      "sha256": "0b28b16ba68805317216affd33bb47017c6e98ed992f0e67bcbb167a19c8e3f7",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Gleec_02_v2_f0ec027b92.ktx2",
+      "target": "public/media/ktx2/Gleec_02_v2_f0ec027b92.ktx2",
+      "bytes": 43303,
+      "sha256": "6025a046109947df6f4afa2c6ff45ea4a0f99cea4d511c9941e9fe86f1f23d55",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/GP_Casquette_01_v2_e43bc42221.ktx2",
+      "target": "public/media/ktx2/GP_Casquette_01_v2_e43bc42221.ktx2",
+      "bytes": 50220,
+      "sha256": "da0b61c888ac0812260cfc6a517f362c7642ec33e71460fa765b826a9286918a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/GP_Casquette_02_v2_97f9763c10.ktx2",
+      "target": "public/media/ktx2/GP_Casquette_02_v2_97f9763c10.ktx2",
+      "bytes": 74396,
+      "sha256": "6dc969144e35d427e77bbec2961aba3ddc1e5d65d2d206226e229ebdff3af50a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Hatom_01_v2_4f5b37e17d.ktx2",
+      "target": "public/media/ktx2/Hatom_01_v2_4f5b37e17d.ktx2",
+      "bytes": 42546,
+      "sha256": "fc2393690d959ab88c7ba6c7f85f876f7e586bdf49c7dc766492c942603d5b70",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Hatom_02_v2_1ea39a4d81.ktx2",
+      "target": "public/media/ktx2/Hatom_02_v2_1ea39a4d81.ktx2",
+      "bytes": 162398,
+      "sha256": "dca5eda55498b6a7ec1987703d88b1a971ed284e802ae07f6c24ea7bc315ae34",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Longines_01_v2_3b01d0326b.ktx2",
+      "target": "public/media/ktx2/Longines_01_v2_3b01d0326b.ktx2",
+      "bytes": 66327,
+      "sha256": "35c2dc8c644b6099bbbc3c40660f95209b10de677c48021c25d3ad2760065f24",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Longines_02_v2_5f1ca49379.ktx2",
+      "target": "public/media/ktx2/Longines_02_v2_5f1ca49379.ktx2",
+      "bytes": 60808,
+      "sha256": "a97e7cd3040f8a1b862bbb7f7a8ce53b900f1106a4d4f1d85f5af1fa4a5b33bf",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/LV_01_v2_a5bfaad79e.ktx2",
+      "target": "public/media/ktx2/LV_01_v2_a5bfaad79e.ktx2",
+      "bytes": 184604,
+      "sha256": "9aa77aef59f0cbb9e49ec4ea082d27eaefccfa530612c576fe58f46f17d9c472",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/LV_02_v2_540fbdd1ae.ktx2",
+      "target": "public/media/ktx2/LV_02_v2_540fbdd1ae.ktx2",
+      "bytes": 93553,
+      "sha256": "63bb785ee4ec142dbd87f8848353a6e7bc7c203d1dee66e800d448d6044c67c1",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Masar_01_v2_7d8553d22e.ktx2",
+      "target": "public/media/ktx2/Masar_01_v2_7d8553d22e.ktx2",
+      "bytes": 109915,
+      "sha256": "68f4e4858ea219fbf0bc8abe19610f2e229e0799b8dc507d57ba0b3b40f1c9f2",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Masar_02_v2_48e6a8c72c.ktx2",
+      "target": "public/media/ktx2/Masar_02_v2_48e6a8c72c.ktx2",
+      "bytes": 93662,
+      "sha256": "877e141d2d6b71cecbc6afd0f8b5bc01da5900057471d506c531fed938ec320c",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/medium_Chartogne_03_7476a61852.ktx2",
+      "target": "public/media/ktx2/medium_Chartogne_03_7476a61852.ktx2",
+      "bytes": 59267,
+      "sha256": "c88e25a02c92409be8610c2759ffb57923ef9e9aef55f474eb03e6a6fca7034f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/medium_Showreel_63aa7388ec.ktx2",
+      "target": "public/media/ktx2/medium_Showreel_63aa7388ec.ktx2",
+      "bytes": 164774,
+      "sha256": "0214a650d7a07293a0d16564d94570fdefda49f9d5ca45708a21c0901f8acd31",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Midwam_01_v2_5db25db950.ktx2",
+      "target": "public/media/ktx2/Midwam_01_v2_5db25db950.ktx2",
+      "bytes": 73928,
+      "sha256": "f2e69bfd62f161d183aa631e724d1239f65b7f90744bca6679709a867cff2345",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Midwam_02_v2_b69cd6d8fb.ktx2",
+      "target": "public/media/ktx2/Midwam_02_v2_b69cd6d8fb.ktx2",
+      "bytes": 103748,
+      "sha256": "caecf48bb1b465f9741996682900b31a18730c1aae324a2eeb79ca0d5e4e1884",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Omega_01_v2_d592c0afdc.ktx2",
+      "target": "public/media/ktx2/Omega_01_v2_d592c0afdc.ktx2",
+      "bytes": 72145,
+      "sha256": "23cef5905623ca1e11cffb658c144065df066b1f2bdc9615496de618706f8c2f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Omega_02_v2_8794daa27d.ktx2",
+      "target": "public/media/ktx2/Omega_02_v2_8794daa27d.ktx2",
+      "bytes": 106893,
+      "sha256": "0f11b433adc9f2ef47a4bfe9818477ea5c2ea082ed948cb3db32014518e9363a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Orano_01_v2_863bab9258.ktx2",
+      "target": "public/media/ktx2/Orano_01_v2_863bab9258.ktx2",
+      "bytes": 75596,
+      "sha256": "3902227056a8f622640dd1dfab8d2bb08b152db6a91d96a8eb6761cb0a831a43",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Orano_02_v2_20f3970e3f.ktx2",
+      "target": "public/media/ktx2/Orano_02_v2_20f3970e3f.ktx2",
+      "bytes": 107452,
+      "sha256": "16b1a8ba8adcf0e4fe5e2ec1e6ef8be83cc98674ab2c8dad97ba57d1c38763e2",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Prior_01_v2_0238296036.ktx2",
+      "target": "public/media/ktx2/Prior_01_v2_0238296036.ktx2",
+      "bytes": 40183,
+      "sha256": "2dc2e8d16ae4bcc6e069731feb4d7cf4373c6c8d041a28c1e578832babfd45a5",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/Prior_02_v2_4b4d369e95.ktx2",
+      "target": "public/media/ktx2/Prior_02_v2_4b4d369e95.ktx2",
+      "bytes": 26307,
+      "sha256": "e8c79a45c0974adfb8459cfd2d612e7771a7e23efec8cadcfd0612010bce2dbb",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Aten7_01_v2_5b25bdd826.ktx2",
+      "target": "public/media/ktx2/small_Aten7_01_v2_5b25bdd826.ktx2",
+      "bytes": 81310,
+      "sha256": "7bb80969b06dd479af1b444378aa7bd9e0e6538aa7948fe4a2eb7a153295c2c8",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Aten7_02_v2_ef89e32aae.ktx2",
+      "target": "public/media/ktx2/small_Aten7_02_v2_ef89e32aae.ktx2",
+      "bytes": 22570,
+      "sha256": "3f54daf1f31d8255c243e306b8d47c5646ef413da33667e471eee4eeaf970a0c",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_EOY_01_V2_ebfc3e1430.ktx2",
+      "target": "public/media/ktx2/small_Cartier_EOY_01_V2_ebfc3e1430.ktx2",
+      "bytes": 35871,
+      "sha256": "b27942b0dd3e53061924e6ca27cf08faeccd5bd02b14da1696a4318bd1c6239e",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_EOY_03_V2_7f15b1200a.ktx2",
+      "target": "public/media/ktx2/small_Cartier_EOY_03_V2_7f15b1200a.ktx2",
+      "bytes": 55662,
+      "sha256": "05e9ff2dc67972289c358398caa7387eab95cdadb0162b09dcc7bbd1a5bfb254",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_Time_01_v2_da1e4befa9.ktx2",
+      "target": "public/media/ktx2/small_Cartier_Time_01_v2_da1e4befa9.ktx2",
+      "bytes": 56094,
+      "sha256": "578745614d898f98496f83f62a7b7eefef1f1103bf7cc3b15be01aa744e42d93",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_Time_02_v2_4b0a3bc61f.ktx2",
+      "target": "public/media/ktx2/small_Cartier_Time_02_v2_4b0a3bc61f.ktx2",
+      "bytes": 42929,
+      "sha256": "1acb34db188ae0e46998757ed885e674f848019e496ba39c4072e675f8f24747",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.ktx2",
+      "target": "public/media/ktx2/small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.ktx2",
+      "bytes": 58809,
+      "sha256": "f9896aef44a87b4d9fc78411a9b82f40f2640e052aa07dbae49a33d016158c5a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.ktx2",
+      "target": "public/media/ktx2/small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.ktx2",
+      "bytes": 46229,
+      "sha256": "219fd4a4e22acfa7c016386943aee47e087f38a869721b9202dde4b028dd02ba",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Chartogne_01_v2_8b5e3a7939.ktx2",
+      "target": "public/media/ktx2/small_Chartogne_01_v2_8b5e3a7939.ktx2",
+      "bytes": 107173,
+      "sha256": "fa5fb95ef741fad88d141839c243b762a36807840e47fcffc18a3f4fe9908f8f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Chartogne_03_7476a61852.ktx2",
+      "target": "public/media/ktx2/small_Chartogne_03_7476a61852.ktx2",
+      "bytes": 28633,
+      "sha256": "d78085f689bbb7400a737c0db897b522630d05b538c9df790f0f80703df6be42",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_David_Whyte_01_b94f57296b.ktx2",
+      "target": "public/media/ktx2/small_David_Whyte_01_b94f57296b.ktx2",
+      "bytes": 90914,
+      "sha256": "ffaf2ba34a657cdf01714ebadf5b30d397fbb6fea39c6ded49dca84c49474cb0",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_David_Whyte_03_0adbd2c713.ktx2",
+      "target": "public/media/ktx2/small_David_Whyte_03_0adbd2c713.ktx2",
+      "bytes": 75137,
+      "sha256": "67273bbbd1d7a144473d680b8f1f8217e5208dcc5f52b55f90b748d9a6e71c7a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Dior_01_v2_53e6b6cac8.ktx2",
+      "target": "public/media/ktx2/small_Dior_01_v2_53e6b6cac8.ktx2",
+      "bytes": 93887,
+      "sha256": "840c74fe62ab9a883a211ec4d1605ba1b3e86bc8645fd309a28fe93ba92e139f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Dior_02_v2_8cc5b2615a.ktx2",
+      "target": "public/media/ktx2/small_Dior_02_v2_8cc5b2615a.ktx2",
+      "bytes": 111709,
+      "sha256": "35ccb77428203a039bb6dfd4c8d6496f6aef964fd15562c04429707b86be7953",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Gleec_01_v2_660ff457b7.ktx2",
+      "target": "public/media/ktx2/small_Gleec_01_v2_660ff457b7.ktx2",
+      "bytes": 78289,
+      "sha256": "abeeb28cf0208693d7df08ca61fafe0fe8f74e9c123e3775859df03b73f33a1e",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Gleec_02_v2_f0ec027b92.ktx2",
+      "target": "public/media/ktx2/small_Gleec_02_v2_f0ec027b92.ktx2",
+      "bytes": 29095,
+      "sha256": "63a7c8319f8ca232490c6c6f024c383fa6f5ecc24c1604aef1471ed8d8e02cfd",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_GP_Casquette_01_v2_e43bc42221.ktx2",
+      "target": "public/media/ktx2/small_GP_Casquette_01_v2_e43bc42221.ktx2",
+      "bytes": 31762,
+      "sha256": "46392cf339df44a0c8fc0b46dd62f7c4ca17c8854b599b34ee36b7feb56c7dd0",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_GP_Casquette_02_v2_97f9763c10.ktx2",
+      "target": "public/media/ktx2/small_GP_Casquette_02_v2_97f9763c10.ktx2",
+      "bytes": 67919,
+      "sha256": "efe83bed81c21d712920aa660fc66367c4e939fd87a8cbb46e26867a33bb0631",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Hatom_01_v2_4f5b37e17d.ktx2",
+      "target": "public/media/ktx2/small_Hatom_01_v2_4f5b37e17d.ktx2",
+      "bytes": 27222,
+      "sha256": "a196d143cb0f0076f4d8205392ce390a98d21a70e12c4d1e7e83cd21df6acf2d",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Hatom_02_v2_1ea39a4d81.ktx2",
+      "target": "public/media/ktx2/small_Hatom_02_v2_1ea39a4d81.ktx2",
+      "bytes": 100795,
+      "sha256": "8bc588908561c18b489e8355c9d704d213e5c4fdbea7d7cbda7cd0ffc251ce09",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Longines_01_v2_3b01d0326b.ktx2",
+      "target": "public/media/ktx2/small_Longines_01_v2_3b01d0326b.ktx2",
+      "bytes": 41704,
+      "sha256": "d4aa2daf3e78463dbbd1bead652a2ba328d2b19c1053fb4bc12ddae06deafff1",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Longines_02_v2_5f1ca49379.ktx2",
+      "target": "public/media/ktx2/small_Longines_02_v2_5f1ca49379.ktx2",
+      "bytes": 38469,
+      "sha256": "8b43b8f2fd20ce9d7b2906fdcdb597810466f7da69c0b9493c964afae12ddf1a",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_LV_01_v2_a5bfaad79e.ktx2",
+      "target": "public/media/ktx2/small_LV_01_v2_a5bfaad79e.ktx2",
+      "bytes": 112456,
+      "sha256": "70be875431a1b9d36e916706cb7b40f7eee54f570ec6a162bf4863b7d4e8d3a9",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_LV_02_v2_540fbdd1ae.ktx2",
+      "target": "public/media/ktx2/small_LV_02_v2_540fbdd1ae.ktx2",
+      "bytes": 92822,
+      "sha256": "2a4feaf286ddd5b858cb6bcc0f147de20c05dacb4c424e68797fb1588edc9bcd",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Masar_01_v2_7d8553d22e.ktx2",
+      "target": "public/media/ktx2/small_Masar_01_v2_7d8553d22e.ktx2",
+      "bytes": 61874,
+      "sha256": "48caa9ede566b7238bf19a3cca72e8b09352afd3fb56c2c83bce291cc5e0c99f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Masar_02_v2_48e6a8c72c.ktx2",
+      "target": "public/media/ktx2/small_Masar_02_v2_48e6a8c72c.ktx2",
+      "bytes": 50869,
+      "sha256": "d748fefa9c5268ece25bc7ec212f0af00cf4007aa5e10d61ef89e57535daa9c3",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Midwam_01_v2_5db25db950.ktx2",
+      "target": "public/media/ktx2/small_Midwam_01_v2_5db25db950.ktx2",
+      "bytes": 36271,
+      "sha256": "1b3e3836ffb589cb0b68c0e1aca1b9dfbe45a3fcfd0300fd347f9759f77d9d3f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Midwam_02_v2_b69cd6d8fb.ktx2",
+      "target": "public/media/ktx2/small_Midwam_02_v2_b69cd6d8fb.ktx2",
+      "bytes": 61624,
+      "sha256": "53156dc7f44b9268e95593771568cb19ca81cba420db5c4dda5b9e7aa39ae413",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Omega_01_v2_d592c0afdc.ktx2",
+      "target": "public/media/ktx2/small_Omega_01_v2_d592c0afdc.ktx2",
+      "bytes": 42606,
+      "sha256": "dd8dcfbe7e1dc712cabb5112b8a43b1e1bacaa74ee2c9a58d7d57713ea692bd8",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Omega_02_v2_8794daa27d.ktx2",
+      "target": "public/media/ktx2/small_Omega_02_v2_8794daa27d.ktx2",
+      "bytes": 96331,
+      "sha256": "01baade513ab07c50d204b067f026cc61292db267320a11d55234bccb8ba0b35",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Orano_01_v2_863bab9258.ktx2",
+      "target": "public/media/ktx2/small_Orano_01_v2_863bab9258.ktx2",
+      "bytes": 42588,
+      "sha256": "cd6bf8f2a4b546f2b3fbba46fcae3e3a239fc829a55ddc42a57a00d180b3315b",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Orano_02_v2_20f3970e3f.ktx2",
+      "target": "public/media/ktx2/small_Orano_02_v2_20f3970e3f.ktx2",
+      "bytes": 67298,
+      "sha256": "1a23a430628af47a5148597f1944a679783d0952ad46e0fea45a65ea241a9f29",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Prior_01_v2_0238296036.ktx2",
+      "target": "public/media/ktx2/small_Prior_01_v2_0238296036.ktx2",
+      "bytes": 25502,
+      "sha256": "85ef7a49a7d0cbb238d19a9688f16cc82d0089ddf51b1ae2f0ac2dc02ab05182",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Prior_02_v2_4b4d369e95.ktx2",
+      "target": "public/media/ktx2/small_Prior_02_v2_4b4d369e95.ktx2",
+      "bytes": 26251,
+      "sha256": "b3abaa6598dba42d36e2eb5548a45289fb980589e1dcf46c5d85404af606a3f3",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/ktx2/small_Showreel_63aa7388ec.ktx2",
+      "target": "public/media/ktx2/small_Showreel_63aa7388ec.ktx2",
+      "bytes": 87491,
+      "sha256": "b01b8de6f19433595c434534769bd7678e853bfceeb11b5cd3ed46ff63003f3f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/large_Chartogne_03_7476a61852.jpg",
+      "target": "public/media/large_Chartogne_03_7476a61852.jpg",
+      "bytes": 76009,
+      "sha256": "b3df0deaa8f2dfa728940c23aa1b59474a4d16fc5098c31f232177b35d8b2620",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/large_Showreel_63aa7388ec.jpg",
+      "target": "public/media/large_Showreel_63aa7388ec.jpg",
+      "bytes": 187422,
+      "sha256": "a4887a0d2fc10a12bf0c1febe045621a1a90f0f8b62afb42f1bd5bc740719f3d",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Le_Dernier_Gaulois_5138b09383.mp4",
+      "target": "public/media/Le_Dernier_Gaulois_5138b09383.mp4",
+      "bytes": 607997,
+      "sha256": "096dd3091679a56b5c69267033403bda782abcd14e009e9fa7eeb8cceb3cf9f5",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Leroy_Merlin_c4e164fb6b.mp4",
+      "target": "public/media/Leroy_Merlin_c4e164fb6b.mp4",
+      "bytes": 612848,
+      "sha256": "9619b207083d5eb40957e6b3bd4ca8ef08f7cda48c43c82b5d0b8ae522ce79ff",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_01_v2_3b01d0326b.jpg",
+      "target": "public/media/Longines_01_v2_3b01d0326b.jpg",
+      "bytes": 43068,
+      "sha256": "d467c2e02e26227d4b240b09b50f799068c8da91e8695368e6f46e3a3b32e2c1",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_01_v2_40249484cb.mp4",
+      "target": "public/media/Longines_01_v2_40249484cb.mp4",
+      "bytes": 889397,
+      "sha256": "ac096e4b3bb25db030d15c6fa25c94f82355eb17b00ae82692c84a8da0f3ba76",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_02_v2_0c31a77891.mp4",
+      "target": "public/media/Longines_02_v2_0c31a77891.mp4",
+      "bytes": 1499441,
+      "sha256": "6b263b2c1e6a6233d10a13c6ca2455adfdd9f51a55be79bb8e055b3840e44b9b",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_02_v2_5f1ca49379.jpg",
+      "target": "public/media/Longines_02_v2_5f1ca49379.jpg",
+      "bytes": 38147,
+      "sha256": "e66332ba53065dd05ebf4ba9bde8645374963634e4abc2ddda3454acf5137416",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_Dolce_Vita_f728935cba.mp4",
+      "target": "public/media/Longines_Dolce_Vita_f728935cba.mp4",
+      "bytes": 833923,
+      "sha256": "2afd6ac177d2f6f608ac8060c281eeba686ede607cd24f6874e80d892a92372e",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_Fly_Back_de436cbb08.mp4",
+      "target": "public/media/Longines_Fly_Back_de436cbb08.mp4",
+      "bytes": 769564,
+      "sha256": "fbd3173f9d9f132fa273463c87c167e9cb548c902f18198822439a7cc1559125",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_LPS_b675414513.mp4",
+      "target": "public/media/Longines_LPS_b675414513.mp4",
+      "bytes": 1187065,
+      "sha256": "44af62b83139313b79878f8e27b18f005115b9f83a20c02c4be2799143aa7672",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_Smash_Corner_c61a834c6f.mp4",
+      "target": "public/media/Longines_Smash_Corner_c61a834c6f.mp4",
+      "bytes": 612264,
+      "sha256": "5c2527cc407fb2ea269da9b8e256c0221d3f9b5bb3924cb5ecbf5721c0a9eeec",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_Touch_Screen_71ba406d16.mp4",
+      "target": "public/media/Longines_Touch_Screen_71ba406d16.mp4",
+      "bytes": 474855,
+      "sha256": "ebe24037372c4c933b502736e9e1ad647ff0e50eef8e14b2a196d023873b7a40",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Longines_Zulu_9130a7b73b.mp4",
+      "target": "public/media/Longines_Zulu_9130a7b73b.mp4",
+      "bytes": 981346,
+      "sha256": "f666e7fd1129ac723cba1241f83e15107da72993ab516f6000077967c9f22214",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Louis_Vuitton_NG_b24e5278b3.mp4",
+      "target": "public/media/Louis_Vuitton_NG_b24e5278b3.mp4",
+      "bytes": 621613,
+      "sha256": "6a5a436479c3d4f9b3f86a8a80a93f9e90459bc8e9bf1214c7d92520d6cd925b",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Louis_Vuitton_PH_2848034413.mp4",
+      "target": "public/media/Louis_Vuitton_PH_2848034413.mp4",
+      "bytes": 1257400,
+      "sha256": "938358101f8d2eec46a358d8dbcc454984fc78fa784b0eb03f9a3196f31e217f",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Louis_Vuitton_VIA_2f46e3bef0.mp4",
+      "target": "public/media/Louis_Vuitton_VIA_2f46e3bef0.mp4",
+      "bytes": 825515,
+      "sha256": "0fea8f954f773d163169cbd0efd0499284e24466973a70172bbf02bcaa244a9d",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_01_44142e6b4a.mp4",
+      "target": "public/media/LV_01_44142e6b4a.mp4",
+      "bytes": 2391251,
+      "sha256": "12003c21da75010b52b9f1d8ad74d19dd51ad8594c61bd0897fd54f6abe3f1ae",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_01_v2_a5bfaad79e.jpg",
+      "target": "public/media/LV_01_v2_a5bfaad79e.jpg",
+      "bytes": 131100,
+      "sha256": "574bb490808800203e00ae5cd52a42ec0e14a3f27e86f28547be0b06e9599293",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_02_v2_540fbdd1ae.jpg",
+      "target": "public/media/LV_02_v2_540fbdd1ae.jpg",
+      "bytes": 59589,
+      "sha256": "1fb71c0f88510e5b7fae6a9b61c3b515c5ad6f2e02fdd5dee8acdd8f3e35a534",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/LV_02_v2_ce900a9d2a.mp4",
+      "target": "public/media/LV_02_v2_ce900a9d2a.mp4",
+      "bytes": 2072411,
+      "sha256": "badacc863f68d21ebb7586a2a5ff886d9670f7db2e89c866d1a92950e4a1a346",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Maman_Corp_2f9aa21787.mp4",
+      "target": "public/media/Maman_Corp_2f9aa21787.mp4",
+      "bytes": 556494,
+      "sha256": "5a11886df832e3deefd5667240abaac496c313aa4d5b4c7592c92fc387171320",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_01_v2_7d8553d22e.jpg",
+      "target": "public/media/Masar_01_v2_7d8553d22e.jpg",
+      "bytes": 77178,
+      "sha256": "9e8e89886e2555d0cb2fce9eea05b044ba165386e5bede0cc7ad62ce856733f8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_01_v2_96ba3b6853.mp4",
+      "target": "public/media/Masar_01_v2_96ba3b6853.mp4",
+      "bytes": 777060,
+      "sha256": "16eb19c80610e674592ef7f1b4ca5c7f4817bac2d94cfa75bb11edb2916c199c",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_02_v2_48e6a8c72c.jpg",
+      "target": "public/media/Masar_02_v2_48e6a8c72c.jpg",
+      "bytes": 56287,
+      "sha256": "9100ad9fe48e4f67a34b18bf003cc26943f9b053fd6e247401397dbfe69edd90",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_dcf3d60609.mp4",
+      "target": "public/media/Masar_dcf3d60609.mp4",
+      "bytes": 960524,
+      "sha256": "935c5a51d328facc528661bb81c6add36578f4f9e4a6212da7e2a519d8af7a3d",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Masar_Installation_784f1a811f.mp4",
+      "target": "public/media/Masar_Installation_784f1a811f.mp4",
+      "bytes": 653569,
+      "sha256": "b9e2f27f5adb6b3aae222666f8a65924dd571521f53dd17772301aa9820330b5",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Mecchachain2219_153ebf6726.mp4",
+      "target": "public/media/Mecchachain2219_153ebf6726.mp4",
+      "bytes": 532465,
+      "sha256": "325f06bddfd9e09618ececa5f35a5b0c4ecaa669908d8ea35b16999391525876",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Chartogne_03_7476a61852.jpg",
+      "target": "public/media/medium_Chartogne_03_7476a61852.jpg",
+      "bytes": 47086,
+      "sha256": "68ea09359236a77e1a1c72a50aa6ef0ff470919fdd8d94b80bc4b3e36d284b72",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/medium_Showreel_63aa7388ec.jpg",
+      "target": "public/media/medium_Showreel_63aa7388ec.jpg",
+      "bytes": 117080,
+      "sha256": "9784dbc7465b2fe0455a65be4bcf7dd208b0b571a91021d096a5b57e1c509ad3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_01_53916bc619.mp4",
+      "target": "public/media/Midwam_01_53916bc619.mp4",
+      "bytes": 1437720,
+      "sha256": "9485a8d1208cf64a8fc1ab25831b01b2d11d698d591488420c8e210d555d92b0",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_01_v2_5db25db950.jpg",
+      "target": "public/media/Midwam_01_v2_5db25db950.jpg",
+      "bytes": 48417,
+      "sha256": "cd6f0b4cccbd339bbf30590e1e8411378b4e1d25967f90cd198fb07d72107ba8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_02_62d209d0c9.mp4",
+      "target": "public/media/Midwam_02_62d209d0c9.mp4",
+      "bytes": 532946,
+      "sha256": "5ee6e2c4d16debaf50f8362dce2d01dcb03d383030b64fa9df6ed7faa6095fc4",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_02_v2_b69cd6d8fb.jpg",
+      "target": "public/media/Midwam_02_v2_b69cd6d8fb.jpg",
+      "bytes": 59511,
+      "sha256": "eaa2db199bf6e510bf392c6a23efa341bd42e97fd7255afb6bf7d3d0b9107ce6",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Midwam_b8ba0ecf37.mp4",
+      "target": "public/media/Midwam_b8ba0ecf37.mp4",
+      "bytes": 1131098,
+      "sha256": "961b92fc26e244753c61210f20fb088f258140fd5817e0e00580c4b290f5e5e1",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Mimco_8daa9bb473.mp4",
+      "target": "public/media/Mimco_8daa9bb473.mp4",
+      "bytes": 508815,
+      "sha256": "b80c651a7103d6bdf2394bc682388f0d06fe7c8d78f7f67e4a0a61f25c6f7d7c",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/New_World_2c69665f23.mp4",
+      "target": "public/media/New_World_2c69665f23.mp4",
+      "bytes": 982984,
+      "sha256": "c5c3e8ddb65ecc317c79cec3744ff96ba5203f74cf2ceeceec9ca3090b84d53d",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_01_dc50de4e80.mp4",
+      "target": "public/media/Omega_01_dc50de4e80.mp4",
+      "bytes": 1059043,
+      "sha256": "8530e18dfb567f615dbe59173c50a146037bc603faeff55e61c4c42c19ae365e",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_01_v2_d592c0afdc.jpg",
+      "target": "public/media/Omega_01_v2_d592c0afdc.jpg",
+      "bytes": 44857,
+      "sha256": "0d934708f70ce38e19542d56bde34df400303967134bb2e61fb02579fb92e0dc",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_02_v2_5f34880dd9.mp4",
+      "target": "public/media/Omega_02_v2_5f34880dd9.mp4",
+      "bytes": 346243,
+      "sha256": "7d7401283fa352362b37a7dddfb019378f138a6bddbe99121453c33d7cfb2bee",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_02_v2_8794daa27d.jpg",
+      "target": "public/media/Omega_02_v2_8794daa27d.jpg",
+      "bytes": 60513,
+      "sha256": "bbc9ef7d7e6b8c28ff61bb0dbe03b180806112bcf81db24536f78a9de11f182a",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_Clearspace_a65aec959d.mp4",
+      "target": "public/media/Omega_Clearspace_a65aec959d.mp4",
+      "bytes": 465965,
+      "sha256": "b28a30b20c6ee92e29bce0c922fc9dfd7cc6770064a2b4458352b4e99a841d14",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Omega_Space_4a2c7fecbf.mp4",
+      "target": "public/media/Omega_Space_4a2c7fecbf.mp4",
+      "bytes": 799270,
+      "sha256": "e3d62cf5b40d9bfc3dce11414f174a100d520fcdd1a028a68c6f5800e5fb3b6d",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_01_v2_863bab9258.jpg",
+      "target": "public/media/Orano_01_v2_863bab9258.jpg",
+      "bytes": 67066,
+      "sha256": "f0b07babdb2df6afb7939eb4584e404600a8acc4247173e1c1d9834d5595fff9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_01_V2_8c629ee69d.mp4",
+      "target": "public/media/Orano_01_V2_8c629ee69d.mp4",
+      "bytes": 1372985,
+      "sha256": "3ec7d808a9fd5861ff835078a0e6e5b579198b13629bd5e7b0ee062dd3754f4a",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_02_v2_20f3970e3f.jpg",
+      "target": "public/media/Orano_02_v2_20f3970e3f.jpg",
+      "bytes": 90835,
+      "sha256": "b98b8106addc425764bf9c24839c44b3aa89be14e00cf5970e0f7ed779b75205",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_02_v2_d7a650dc54.mp4",
+      "target": "public/media/Orano_02_v2_d7a650dc54.mp4",
+      "bytes": 1383104,
+      "sha256": "7592a0aef2976d061cfd414a23be83b87aa49ac143b267b7383eb43004b2f926",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Orano_d50a99948e.mp4",
+      "target": "public/media/Orano_d50a99948e.mp4",
+      "bytes": 729001,
+      "sha256": "32b4d8d5c29599f56923c88535c3b628b3a350b3440aa9c2af726bbf7495dd1d",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_01_v2_0238296036.jpg",
+      "target": "public/media/Prior_01_v2_0238296036.jpg",
+      "bytes": 31789,
+      "sha256": "6302ef8e9c0ecbddff9cc3587ed810c802b4e8ddf3b7ba97ef7badd08bc8ab48",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_01_v2_7234d8cd63.mp4",
+      "target": "public/media/Prior_01_v2_7234d8cd63.mp4",
+      "bytes": 339758,
+      "sha256": "d8284c8d7287cadb6804a8ca3f812e0786488fa24d63f73cffb5ec10668ac420",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_02_v2_2540e4b13e.mp4",
+      "target": "public/media/Prior_02_v2_2540e4b13e.mp4",
+      "bytes": 467982,
+      "sha256": "5c2896b14c6137c0ef20edaa9273dff8039f656aa4ac381decd33edf6cd0c5a5",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_02_v2_4b4d369e95.jpg",
+      "target": "public/media/Prior_02_v2_4b4d369e95.jpg",
+      "bytes": 17217,
+      "sha256": "8dbb57d213b9cfc2149c136a4bc26f7114ecda4d51b401d325c5d96a0d42f6d6",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Prior_6756769e01.mp4",
+      "target": "public/media/Prior_6756769e01.mp4",
+      "bytes": 368536,
+      "sha256": "19b4b2b0e6a85c6523905840383928779ca75944bad714f9c6777c0c667e1cda",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Rain_Forest_70e5046001.mp4",
+      "target": "public/media/Rain_Forest_70e5046001.mp4",
+      "bytes": 1053420,
+      "sha256": "7a84acb682f51e3ad77e9f07257df8984e7f2408438042b03a547be0239cb0b1",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Showreel_Short_3_f3699e2f02.mp4",
+      "target": "public/media/Showreel_Short_3_f3699e2f02.mp4",
+      "bytes": 3646028,
+      "sha256": "9c05c76046bdabbd2f402183e029a5441b887023b69294b588a651ed0178b5a9",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Aten7_01_v2_5b25bdd826.jpg",
+      "target": "public/media/small_Aten7_01_v2_5b25bdd826.jpg",
+      "bytes": 55559,
+      "sha256": "903a82beba6171415af64e8515a97d8c823775711a4a0fd5bfe12eb7e7f110ac",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Aten7_02_v2_ef89e32aae.jpg",
+      "target": "public/media/small_Aten7_02_v2_ef89e32aae.jpg",
+      "bytes": 18318,
+      "sha256": "1c36833c480b3ba7b36767c3246088cc50f9e64ba849f0fc7b27b547b691dc62",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "target": "public/media/small_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "bytes": 21749,
+      "sha256": "45e1ce06211715066b648ec6eee08b8ddf83a76da4d6b7a5692e282e34e536f0",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "target": "public/media/small_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "bytes": 34794,
+      "sha256": "a0bc9519d0be8c3deb2078564462763f1b665fa3536444fbe23bbd24811d6779",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "target": "public/media/small_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "bytes": 47253,
+      "sha256": "d496a8d71f1e6180ff431accf14ffbfd663997a0505b32b91684d60ff1aeac95",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "target": "public/media/small_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "bytes": 31986,
+      "sha256": "ca080abef6c9ef508e5aced8ced57f4fdc3b7ef3f771b2be00003309cfe6be32",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "target": "public/media/small_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "bytes": 44215,
+      "sha256": "6ab23934d78db0452894f8e1336cd22fa47bd1ce70e22bf1f8978b8b125b4634",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "target": "public/media/small_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "bytes": 27836,
+      "sha256": "e866284ddf19491767e960c534669663c89ef2b0dc5ef60c1c74b31205055df6",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_01_v2_8b5e3a7939.jpg",
+      "target": "public/media/small_Chartogne_01_v2_8b5e3a7939.jpg",
+      "bytes": 96897,
+      "sha256": "3f009daf47807a1c68596e6ad3b1729ae669fd12ea2051ba38fa20dccb4c87fc",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_02_v2_0e70cde19a.jpg",
+      "target": "public/media/small_Chartogne_02_v2_0e70cde19a.jpg",
+      "bytes": 63236,
+      "sha256": "b70bbb438a556b7ad211dc8bd1ee4dd5e4a2933384d2ca56c31f25fe5ffdcf8c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Chartogne_03_7476a61852.jpg",
+      "target": "public/media/small_Chartogne_03_7476a61852.jpg",
+      "bytes": 23342,
+      "sha256": "67cfa7385e08faed11b9bfdea4244d6a704469a0c5974e4ee1eefb8f2479ccdd",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_David_Whyte_01_b94f57296b.jpg",
+      "target": "public/media/small_David_Whyte_01_b94f57296b.jpg",
+      "bytes": 59225,
+      "sha256": "32a948f6e5bdcd5f6426c564ed84e04d7dc5d9e2ec30918e972d2344983e9d44",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_David_Whyte_03_0adbd2c713.jpg",
+      "target": "public/media/small_David_Whyte_03_0adbd2c713.jpg",
+      "bytes": 54310,
+      "sha256": "ca38d5e9237dba0106a44a6757c0aab1697eaecd9daa8b8e28b76e990047c7d5",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Dior_01_v2_53e6b6cac8.jpg",
+      "target": "public/media/small_Dior_01_v2_53e6b6cac8.jpg",
+      "bytes": 71685,
+      "sha256": "14112f12dcf2c8fad00b1e9f57c28b3851cb4d5f08a3e31e57c332fdf88af719",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Dior_02_v2_8cc5b2615a.jpg",
+      "target": "public/media/small_Dior_02_v2_8cc5b2615a.jpg",
+      "bytes": 63092,
+      "sha256": "9436a8713c17a2c685e455aa86d535c1be452878eb754dac680a5e20285c746c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Gleec_01_v2_660ff457b7.jpg",
+      "target": "public/media/small_Gleec_01_v2_660ff457b7.jpg",
+      "bytes": 57526,
+      "sha256": "916831ec11e7fd2f094150e20d2ab234648a0551038e19555a4b5c911716dec4",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Gleec_02_v2_f0ec027b92.jpg",
+      "target": "public/media/small_Gleec_02_v2_f0ec027b92.jpg",
+      "bytes": 29482,
+      "sha256": "7b73621df326e88d1d0075c1ba1c1be966f247ea6a6eeac948a023751d038e7e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_GP_Casquette_01_v2_e43bc42221.jpg",
+      "target": "public/media/small_GP_Casquette_01_v2_e43bc42221.jpg",
+      "bytes": 23160,
+      "sha256": "0882860bb568f31507034f6a207d5e7d2863aa93d1bfc9099b173e198b328861",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_GP_Casquette_02_v2_97f9763c10.jpg",
+      "target": "public/media/small_GP_Casquette_02_v2_97f9763c10.jpg",
+      "bytes": 43996,
+      "sha256": "e80176862dc33ea3971109f2cf08987838b7883f637739ab892e785e26675f18",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Hatom_01_v2_4f5b37e17d.jpg",
+      "target": "public/media/small_Hatom_01_v2_4f5b37e17d.jpg",
+      "bytes": 19618,
+      "sha256": "2c28133a4d2da7f0bde94aaef44c367cd2f97a5356b6cccaf9f7be03261e5538",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Hatom_02_v2_1ea39a4d81.jpg",
+      "target": "public/media/small_Hatom_02_v2_1ea39a4d81.jpg",
+      "bytes": 59214,
+      "sha256": "8a4815355888be09a9ee7722f39a2ca20d1e59a68e779dd71fa0e944665a3e67",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Longines_01_v2_3b01d0326b.jpg",
+      "target": "public/media/small_Longines_01_v2_3b01d0326b.jpg",
+      "bytes": 27879,
+      "sha256": "4a2656085ab76eb928349e9622991061fa3b1773860c2b47b504ce7dc15576ee",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Longines_02_v2_5f1ca49379.jpg",
+      "target": "public/media/small_Longines_02_v2_5f1ca49379.jpg",
+      "bytes": 25059,
+      "sha256": "35a4859aa494b399bb845373b6fd8fb486eb0e822b72ca2e192b7465c3190d20",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_LV_01_v2_a5bfaad79e.jpg",
+      "target": "public/media/small_LV_01_v2_a5bfaad79e.jpg",
+      "bytes": 75732,
+      "sha256": "0f4c941a6347e11c1878abe4813e72ddac972a1463582ecd5ec525c2a7a3a289",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_LV_02_v2_540fbdd1ae.jpg",
+      "target": "public/media/small_LV_02_v2_540fbdd1ae.jpg",
+      "bytes": 64390,
+      "sha256": "7a6e191b78760db856438bd98b463e8becb343ccd816d26ce7bf3046dd5ba02b",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Masar_01_v2_7d8553d22e.jpg",
+      "target": "public/media/small_Masar_01_v2_7d8553d22e.jpg",
+      "bytes": 44789,
+      "sha256": "8bc5c58ecca21e622cb03f8b8503dc94a5abbd830bc0b146dc9b98880b38743c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Masar_02_v2_48e6a8c72c.jpg",
+      "target": "public/media/small_Masar_02_v2_48e6a8c72c.jpg",
+      "bytes": 31342,
+      "sha256": "1c4abe79bd08ef594758b5e3db5b93a333a06e5a6111beed6734f8ff31cc045e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Midwam_01_v2_5db25db950.jpg",
+      "target": "public/media/small_Midwam_01_v2_5db25db950.jpg",
+      "bytes": 26440,
+      "sha256": "5a0d90d45126a69def22ec1c4c59cb62b3b71056f1c4f9575d9bbcbcb847d003",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Midwam_02_v2_b69cd6d8fb.jpg",
+      "target": "public/media/small_Midwam_02_v2_b69cd6d8fb.jpg",
+      "bytes": 36746,
+      "sha256": "ef1de6ade6c47bc0bf7082666276c6cc3a91ad7b9244a401d502a40fe81e7a7f",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Omega_01_v2_d592c0afdc.jpg",
+      "target": "public/media/small_Omega_01_v2_d592c0afdc.jpg",
+      "bytes": 27268,
+      "sha256": "697dfe6808275780c519df019c3229599637063be5cee164f1a311860617f563",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Omega_02_v2_8794daa27d.jpg",
+      "target": "public/media/small_Omega_02_v2_8794daa27d.jpg",
+      "bytes": 54913,
+      "sha256": "853ea318199a4d746ed1c8ec2a220e025597772be970dd7bd459638c4de2c021",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Orano_01_v2_863bab9258.jpg",
+      "target": "public/media/small_Orano_01_v2_863bab9258.jpg",
+      "bytes": 35767,
+      "sha256": "b2867a67273ca443bbb5c384b462141e9cee10b46a98cb1e11031d1a63d93e24",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Orano_02_v2_20f3970e3f.jpg",
+      "target": "public/media/small_Orano_02_v2_20f3970e3f.jpg",
+      "bytes": 57095,
+      "sha256": "14d6a8c124e9c79850da0289313c150ac932be218db92350112d2992fada8a00",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Prior_01_v2_0238296036.jpg",
+      "target": "public/media/small_Prior_01_v2_0238296036.jpg",
+      "bytes": 20198,
+      "sha256": "e2e3020ca06d73c5757ef4ac2c82466a0f6868ae707dd68ded58c7e3938388c5",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Prior_02_v2_4b4d369e95.jpg",
+      "target": "public/media/small_Prior_02_v2_4b4d369e95.jpg",
+      "bytes": 16373,
+      "sha256": "b003ab443ba5577c31c0dde40d8fa56b57983d5a3bbde3cd3e9ecc5e06e6dd75",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/small_Showreel_63aa7388ec.jpg",
+      "target": "public/media/small_Showreel_63aa7388ec.jpg",
+      "bytes": 55843,
+      "sha256": "d12722452e6d6045fac646657ffa03da79934ef9c6f2b294fb43dedc677b2259",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/The_Hunt_For_The_Chesire_Cat_db5fdee924.mp4",
+      "target": "public/media/The_Hunt_For_The_Chesire_Cat_db5fdee924.mp4",
+      "bytes": 737531,
+      "sha256": "e33ef0eeba044abc4e904127e918d405f17ab4f05167d4eff8d21f509be6aa89",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Aten7_01_v2_5b25bdd826.jpg",
+      "target": "public/media/thumbnail_Aten7_01_v2_5b25bdd826.jpg",
+      "bytes": 6476,
+      "sha256": "c20cc6c2a947a4e87088acd26f584c7ac00283949d1557f7278734a2ed363aa8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Aten7_02_v2_ef89e32aae.jpg",
+      "target": "public/media/thumbnail_Aten7_02_v2_ef89e32aae.jpg",
+      "bytes": 2585,
+      "sha256": "aef2e7ae3d1fcf6574a514acb8570d4e3977f5243586537e9f95defa98b0077c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "target": "public/media/thumbnail_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "bytes": 3130,
+      "sha256": "3dea46a499a76f1c84862fdbfccee1ae5bc70c0b5b48fd5bf70199a660490e0e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "target": "public/media/thumbnail_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "bytes": 4227,
+      "sha256": "088506aaa9da1cc6afaae4b64cb08287bb1be8ea3fe38a2a24bb4c449650a8d2",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "target": "public/media/thumbnail_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "bytes": 5698,
+      "sha256": "c2906df6780f1eb20a0d1b2d20e5ec3ff46e5a97560bbc284bd2ddae44446a33",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "target": "public/media/thumbnail_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "bytes": 4764,
+      "sha256": "9298114db9ff45bcaa7f8de20667204af927cdbc2bd1fecbb11cb1447fde2c56",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "target": "public/media/thumbnail_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "bytes": 4977,
+      "sha256": "3b148cee0292910303ac78d0991aeee2a0c4afcea8b307a86705d17099c930ce",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "target": "public/media/thumbnail_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "bytes": 3675,
+      "sha256": "c36e7100c25e77a948344ceddf6bc9515dd900b631c7b2a7b72dd50f37a79a01",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_01_v2_8b5e3a7939.jpg",
+      "target": "public/media/thumbnail_Chartogne_01_v2_8b5e3a7939.jpg",
+      "bytes": 6241,
+      "sha256": "b1a988438ffc699682de1b07a6a3ad38ed3e44f251f3909adda4d5b8676d8136",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_02_v2_0e70cde19a.jpg",
+      "target": "public/media/thumbnail_Chartogne_02_v2_0e70cde19a.jpg",
+      "bytes": 6497,
+      "sha256": "329ba587c38bd0794a33535daadb6645ce950caa28e0adbc58020129aa4d5dc4",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Chartogne_03_7476a61852.jpg",
+      "target": "public/media/thumbnail_Chartogne_03_7476a61852.jpg",
+      "bytes": 6651,
+      "sha256": "25e78bbce694c3b8606bf4ea48c5979e7e5ba11615d2978c14fcd318b6842bce",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_David_Whyte_01_b94f57296b.jpg",
+      "target": "public/media/thumbnail_David_Whyte_01_b94f57296b.jpg",
+      "bytes": 6452,
+      "sha256": "84a6e8ccbeb27dee0a95090a226655d1798e40ba7959a55ebf960cc84abda472",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_David_Whyte_03_0adbd2c713.jpg",
+      "target": "public/media/thumbnail_David_Whyte_03_0adbd2c713.jpg",
+      "bytes": 7363,
+      "sha256": "42d06903598abddc76dcb48674f63644a48a5c0ca6c2a6f7285133ebf688695b",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Dior_01_v2_53e6b6cac8.jpg",
+      "target": "public/media/thumbnail_Dior_01_v2_53e6b6cac8.jpg",
+      "bytes": 10214,
+      "sha256": "e1c81160456d5b3eba249d3924515b0b2e09ba1b476c034ba1a7340e1019e402",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Dior_02_v2_8cc5b2615a.jpg",
+      "target": "public/media/thumbnail_Dior_02_v2_8cc5b2615a.jpg",
+      "bytes": 8217,
+      "sha256": "07b21d2d076fe17ef2ecf6b7cc0aee34e841544430c95e5f3b5734d6a4f025f1",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Gleec_01_v2_660ff457b7.jpg",
+      "target": "public/media/thumbnail_Gleec_01_v2_660ff457b7.jpg",
+      "bytes": 7103,
+      "sha256": "6b7cfe3a7dcc41afbb5b249b82b3f69d80d1487a272c6578b2dd0508c9fa3ed9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Gleec_02_v2_f0ec027b92.jpg",
+      "target": "public/media/thumbnail_Gleec_02_v2_f0ec027b92.jpg",
+      "bytes": 3673,
+      "sha256": "253c451f6b203f274022525e43d3da535f7b27191b94b0e4ac98638560a2482e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_GP_Casquette_01_v2_e43bc42221.jpg",
+      "target": "public/media/thumbnail_GP_Casquette_01_v2_e43bc42221.jpg",
+      "bytes": 3390,
+      "sha256": "3f9f3ee7c7c1d96c3f22c4df1b09a73a7c9d0dcc92da076dfd44ad164498563b",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_GP_Casquette_02_v2_97f9763c10.jpg",
+      "target": "public/media/thumbnail_GP_Casquette_02_v2_97f9763c10.jpg",
+      "bytes": 5545,
+      "sha256": "a220c5999f8320bc1e90bdc4d1f18682a2663ef806163c53fca0c2c75817db85",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Hatom_01_v2_4f5b37e17d.jpg",
+      "target": "public/media/thumbnail_Hatom_01_v2_4f5b37e17d.jpg",
+      "bytes": 2976,
+      "sha256": "ed565c8ce0d12b13fc16e83d66e043a3e40b6e98d43d45ddca4500126899b3c4",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Hatom_02_v2_1ea39a4d81.jpg",
+      "target": "public/media/thumbnail_Hatom_02_v2_1ea39a4d81.jpg",
+      "bytes": 6854,
+      "sha256": "2d0533a9848942321fac2e7edd9bd2d13b0f496988dd63d75f32637b13eea06a",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Longines_01_v2_3b01d0326b.jpg",
+      "target": "public/media/thumbnail_Longines_01_v2_3b01d0326b.jpg",
+      "bytes": 4050,
+      "sha256": "91fd4c2fb4723d19efb218c0391d03e8b29875da4fcb2f144f26de144ceb8e99",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Longines_02_v2_5f1ca49379.jpg",
+      "target": "public/media/thumbnail_Longines_02_v2_5f1ca49379.jpg",
+      "bytes": 4144,
+      "sha256": "63b6ed79d240378265dfa1f18c94caeb06a2799e748e63ee0424a41847766984",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_LV_01_v2_a5bfaad79e.jpg",
+      "target": "public/media/thumbnail_LV_01_v2_a5bfaad79e.jpg",
+      "bytes": 8522,
+      "sha256": "28d92d7bb1bde8afadd4334b129b3b3c18561aa15fbb25b39936e6163a22c25a",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_LV_02_v2_540fbdd1ae.jpg",
+      "target": "public/media/thumbnail_LV_02_v2_540fbdd1ae.jpg",
+      "bytes": 8704,
+      "sha256": "808695b099227ced92e49e4199c943373a46d5431048670100bf7eda13d5d5fc",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Masar_01_v2_7d8553d22e.jpg",
+      "target": "public/media/thumbnail_Masar_01_v2_7d8553d22e.jpg",
+      "bytes": 4889,
+      "sha256": "77e80ae2d43a024a9e46b52e3b0f76397750655c9c1121c490c1eb29c0f2d8a8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Masar_02_v2_48e6a8c72c.jpg",
+      "target": "public/media/thumbnail_Masar_02_v2_48e6a8c72c.jpg",
+      "bytes": 2823,
+      "sha256": "128098618979e276383d0aac99c22323c077d4f8e19f374d01ff18898b5677b8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Midwam_01_v2_5db25db950.jpg",
+      "target": "public/media/thumbnail_Midwam_01_v2_5db25db950.jpg",
+      "bytes": 3700,
+      "sha256": "08e90c549712246c3f0fdec42a9d94d58a684d2cb358ff8d7b09e56513cb40f8",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Midwam_02_v2_b69cd6d8fb.jpg",
+      "target": "public/media/thumbnail_Midwam_02_v2_b69cd6d8fb.jpg",
+      "bytes": 5100,
+      "sha256": "4493d508b02b0f39d6099d09bbaafd74a2d69e7792e09c874b852e4359b51897",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Omega_01_v2_d592c0afdc.jpg",
+      "target": "public/media/thumbnail_Omega_01_v2_d592c0afdc.jpg",
+      "bytes": 3176,
+      "sha256": "d14df481f575fdf53896dfdbafa097b8f90fa60880d9499ab087874dcacce1a9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Omega_02_v2_8794daa27d.jpg",
+      "target": "public/media/thumbnail_Omega_02_v2_8794daa27d.jpg",
+      "bytes": 6787,
+      "sha256": "ce74c38c67056ff3bc7c5a456ddd4699b135f346b2e16ab281534aa22b2f3519",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Orano_01_v2_863bab9258.jpg",
+      "target": "public/media/thumbnail_Orano_01_v2_863bab9258.jpg",
+      "bytes": 3116,
+      "sha256": "43958482580ea23739632ba7477efb8d285138049c38140b67728d3dd4ed4778",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Orano_02_v2_20f3970e3f.jpg",
+      "target": "public/media/thumbnail_Orano_02_v2_20f3970e3f.jpg",
+      "bytes": 8187,
+      "sha256": "d7a17446da345bdcd29f11de0a638b900beade68fa1e646392a251be462f787c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Prior_01_v2_0238296036.jpg",
+      "target": "public/media/thumbnail_Prior_01_v2_0238296036.jpg",
+      "bytes": 3179,
+      "sha256": "804ca9bd22e3223bbc22f55e1912db8f7735612b7b6a1a5359d2253e212f0d59",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Prior_02_v2_4b4d369e95.jpg",
+      "target": "public/media/thumbnail_Prior_02_v2_4b4d369e95.jpg",
+      "bytes": 3203,
+      "sha256": "f9f101cbb5242f87adac0aae23a8379236c9990a99637b2260a8e72ee3483344",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/thumbnail_Showreel_63aa7388ec.jpg",
+      "target": "public/media/thumbnail_Showreel_63aa7388ec.jpg",
+      "bytes": 6676,
+      "sha256": "cac5ccebd0d0f733a4639c0fce98a781e13cb11205cc97cd45e993ecc8f63bf6",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Travel_Shift_0ec8ece104.mp4",
+      "target": "public/media/Travel_Shift_0ec8ece104.mp4",
+      "bytes": 993260,
+      "sha256": "53f2d3389ebd536998ded1f40f569a0407de30f1a83d29e9f6e15a0554a879c6",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/UASC_c280195d45.mp4",
+      "target": "public/media/UASC_c280195d45.mp4",
+      "bytes": 808353,
+      "sha256": "5b92c603fe267f43e8aa88e121b93526c31e0527be9463cad01b6bf3c4f2c8d3",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Vallourec_726aec391a.mp4",
+      "target": "public/media/Vallourec_726aec391a.mp4",
+      "bytes": 641598,
+      "sha256": "0bd7c664266484169793cd2a8aef3f2bc612c1d98690e5338c0fc451d5e95534",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Varagon_943d6baeb1.mp4",
+      "target": "public/media/Varagon_943d6baeb1.mp4",
+      "bytes": 566044,
+      "sha256": "a19cc9bb95dac047d2281fe42018161dc85a5d326d55d1085caeb31a5a24da05",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Aten7_01_v2_5b25bdd826.jpg",
+      "target": "public/media/xsmall_Aten7_01_v2_5b25bdd826.jpg",
+      "bytes": 14177,
+      "sha256": "1e48fa7d03562060f2df44e1cf768d94c6a6284ac6e8d72f34af4500409acba2",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Aten7_02_v2_ef89e32aae.jpg",
+      "target": "public/media/xsmall_Aten7_02_v2_ef89e32aae.jpg",
+      "bytes": 5142,
+      "sha256": "3eb462254ba47d9fbd01fe432ae3abf72654ffbc2d3a96c5efc7913d67d5ca3d",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "target": "public/media/xsmall_Cartier_EOY_01_V2_ebfc3e1430.jpg",
+      "bytes": 6363,
+      "sha256": "10b18364ad52c12455092e971f6ac634fce064799c7efa64c27e1cfbf63e782d",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "target": "public/media/xsmall_Cartier_EOY_03_V2_7f15b1200a.jpg",
+      "bytes": 8624,
+      "sha256": "14173246aff101f1bbf5470355bfbce59082ae95d6f86a27ee3c5da90ba47c50",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "target": "public/media/xsmall_Cartier_Time_01_v2_da1e4befa9.jpg",
+      "bytes": 13044,
+      "sha256": "0d39675c33971ed302fa0f5b5ac46723c843957e25d27b6bd351179f5ee52da3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "target": "public/media/xsmall_Cartier_Time_02_v2_4b0a3bc61f.jpg",
+      "bytes": 9664,
+      "sha256": "17bcb2738f3d11b79a5049b376eae217e987d9b2721da99bc65be3404a08599d",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "target": "public/media/xsmall_Cartier_Watches_Wonders_24_01_V2_e59e9bfd45.jpg",
+      "bytes": 10868,
+      "sha256": "18cb9fd66bbd02ec3d7377f7d9fd902b1001577eac47b428a8564ac7037272ed",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "target": "public/media/xsmall_Cartier_Watches_Wonders_24_02_v2_77cd58cd1b.jpg",
+      "bytes": 7333,
+      "sha256": "2128a7c988705f690312911bb51bacf5b8d7f525d366d0bdada24ff1a24736d1",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Chartogne_01_v2_8b5e3a7939.jpg",
+      "target": "public/media/xsmall_Chartogne_01_v2_8b5e3a7939.jpg",
+      "bytes": 17948,
+      "sha256": "f023087b797baf7a721394f52965dbaf6f66253463ce01095e78fb854fa10d13",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Chartogne_02_v2_0e70cde19a.jpg",
+      "target": "public/media/xsmall_Chartogne_02_v2_0e70cde19a.jpg",
+      "bytes": 15639,
+      "sha256": "b66f80b9829e47e87443516486689742fe44d6d4a20d97a04ab5e9fb6ba6857d",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_David_Whyte_01_b94f57296b.jpg",
+      "target": "public/media/xsmall_David_Whyte_01_b94f57296b.jpg",
+      "bytes": 15105,
+      "sha256": "bb79e374fb9fc8748d379f2ec4d3ec6d825caba9191d3334a8f3bbd5b84b8bcb",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_David_Whyte_03_0adbd2c713.jpg",
+      "target": "public/media/xsmall_David_Whyte_03_0adbd2c713.jpg",
+      "bytes": 16301,
+      "sha256": "5542088773c122cd1538e5f18dd3e40b0184cbab1e56139cd20e4f3515fdaa22",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Dior_01_v2_53e6b6cac8.jpg",
+      "target": "public/media/xsmall_Dior_01_v2_53e6b6cac8.jpg",
+      "bytes": 22038,
+      "sha256": "32c73892bd5a8d3208db7017b8b65dc37e21e5ce2ed36c0dc1de768bbd7b9099",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Dior_02_v2_8cc5b2615a.jpg",
+      "target": "public/media/xsmall_Dior_02_v2_8cc5b2615a.jpg",
+      "bytes": 17788,
+      "sha256": "7186903ae6092d1409d3178dd98aa67d47e02a2ef2720ee13fadf0be8f7265a3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Gleec_01_v2_660ff457b7.jpg",
+      "target": "public/media/xsmall_Gleec_01_v2_660ff457b7.jpg",
+      "bytes": 16048,
+      "sha256": "4e8a91967a7c56431d1802f7a54fb4bc559a7990a8896227ca173e095b744ef3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Gleec_02_v2_f0ec027b92.jpg",
+      "target": "public/media/xsmall_Gleec_02_v2_f0ec027b92.jpg",
+      "bytes": 8185,
+      "sha256": "3994830715708da3c1609c8f7a3e236b4a9f22ef18fe89ee207509d9325aff1e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_GP_Casquette_01_v2_e43bc42221.jpg",
+      "target": "public/media/xsmall_GP_Casquette_01_v2_e43bc42221.jpg",
+      "bytes": 6767,
+      "sha256": "0a38a82e61158da71eb3c5c07c52091cad2c1e4cbbf55bae81c606f766fba868",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_GP_Casquette_02_v2_97f9763c10.jpg",
+      "target": "public/media/xsmall_GP_Casquette_02_v2_97f9763c10.jpg",
+      "bytes": 11701,
+      "sha256": "5f1d6190c5dc4516e0dc6e4a1cd2eb4aa1eb1b7288fe5c4b8f364e8341133b94",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Hatom_01_v2_4f5b37e17d.jpg",
+      "target": "public/media/xsmall_Hatom_01_v2_4f5b37e17d.jpg",
+      "bytes": 5806,
+      "sha256": "4ac65e660b30f2ee540c1da6e188d042e859637321888989f852685ed996fee2",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Hatom_02_v2_1ea39a4d81.jpg",
+      "target": "public/media/xsmall_Hatom_02_v2_1ea39a4d81.jpg",
+      "bytes": 15600,
+      "sha256": "034fb6d7641592efb60f72a2fdf09f6875236a2648e1f31669440a77d6dcbd66",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Longines_01_v2_3b01d0326b.jpg",
+      "target": "public/media/xsmall_Longines_01_v2_3b01d0326b.jpg",
+      "bytes": 8604,
+      "sha256": "b7fbd1967bb5c318b6a9d3490102e0ffb9e4a205cabd03278b81650a22df8c62",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Longines_02_v2_5f1ca49379.jpg",
+      "target": "public/media/xsmall_Longines_02_v2_5f1ca49379.jpg",
+      "bytes": 7942,
+      "sha256": "64a9ed071a3c98e0a6d15f5528484f3608d389d076a3cb443c221c734cd9f34f",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_LV_01_v2_a5bfaad79e.jpg",
+      "target": "public/media/xsmall_LV_01_v2_a5bfaad79e.jpg",
+      "bytes": 19945,
+      "sha256": "42bd38c97aa9767074fd20de078954c37e9a26397e112518b0da6fe8e73c299c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_LV_02_v2_540fbdd1ae.jpg",
+      "target": "public/media/xsmall_LV_02_v2_540fbdd1ae.jpg",
+      "bytes": 19081,
+      "sha256": "80648c5ee3263cd15a1c56dd9ad53f5734d7a28f72b9eb7bbf5e22446ae535a9",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Masar_01_v2_7d8553d22e.jpg",
+      "target": "public/media/xsmall_Masar_01_v2_7d8553d22e.jpg",
+      "bytes": 11201,
+      "sha256": "831009374cee36d978b6c9948e7c3f328cf265e03cf1cbaf14ea24be4ce17ac5",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Masar_02_v2_48e6a8c72c.jpg",
+      "target": "public/media/xsmall_Masar_02_v2_48e6a8c72c.jpg",
+      "bytes": 6658,
+      "sha256": "58a02c18d1b0b521cb3b845652ff950488affdba8d3dc18231d4bab886c4a7b2",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Midwam_01_v2_5db25db950.jpg",
+      "target": "public/media/xsmall_Midwam_01_v2_5db25db950.jpg",
+      "bytes": 7142,
+      "sha256": "a245de4a8598676a9ebbdc47aa9f2e948e72e72f11b18c2505faf85e51685bb3",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Midwam_02_v2_b69cd6d8fb.jpg",
+      "target": "public/media/xsmall_Midwam_02_v2_b69cd6d8fb.jpg",
+      "bytes": 10437,
+      "sha256": "89194075abb304be4cba1e34e7cacd21ea921d532ba92bbd8ff84b1f067f60d7",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Omega_01_v2_d592c0afdc.jpg",
+      "target": "public/media/xsmall_Omega_01_v2_d592c0afdc.jpg",
+      "bytes": 6987,
+      "sha256": "4916117a15f25ed782dc5cb606618f57646862e34fa64055a6eaf1d2b0249b17",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Omega_02_v2_8794daa27d.jpg",
+      "target": "public/media/xsmall_Omega_02_v2_8794daa27d.jpg",
+      "bytes": 14772,
+      "sha256": "41d5fb66ff2f464a8e5efb7e731bc7493a8978f6253e5773a211a5ea8570adcd",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Orano_01_v2_863bab9258.jpg",
+      "target": "public/media/xsmall_Orano_01_v2_863bab9258.jpg",
+      "bytes": 7523,
+      "sha256": "638b92dda9df32dfcdcfb341873e168d1dc4fc0a2f2413075f3bc139bbdffc53",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Orano_02_v2_20f3970e3f.jpg",
+      "target": "public/media/xsmall_Orano_02_v2_20f3970e3f.jpg",
+      "bytes": 17580,
+      "sha256": "b7d2051beba92dc4c4ac483e1d512101a16d6db2ddf0dd4ffe9f19a4ab369b98",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Prior_01_v2_0238296036.jpg",
+      "target": "public/media/xsmall_Prior_01_v2_0238296036.jpg",
+      "bytes": 6283,
+      "sha256": "729b73351ab36747e7b7b1e3982aff0ca844c81d0e5dfdad3d4c8f621794d93a",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Prior_02_v2_4b4d369e95.jpg",
+      "target": "public/media/xsmall_Prior_02_v2_4b4d369e95.jpg",
+      "bytes": 5689,
+      "sha256": "8fad2190930a3067522fe449498f489646b92e7dcbfb2ad2399f973e9a3e67af",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/xsmall_Showreel_63aa7388ec.jpg",
+      "target": "public/media/xsmall_Showreel_63aa7388ec.jpg",
+      "bytes": 14240,
+      "sha256": "414010c982ab604389c2aa1442e0dd72fe7525514d657387517f249b50409ed6",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://ig-medias-prod.ams3.digitaloceanspaces.com/Your_Are_The_Stylist_cad5c164a0.mp4",
+      "target": "public/media/Your_Are_The_Stylist_cad5c164a0.mp4",
+      "bytes": 844264,
+      "sha256": "16947818bbeab5e676f7e9cd08c301e506cd7dc0f4190d963c037942233831f7",
+      "contentType": "video/mp4"
+    },
+    {
+      "source": "https://immersive-g.com/projects/_payload.json",
+      "target": "public/projects/_payload.json",
+      "bytes": 387,
+      "sha256": "46cff057b2e1aef2171a28df39a938460abfb38f7452a6d2e942533553fcac36",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/actions.mp3",
+      "target": "public/sounds/general/actions.mp3",
+      "bytes": 447677,
+      "sha256": "a8c2c4b85de7d4c698152cfb88149614a400354fe08db81a9215652dd63e10c0",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/IG_AboutPage_v5_v5.mp3",
+      "target": "public/sounds/general/IG_AboutPage_v5_v5.mp3",
+      "bytes": 2121885,
+      "sha256": "e74f38eefd214b17c42c9a32d8419a2eb5f56a62b25bff323d007cfa1646f097",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/IG_Eventsounds_v3_Home_To_About_Thunder_1.mp3",
+      "target": "public/sounds/general/IG_Eventsounds_v3_Home_To_About_Thunder_1.mp3",
+      "bytes": 292269,
+      "sha256": "59f49af9adfb2b51f260e43e61f78b3f09b013096012dc2bb3d380b820dcdffe",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/IG_FocusPage_v5_v8.mp3",
+      "target": "public/sounds/general/IG_FocusPage_v5_v8.mp3",
+      "bytes": 1436205,
+      "sha256": "01e8592313d5c452d57a83d96e491df446553f6525639cee5d2cc981f3946aad",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/IG_HomePage_v5_v4.mp3",
+      "target": "public/sounds/general/IG_HomePage_v5_v4.mp3",
+      "bytes": 2431077,
+      "sha256": "6243f316f0fa1d6a5460b85fe0184d1544beafdeca15ebe4976a5a24b91010b2",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/sounds/general/Marble_Crack_10secLoop_no_filter.mp3",
+      "target": "public/sounds/general/Marble_Crack_10secLoop_no_filter.mp3",
+      "bytes": 360333,
+      "sha256": "81afe886eba5c2116c0452f4dcf53c1a4cdf4adc5129f7f266a5b976b29a0b39",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/_payload.json",
+      "target": "public/the-studio/_payload.json",
+      "bytes": 1545,
+      "sha256": "a381eaad09cd7e1ca460341e63d00a26d08cc08d3bbea3f4cc287f991cc797a7",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/awards/_payload.json",
+      "target": "public/the-studio/awards/_payload.json",
+      "bytes": 1275,
+      "sha256": "4fcab9fbbb6fe91685940762fee941fddb3ab16ebce0a5d78a3dbd40c7aa303d",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/clients/_payload.json",
+      "target": "public/the-studio/clients/_payload.json",
+      "bytes": 1489,
+      "sha256": "c75645c8cb91c6a4e26e7545545bb04294d1010cb39bff0558dd65a3d0441bb6",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/contact-us/_payload.json",
+      "target": "public/the-studio/contact-us/_payload.json",
+      "bytes": 892,
+      "sha256": "aab461eee33b4cf099bb1833ed059695af6bad20f97121f78401255212b07f91",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/our-approach/_payload.json",
+      "target": "public/the-studio/our-approach/_payload.json",
+      "bytes": 1807,
+      "sha256": "9e16ec5ccdcf0852f125617a7b707b062d8b9dbea084716cf1678cd46c1a288a",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/services/_payload.json",
+      "target": "public/the-studio/services/_payload.json",
+      "bytes": 1533,
+      "sha256": "f7ab9c37472045d56db4bd728c6fc7ea0ed14c7e67bf67f3e551a654f46251e6",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/the-studio/the-studio/_payload.json",
+      "target": "public/the-studio/the-studio/_payload.json",
+      "bytes": 2440,
+      "sha256": "4ef3153fb9f053366cbd0e71ecf311d68a616dc790d22a17bcca2867b3894d98",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://unpkg.com/detect-gpu@5.0.60/dist/benchmarks/d-nvidia.json",
+      "target": "public/vendor/detect-gpu/d-nvidia.json",
+      "bytes": 146398,
+      "sha256": "aefad1440546c9bf04a3ec7d781569a22609825e3c73c0d32ea211135bb36ee3",
+      "contentType": "application/json"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/cursor_macos.png",
+      "target": "public/webgl/about-detail/cursor_macos.png",
+      "bytes": 13187,
+      "sha256": "c12500920b624f2f9f653d2a157885938dc1ac3824018da37d333173807d03ae",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/cursor_windows.png",
+      "target": "public/webgl/about-detail/cursor_windows.png",
+      "bytes": 10126,
+      "sha256": "df34aff3fbf2dc95bea21c62d7e918f2914fcc8af6b4f0721a68a8976e44a160",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/firefly_glow.png",
+      "target": "public/webgl/about-detail/firefly_glow.png",
+      "bytes": 21664,
+      "sha256": "75e341386948c9a8f2118fe96ae65dadf63ddf8a8e61968f8f8124cb85efaed1",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/fog.png",
+      "target": "public/webgl/about-detail/fog.png",
+      "bytes": 67228,
+      "sha256": "891603e79636e38f46ca42616055201d9ee194c199ca3a957b87b07c0e42083c",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/global_compressed.glb",
+      "target": "public/webgl/about-detail/global_compressed.glb",
+      "bytes": 675972,
+      "sha256": "3dcff0b09e82f3de9bf677d80edad283faef3180f109fbd9b5ac94e1a087f1b5",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_1.png",
+      "target": "public/webgl/about-detail/glow_1.png",
+      "bytes": 21375,
+      "sha256": "9a990fd159bd9bd58469ab56cda0387f2fc4268be836b4b5a0b062dc6b6bfc2a",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_2.png",
+      "target": "public/webgl/about-detail/glow_2.png",
+      "bytes": 34223,
+      "sha256": "bf6dd388a49d8e02f226e284e6e73558a26cb5f9aaf25ee1cd52cb6759c875ff",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_3.png",
+      "target": "public/webgl/about-detail/glow_3.png",
+      "bytes": 45471,
+      "sha256": "d86c3ee5d294cfe3c4eb9a06379ef1b5efa7e75d71a8f42be76e2a929a90b4ea",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_4.png",
+      "target": "public/webgl/about-detail/glow_4.png",
+      "bytes": 53939,
+      "sha256": "4e544acff1f926c1011ccab35aa55e1dd7fd94bdd371fa203e8a41d16b053bf6",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_5.png",
+      "target": "public/webgl/about-detail/glow_5.png",
+      "bytes": 38993,
+      "sha256": "3b4c527e2bc7e760bd53527ac53b00b1b25409ce58ce17275a06c6396a2f01bd",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/glow_6.png",
+      "target": "public/webgl/about-detail/glow_6.png",
+      "bytes": 51851,
+      "sha256": "8b4c32d4d0888dad20a3a47e20bd5aee3601248ed22bdd633a9233a2b48d97cb",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/logo_96.png",
+      "target": "public/webgl/about-detail/logo_96.png",
+      "bytes": 2678,
+      "sha256": "111d8c72e804169616f4e4686f371544210007a4bd6258fadfe8f7599eca7255",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_1.3dl",
+      "target": "public/webgl/about-detail/lut_1.3dl",
+      "bytes": 4982,
+      "sha256": "f1cedf451d84aa6832a44c25e4f8c1a6b6531fb00a4d6bbeb9443177b4ab9384",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_2.3dl",
+      "target": "public/webgl/about-detail/lut_2.3dl",
+      "bytes": 4961,
+      "sha256": "3ba1ea91a5cf02b3e0ce2013b045cc30c364e95710af66dfce31e8157843758a",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_3.3dl",
+      "target": "public/webgl/about-detail/lut_3.3dl",
+      "bytes": 4795,
+      "sha256": "a4b31dbd307673394d7d6accdf5e18cc1ede102245899440347b2c25c3162223",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_4.3dl",
+      "target": "public/webgl/about-detail/lut_4.3dl",
+      "bytes": 5011,
+      "sha256": "c42979e156324d4225f185e81a9ec1a560db0fdb4712a4dc5247cbbea1f3b06c",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_5.3dl",
+      "target": "public/webgl/about-detail/lut_5.3dl",
+      "bytes": 4982,
+      "sha256": "f1cedf451d84aa6832a44c25e4f8c1a6b6531fb00a4d6bbeb9443177b4ab9384",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/lut_6.3dl",
+      "target": "public/webgl/about-detail/lut_6.3dl",
+      "bytes": 7026,
+      "sha256": "cbad00d98bb3ee1eb7df7d9936aa3b05fc90e00f8f3863c2bfebc747eeac3f1e",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_1_compressed.glb",
+      "target": "public/webgl/about-detail/scene_1_compressed.glb",
+      "bytes": 2650860,
+      "sha256": "57e15e18058c9b27e7940f4bd0b5c5630c23a9ca792bebd1e90a3f32c492f8ac",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_2_compressed.glb",
+      "target": "public/webgl/about-detail/scene_2_compressed.glb",
+      "bytes": 2040144,
+      "sha256": "cbb65c1bc763ae0f75e9a45017d808067f55592b26783174f7e8c42113d2fd93",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_3_compressed.glb",
+      "target": "public/webgl/about-detail/scene_3_compressed.glb",
+      "bytes": 2087952,
+      "sha256": "11e06c0a16fd3d127ef3407ed749dbf46aca92ddf33531c3e8accd5882916a3f",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_4_compressed.glb",
+      "target": "public/webgl/about-detail/scene_4_compressed.glb",
+      "bytes": 2853068,
+      "sha256": "e7d77850a4611ca89eb14adb46fd1a313bfa62bc785a20d98ef459f7c0985a23",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_5_compressed.glb",
+      "target": "public/webgl/about-detail/scene_5_compressed.glb",
+      "bytes": 2796016,
+      "sha256": "c6587fce00574b85e2e23abd9fc747a1794285fd11870bdf4bf0a87458520f1c",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/scene_6_compressed.glb",
+      "target": "public/webgl/about-detail/scene_6_compressed.glb",
+      "bytes": 2055252,
+      "sha256": "203fb18d967d00b1e0d07268f013f7493bf81a413f1942867c127258f255d721",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about-detail/water-normal-map.jpg",
+      "target": "public/webgl/about-detail/water-normal-map.jpg",
+      "bytes": 28935,
+      "sha256": "b306c5ee6f3374a40946faac359873fffa25a4548e2efd117682244b9d289ec2",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/black-dust.webp",
+      "target": "public/webgl/about/black-dust.webp",
+      "bytes": 183286,
+      "sha256": "44d8563a29973c3c3bafc421d6460a4f0a729de6e207d0b3e046392c00c29352",
+      "contentType": "image/webp"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/day.3DL",
+      "target": "public/webgl/about/day.3DL",
+      "bytes": 52368,
+      "sha256": "ec5c473aad9fca493a11295e7c8e9d4f9430259f00bacf302b40a2a9f73e04e9",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/marble-texture.webp",
+      "target": "public/webgl/about/marble-texture.webp",
+      "bytes": 635996,
+      "sha256": "cd22ca55fdd780ea3d550c710f8c16c6675978466966bbedf0034620b523f752",
+      "contentType": "image/webp"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/matcap-6.png",
+      "target": "public/webgl/about/matcap-6.png",
+      "bytes": 66143,
+      "sha256": "e25105fa7bd6dff90ab3ecfec2dd1708ad97f26f57160bc48ac4e5c6c1c8b55b",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/bg_low_draco.glb",
+      "target": "public/webgl/about/model/bg_low_draco.glb",
+      "bytes": 1488960,
+      "sha256": "ec108a97bd3f00adee210c99ca5cc1ab692f19395316dc10a3d161a0c5116932",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/bg_ultralow_draco.glb",
+      "target": "public/webgl/about/model/bg_ultralow_draco.glb",
+      "bytes": 1157128,
+      "sha256": "284a7fd3a12197f708114fc706d38a58c766e1506c5bfaa16de6c057966650f8",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_01.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_01.ktx2",
+      "bytes": 1010443,
+      "sha256": "34f5473ae083265b274204419a15b6be80f0d533d2cf1bbcd9478a38359ea257",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_02.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_02.ktx2",
+      "bytes": 1686259,
+      "sha256": "55d97c378f0723680cca82a9bb71352c84840b4dba2a4954b82259783eec010d",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_03.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_03.ktx2",
+      "bytes": 1479271,
+      "sha256": "1677138aeb8cf91247d2827b4294fc598d0f197cacb61c9325ba0af3696e9935",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_04.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_04.ktx2",
+      "bytes": 1679842,
+      "sha256": "a005d678b7d02644146a535cf008e86d96c1f9f81e0f5cf71678ca5bd376c2ad",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_05.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_05.ktx2",
+      "bytes": 2078893,
+      "sha256": "250b535ae8ac6969f79085947805986c2df9301f6b780605e6a8c474e8f0ced8",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/model/textures/ktx2/low/normal_06.ktx2",
+      "target": "public/webgl/about/model/textures/ktx2/low/normal_06.ktx2",
+      "bytes": 1450733,
+      "sha256": "6bd91773721dd66ebfaa5f409bbf75b3b67dd8a9fa8ae689bcf6db4774447f9f",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/night.3DL",
+      "target": "public/webgl/about/night.3DL",
+      "bytes": 53912,
+      "sha256": "cf92fb89055037d2ea14b6e71a508039ed3d3913c52b0ea69745cd50475b4bb1",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/rocks_normal.ktx2",
+      "target": "public/webgl/about/rocks_normal.ktx2",
+      "bytes": 251411,
+      "sha256": "00cf18dae0f11dfadf2f951efd015a8f522bc2ab030b8fe81b8f28fc37d3a436",
+      "contentType": "image/ktx2"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/about/roughness.jpg",
+      "target": "public/webgl/about/roughness.jpg",
+      "bytes": 159869,
+      "sha256": "38752cbd3c824e5bcd30ca55df0e7c5a130d5888521969f872ac321b0f58521e",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/error/matcapSteel.jpg",
+      "target": "public/webgl/error/matcapSteel.jpg",
+      "bytes": 138550,
+      "sha256": "50628519c3d3cad2acc79a682edb4aaf19c1171fd74ded9c3e306fd2c1a2bc0b",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/footer/footer_compressed.glb",
+      "target": "public/webgl/footer/footer_compressed.glb",
+      "bytes": 3711352,
+      "sha256": "9ed044da89d91b0e2e6fbab61e556e5c0bf1ef8341e3f339b05b793973494e98",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/footer/lut.3dl",
+      "target": "public/webgl/footer/lut.3dl",
+      "bytes": 7026,
+      "sha256": "7b28221fad505d1400e1f9a2b025531c98e38b01ee1880b8575c62184ea3ae17",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/dust-particle.jpg",
+      "target": "public/webgl/global/dust-particle.jpg",
+      "bytes": 12595,
+      "sha256": "3f66bf4c78f6f487a9e33b2452a23990276540dd3706b8679784552f127481fa",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/mask-noise.png",
+      "target": "public/webgl/global/noises/mask-noise.png",
+      "bytes": 413652,
+      "sha256": "c5e0c79a40c359218bd7edc4e3c77944c478d719801a12609105688548c3855a",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/rgb-attenuation-0,9.png",
+      "target": "public/webgl/global/noises/rgb-attenuation-0,9.png",
+      "bytes": 414985,
+      "sha256": "8b2be79546b866cc145c9228c4d39a54cd18c1c53073a16cda38a367af398e3c",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/rgb-attenuation-1,2.png",
+      "target": "public/webgl/global/noises/rgb-attenuation-1,2.png",
+      "bytes": 360415,
+      "sha256": "624791c2bf5570a2719fd85ec54ad45bc08124f45f7eb1d77c0db4908bea9b24",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/rgb-fractal.png",
+      "target": "public/webgl/global/noises/rgb-fractal.png",
+      "bytes": 446610,
+      "sha256": "7cdc241a9e81c8e35cbee433284d1bfa6376cece19ccb7339e16478f23c6e178",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/rgb-noise.jpg",
+      "target": "public/webgl/global/noises/rgb-noise.jpg",
+      "bytes": 113222,
+      "sha256": "0754981c59c7cbba18f7e10152e1647f87a6b2b0c4a166955bc1c59c5129ac2c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/global/noises/sparkle-noise.png",
+      "target": "public/webgl/global/noises/sparkle-noise.png",
+      "bytes": 196947,
+      "sha256": "1abb8c1e380a664bfed9f37c3b2014729f1392f688a5fbc5f8f816e625faf6c3",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/home/plaster.jpg",
+      "target": "public/webgl/home/plaster.jpg",
+      "bytes": 99200,
+      "sha256": "b61fa7cf82fa0f9515eeb5322b1c94f4c9663cefaaaeaf5591931f95d5249a04",
+      "contentType": "image/jpeg"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/home/reliefs_high_compressed.glb",
+      "target": "public/webgl/home/reliefs_high_compressed.glb",
+      "bytes": 5994032,
+      "sha256": "f485105c28c3826c13f2c598340aaf78674c0d92326f59639468e72d38e515fa",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/home/reliefs_low_compressed.glb",
+      "target": "public/webgl/home/reliefs_low_compressed.glb",
+      "bytes": 4743120,
+      "sha256": "344eb2104b85c273e3c698dfc16945d4b9161a52f42c43043dde5c67529f45d8",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/libs/basis/basis_transcoder.js",
+      "target": "public/webgl/libs/basis/basis_transcoder.js",
+      "bytes": 62337,
+      "sha256": "48a0ef319a28bf0224ee88ded34f74eaf97c175bba9eb18b47fb9720510ad6c4",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/libs/basis/basis_transcoder.wasm",
+      "target": "public/webgl/libs/basis/basis_transcoder.wasm",
+      "bytes": 499935,
+      "sha256": "79ae97d781e10a566659c689b7bb1de91726453f55f9f5e3bcc07a4e3904070f",
+      "contentType": "application/wasm"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/libs/draco/draco_decoder.wasm",
+      "target": "public/webgl/libs/draco/draco_decoder.wasm",
+      "bytes": 285747,
+      "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
+      "contentType": "application/wasm"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/libs/draco/draco_wasm_wrapper.js",
+      "target": "public/webgl/libs/draco/draco_wasm_wrapper.js",
+      "bytes": 58763,
+      "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/Helvetica-neue/Helvetica-neue-msdf.json",
+      "target": "public/webgl/msdf/Helvetica-neue/Helvetica-neue-msdf.json",
+      "bytes": 13196,
+      "sha256": "f3d461f33986a799868660fd2214cbf68fd9283c2350d36311fd799344bb3c39",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/Helvetica-neue/Helvetica-neue.png",
+      "target": "public/webgl/msdf/Helvetica-neue/Helvetica-neue.png",
+      "bytes": 68941,
+      "sha256": "6dc348243780e39fe2fa16eacfe1b00fec37b3bae84a51268268c6c0ce7e5853",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/PSTimesBody/PSTimes-Regular.json",
+      "target": "public/webgl/msdf/PSTimesBody/PSTimes-Regular.json",
+      "bytes": 153551,
+      "sha256": "d699e408779057ffd0040cee08b82a3be855f1fa8ceeb73c5c6be60afdfd2659",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/PSTimesBody/PSTimes-Regular.png",
+      "target": "public/webgl/msdf/PSTimesBody/PSTimes-Regular.png",
+      "bytes": 78186,
+      "sha256": "3f3fa66348ec5888275feb3df922f9282bea0399ef58deffa82c59953e3164b0",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/TimesNowNumbers/TimesNow.json",
+      "target": "public/webgl/msdf/TimesNowNumbers/TimesNow.json",
+      "bytes": 1877,
+      "sha256": "443de8b172576477ebe697cc4be59c23550eb5888630f72556375bcbd40402b2",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/msdf/TimesNowNumbers/TimesNow.png",
+      "target": "public/webgl/msdf/TimesNowNumbers/TimesNow.png",
+      "bytes": 4753,
+      "sha256": "3d8825f10b18994778e64e237075e1ca9eb4214868f37f9bc8c6ce9f3c55c4e7",
+      "contentType": "image/png"
+    },
+    {
+      "source": "https://immersive-g.com/webgl/projects/fish.glb",
+      "target": "public/webgl/projects/fish.glb",
+      "bytes": 320896,
+      "sha256": "cb006420cdbefb6b4e1a119e06bfa0ab293a8752365f92a79d1d152f5cf0f425",
+      "contentType": "model/gltf-binary"
+    }
+  ],
+  "summary": {
+    "files": 458,
+    "bytes": 170510953,
+    "mediaFiles": 306,
+    "localRuntimeFiles": 151,
+    "externalSupportFiles": 1
+  }
+}

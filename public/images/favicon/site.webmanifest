@@ -1,0 +1,17 @@
+{
+  "name": "Qualyds",
+  "short_name": "Qualyds",
+  "description": "Création et refonte de sites web sur mesure.",
+  "icons": [
+    {
+      "src": "/images/favicon/qualyds.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#e8e8e8",
+  "background_color": "#e8e8e8",
+  "display": "standalone",
+  "lang": "fr"
+}

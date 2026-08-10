@@ -1,0 +1,39 @@
+{
+  "name": "qualyds-webgl-agency",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "assets": "node -e \"console.error('Disabled: the legacy source downloader must not restore the previous portfolio. Use the agency:* pipeline instead.'); process.exit(1)\"",
+    "agency:content": "node scripts/apply-agency-content.mjs",
+    "agency:content:check": "node scripts/apply-agency-content.mjs --check",
+    "agency:placeholders": "node scripts/generate-placeholder-assets.mjs",
+    "agency:generate": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-agency-images.ps1",
+    "agency:capture": "node -e \"console.error('Disabled: Qualyds previews are generated with GPT Image 2 high. Use npm run agency:generate.'); process.exit(1)\"",
+    "agency:media": "node scripts/media-pipeline.mjs build",
+    "agency:validate": "node scripts/media-pipeline.mjs validate",
+    "agency:animations": "node scripts/animation-integrity.mjs",
+    "agency:scrub": "node scripts/scrub-validator.mjs",
+    "agency:qa": "node scripts/headless-qa.cjs",
+    "pages:build": "node scripts/build-github-pages.mjs",
+    "pages:serve": "node scripts/serve-github-pages-preview.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.12",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
